@@ -4,12 +4,12 @@
   {
    "t": "founders",
    "h": "Do things that don't scale",
-   "by": "Paul Graham \u00b7 essay, 2013",
+   "by": "Paul Graham · essay, 2013",
    "pull": "Do things that don't scale.",
-   "l": "The most common reason early startups stall isn't a bad idea \u2014 it's founders waiting for users to arrive by themselves.",
+   "l": "The most common reason early startups stall isn't a bad idea — it's founders waiting for users to arrive by themselves.",
    "m": [
     "Graham's advice is to go out and recruit users by hand, one at a time. Stripe's founders famously installed their product on new users' laptops on the spot instead of sending a link.",
-    "Early on, the unscalable work \u2014 personal onboarding, over-the-top customer care, hand-built features \u2014 is the engine. You only automate once you know what people actually love."
+    "Early on, the unscalable work — personal onboarding, over-the-top customer care, hand-built features — is the engine. You only automate once you know what people actually love."
    ],
    "u": "https://paulgraham.com/ds.html",
    "b": 9,
@@ -20,9 +20,9 @@
   {
    "t": "founders",
    "h": "Live in the future, then build what's missing",
-   "by": "Paul Graham \u00b7 How to Get Startup Ideas, 2012",
+   "by": "Paul Graham · How to Get Startup Ideas, 2012",
    "pull": "Live in the future, then build what's missing.",
-   "l": "The best startup ideas usually aren't brainstormed. They're noticed \u2014 by people already living slightly ahead of everyone else.",
+   "l": "The best startup ideas usually aren't brainstormed. They're noticed — by people already living slightly ahead of everyone else.",
    "m": [
     "Graham argues that 'made-up' ideas sound plausible but nobody wants them. Organic ideas come from problems you personally hit, especially at the edge of a fast-changing field.",
     "His practical test: are you building something you yourself want, and do you know a few people who badly need it right now? A small group that loves it beats a large group that kind of likes it."
@@ -36,12 +36,12 @@
   {
    "t": "founders",
    "h": "Be relentlessly resourceful",
-   "by": "Paul Graham \u00b7 essay, 2009",
+   "by": "Paul Graham · essay, 2009",
    "pull": "Be relentlessly resourceful.",
    "l": "After years of watching founders, Graham boiled the winning trait down to two words.",
    "m": [
     "The best founders aren't the most brilliant; they're the ones who keep finding a way. Hit a wall, try a door. Door locked, try a window.",
-    "The opposite is being hapless \u2014 waiting for the world to cooperate. The good news: resourcefulness is a habit, and habits can be trained."
+    "The opposite is being hapless — waiting for the world to cooperate. The good news: resourcefulness is a habit, and habits can be trained."
    ],
    "u": "https://paulgraham.com/relres.html",
    "b": 7,
@@ -52,11 +52,11 @@
   {
    "t": "founders",
    "h": "Startup = growth",
-   "by": "Paul Graham \u00b7 essay, 2012",
-   "l": "A startup isn't defined by being new or techy. It's a company designed to grow very fast \u2014 and that single fact shapes every decision.",
+   "by": "Paul Graham · essay, 2012",
+   "l": "A startup isn't defined by being new or techy. It's a company designed to grow very fast — and that single fact shapes every decision.",
    "m": [
-    "Graham suggests picking one growth number and aiming for 5\u20137% a week. Tracking it every week gives a small team brutal focus: anything that doesn't move the number can wait.",
-    "It's also a hopeful frame \u2014 compounding small weekly wins turns into something enormous within a couple of years."
+    "Graham suggests picking one growth number and aiming for 5–7% a week. Tracking it every week gives a small team brutal focus: anything that doesn't move the number can wait.",
+    "It's also a hopeful frame — compounding small weekly wins turns into something enormous within a couple of years."
    ],
    "u": "https://paulgraham.com/growth.html",
    "b": 6,
@@ -67,10 +67,10 @@
   {
    "t": "founders",
    "h": "Default alive or default dead?",
-   "by": "Paul Graham \u00b7 essay, 2015",
+   "by": "Paul Graham · essay, 2015",
    "l": "One simple question every founder should be able to answer: if nothing changes, do you reach profitability before the money runs out?",
    "m": [
-    "Graham found many founders genuinely didn't know. Asking the question early turns panic into a plan \u2014 you can calculate it, then fix it while there's still time."
+    "Graham found many founders genuinely didn't know. Asking the question early turns panic into a plan — you can calculate it, then fix it while there's still time."
    ],
    "u": "https://paulgraham.com/aord.html",
    "b": 5,
@@ -81,11 +81,11 @@
   {
    "t": "founders",
    "h": "How to do great work",
-   "by": "Paul Graham \u00b7 essay, 2023",
-   "l": "A long, generous essay on the recipe behind great work in any field \u2014 art, science, sport or startups.",
+   "by": "Paul Graham · essay, 2023",
+   "l": "A long, generous essay on the recipe behind great work in any field — art, science, sport or startups.",
    "m": [
     "The core loop: choose work you have a natural aptitude for and deep interest in, learn enough to reach the frontier, then notice the gaps others ignore. Curiosity, delight and the urge to show off something impressive are the fuel.",
-    "He insists on keeping going even when the work feels small or unglamorous \u2014 consistent effort compounds far more than bursts of genius."
+    "He insists on keeping going even when the work feels small or unglamorous — consistent effort compounds far more than bursts of genius."
    ],
    "u": "https://paulgraham.com/greatwork.html",
    "b": 9,
@@ -96,8 +96,8 @@
   {
    "t": "founders",
    "h": "Returns are superlinear",
-   "by": "Paul Graham \u00b7 essay, 2023",
-   "l": "In most of life, effort and reward line up neatly. At the frontier they don't \u2014 the best results are wildly better than the merely good.",
+   "by": "Paul Graham · essay, 2023",
+   "l": "In most of life, effort and reward line up neatly. At the frontier they don't — the best results are wildly better than the merely good.",
    "m": [
     "Knowledge, audiences and companies all compound. That's why, Graham says, it pays to work on things that can grow and to keep learning for its own sake: you never know which curiosity snowballs."
    ],
@@ -110,11 +110,11 @@
   {
    "t": "founders",
    "h": "Schlep blindness",
-   "by": "Paul Graham \u00b7 essay, 2012",
+   "by": "Paul Graham · essay, 2012",
    "l": "Some of the biggest opportunities hide behind work so tedious that smart people's minds quietly skip over them.",
    "m": [
     "Stripe is his example: payments were such a painful mess that most programmers never even considered fixing them. The schlep itself was the moat.",
-    "Takeaway: when a problem makes you groan, look again \u2014 that groan might be a business."
+    "Takeaway: when a problem makes you groan, look again — that groan might be a business."
    ],
    "u": "https://paulgraham.com/schlep.html",
    "b": 5,
@@ -125,7 +125,7 @@
   {
    "t": "founders",
    "h": "How to be successful",
-   "by": "Sam Altman \u00b7 blog post, 2019",
+   "by": "Sam Altman · blog post, 2019",
    "l": "Thirteen compact lessons from running Y Combinator, starting with: compound yourself.",
    "m": [
     "Altman's list includes having almost too much self-belief, learning to think independently, getting good at selling your ideas, being willing to take risks, focusing hard, and working hard on the right things.",
@@ -140,11 +140,11 @@
   {
    "t": "founders",
    "h": "Airbnb survived by selling cereal",
-   "by": "Founder story \u00b7 2008",
-   "l": "Deep in debt and rejected by investors, Brian Chesky and Joe Gebbia designed election-themed cereal boxes \u2014 'Obama O's' and 'Cap'n McCain's' \u2014 and sold them to keep the company alive.",
+   "by": "Founder story · 2008",
+   "l": "Deep in debt and rejected by investors, Brian Chesky and Joe Gebbia designed election-themed cereal boxes — 'Obama O's' and 'Cap'n McCain's' — and sold them to keep the company alive.",
    "m": [
     "The stunt raised about $30,000 and, crucially, impressed Paul Graham, who said founders that scrappy were hard to kill. Airbnb joined YC in early 2009.",
-    "They then went door to door in New York, photographing hosts' apartments themselves \u2014 a textbook case of doing things that don't scale."
+    "They then went door to door in New York, photographing hosts' apartments themselves — a textbook case of doing things that don't scale."
    ],
    "u": "https://www.cnbc.com/2023/04/18/airbnb-ceo-says-he-wooed-first-investors-with-boxes-of-cereal.html",
    "b": 10,
@@ -155,8 +155,8 @@
   {
    "t": "quotes",
    "h": "Make something people want.",
-   "by": "Paul Graham \u00b7 Y Combinator's motto",
-   "l": "Four words that sit on every YC T-shirt \u2014 and settle most startup arguments.",
+   "by": "Paul Graham · Y Combinator's motto",
+   "l": "Four words that sit on every YC T-shirt — and settle most startup arguments.",
    "b": 8,
    "q": 1,
    "d": "2026-11-29",
@@ -165,7 +165,7 @@
   {
    "t": "quotes",
    "h": "Stay hungry. Stay foolish.",
-   "by": "Steve Jobs \u00b7 Stanford commencement, 2005",
+   "by": "Steve Jobs · Stanford commencement, 2005",
    "l": "Jobs borrowed the line from the back cover of the final Whole Earth Catalog and closed his speech with it.",
    "b": 9,
    "q": 1,
@@ -175,8 +175,8 @@
   {
    "t": "quotes",
    "h": "You can only connect the dots looking backwards.",
-   "by": "Steve Jobs \u00b7 Stanford commencement, 2005",
-   "l": "His case for trusting that today's detours \u2014 like a calligraphy class \u2014 will make sense later.",
+   "by": "Steve Jobs · Stanford commencement, 2005",
+   "l": "His case for trusting that today's detours — like a calligraphy class — will make sense later.",
    "b": 7,
    "q": 1,
    "d": "2026-11-29",
@@ -235,8 +235,8 @@
   {
    "t": "quotes",
    "h": "Ever tried. Ever failed. No matter. Try again. Fail again. Fail better.",
-   "by": "Samuel Beckett \u00b7 Worstward Ho, 1983",
-   "l": "A favourite line on founders' walls \u2014 and tattooed on tennis champion Stan Wawrinka's forearm.",
+   "by": "Samuel Beckett · Worstward Ho, 1983",
+   "l": "A favourite line on founders' walls — and tattooed on tennis champion Stan Wawrinka's forearm.",
    "b": 9,
    "q": 1,
    "d": "2026-11-29",
@@ -255,7 +255,7 @@
   {
    "t": "quotes",
    "h": "Hard work beats talent when talent doesn't work hard.",
-   "by": "Tim Notke \u00b7 basketball coach",
+   "by": "Tim Notke · basketball coach",
    "l": "Popularised by NBA star Kevin Durant, who credited it for his own rise.",
    "b": 6,
    "q": 1,
@@ -265,8 +265,8 @@
   {
    "t": "quotes",
    "h": "I wish upon you ample doses of pain and suffering.",
-   "by": "Jensen Huang \u00b7 Stanford SIEPR summit, 2024",
-   "l": "Nvidia's founder, explaining that resilience and character are forged in hard seasons \u2014 not easy ones.",
+   "by": "Jensen Huang · Stanford SIEPR summit, 2024",
+   "l": "Nvidia's founder, explaining that resilience and character are forged in hard seasons — not easy ones.",
    "u": "https://www.cnbc.com/2024/03/15/nvidia-ceo-huang-at-stanford-pain-and-suffering-breeds-success.html",
    "b": 8,
    "q": 1,
@@ -280,7 +280,7 @@
    "l": "Huang started at Denny's at 15, washing dishes and busing tables. In 1993 he and two co-founders sketched out Nvidia in a booth at a Denny's in San Jose.",
    "m": [
     "Nvidia nearly ran out of money in its early years after a chip bet went wrong. He has often recalled how close the young company came to running out of money.",
-    "He kept the humility of that first job \u2014 he still talks about how waiting tables taught him to work hard and treat every task as worth doing well."
+    "He kept the humility of that first job — he still talks about how waiting tables taught him to work hard and treat every task as worth doing well."
    ],
    "u": "https://fortune.com/2024/03/12/billionaire-nvidia-ceo-first-job-dennys/",
    "b": 9,
@@ -294,7 +294,7 @@
    "by": "Entrepreneur",
    "l": "After seven years selling fax machines door to door, Blakely cut the feet off her pantyhose, saw a product, and invested her $5,000 savings.",
    "m": [
-    "Mill after mill turned her down until one owner agreed \u2014 because his daughters thought it was a great idea. She wrote her own patent from a textbook.",
+    "Mill after mill turned her down until one owner agreed — because his daughters thought it was a great idea. She wrote her own patent from a textbook.",
     "Her dad used to ask the family at dinner what they'd failed at that week. If nobody had failed, he was disappointed. She credits that ritual for her fearlessness."
    ],
    "u": "https://www.cnbc.com/2019/04/03/self-made-billionaire-spanx-founder-sara-blakely-sold-fax-machines-before-making-it-big.html",
@@ -309,7 +309,7 @@
    "by": "Entrepreneur",
    "l": "Koum arrived in California from Ukraine at 16, lived with his mother on food stamps and swept floors at a grocery store.",
    "m": [
-    "Years later he co-founded WhatsApp with Brian Acton \u2014 who had himself been rejected for jobs at Twitter and Facebook.",
+    "Years later he co-founded WhatsApp with Brian Acton — who had himself been rejected for jobs at Twitter and Facebook.",
     "When Facebook bought WhatsApp in 2014, Koum signed the paperwork leaning against the door of the old Mountain View welfare office where he used to collect food stamps."
    ],
    "u": "https://phys.org/news/2014-02-whatsapp-founders-swap-struggle-billionaire.html",
@@ -325,7 +325,7 @@
    "l": "Over about five years in a garden shed, Dyson made 5,127 versions of his bagless vacuum while his family lived on his wife's art-teacher income.",
    "m": [
     "Every major manufacturer turned the design down. He licensed it in Japan, used the money to start his own company, and the cyclone vacuum became a bestseller in Britain.",
-    "He often says failure is the most important part of invention \u2014 each prototype was one step of learning."
+    "He often says failure is the most important part of invention — each prototype was one step of learning."
    ],
    "u": "https://www.london.edu/think/diie-innovation-icons-dyson",
    "b": 8,
@@ -335,7 +335,7 @@
   },
   {
    "t": "stories",
-   "h": "Melanie Perkins heard 'no' from 100+ investors \u2014 then built Canva",
+   "h": "Melanie Perkins heard 'no' from 100+ investors — then built Canva",
    "by": "Entrepreneur",
    "l": "A university tutor in Perth, Perkins watched students struggle with clunky design software and decided design should be simple for everyone.",
    "m": [
@@ -355,7 +355,7 @@
    "l": "Rahman lost his father at nine. The family got by renting out his father's instruments, and by 11 he was playing keyboards professionally to support them, often missing school.",
    "m": [
     "He later turned a garage studio in Chennai into a home for experimentation, broke through with 'Roja' in 1992, and reshaped Indian film music.",
-    "In 2009 he won two Academy Awards for 'Slumdog Millionaire' \u2014 and accepted with a line in Tamil about choosing love."
+    "In 2009 he won two Academy Awards for 'Slumdog Millionaire' — and accepted with a line in Tamil about choosing love."
    ],
    "u": "https://yourstory.com/2017/03/a-r-rahman-rags-to-riches",
    "b": 10,
@@ -367,9 +367,9 @@
    "t": "stories",
    "h": "J. K. Rowling: twelve rejections, one manuscript",
    "by": "Author",
-   "l": "A single mother living on state benefits in Edinburgh, Rowling wrote much of the first Harry Potter in caf\u00e9s.",
+   "l": "A single mother living on state benefits in Edinburgh, Rowling wrote much of the first Harry Potter in cafés.",
    "m": [
-    "The manuscript was rejected by a dozen publishers. Bloomsbury took it \u2014 reportedly after the chairman's eight-year-old daughter read the first chapter and demanded more.",
+    "The manuscript was rejected by a dozen publishers. Bloomsbury took it — reportedly after the chairman's eight-year-old daughter read the first chapter and demanded more.",
     "She later described that low point as a foundation: having hit rock bottom, she had nothing left to fear."
    ],
    "u": "https://www.biography.com/authors-writers/a99894286/jk-rowling-harry-potter-facts",
@@ -384,7 +384,7 @@
    "by": "Author",
    "l": "Working at a laundry and teaching while living in a trailer, King threw the first pages of 'Carrie' away in frustration.",
    "m": [
-    "His wife Tabitha fished them out, read them and told him to keep going. The novel became his first published book in 1974 \u2014 and his career took off from there."
+    "His wife Tabitha fished them out, read them and told him to keep going. The novel became his first published book in 1974 — and his career took off from there."
    ],
    "u": "https://www.bostonglobe.com/2024/04/04/special-projects/stephen-king-talks-about-first-horror-novel-carrie/",
    "b": 8,
@@ -410,9 +410,9 @@
    "t": "stories",
    "h": "Mary Kom: world champion after motherhood",
    "by": "Boxer",
-   "l": "From a farming family in Manipur, Mary Kom took up boxing despite her family's worries \u2014 and won world titles.",
+   "l": "From a farming family in Manipur, Mary Kom took up boxing despite her family's worries — and won world titles.",
    "m": [
-    "After having twins she was told her career was over. She came back to win more world championships, an Olympic bronze at London 2012 and, years later, a sixth world title \u2014 a record.",
+    "After having twins she was told her career was over. She came back to win more world championships, an Olympic bronze at London 2012 and, years later, a sixth world title — a record.",
     "Her message to young athletes: being a mother, from a small town, or a woman is not a limit."
    ],
    "u": "https://www.bloombergquint.com/quint/mary-kom-wins-world-championship-final",
@@ -428,7 +428,7 @@
    "l": "Released by Sheffield Wednesday as a teenager, Vardy played non-league football while working in a factory making medical splints.",
    "m": [
     "He moved up the divisions one by one, joined Leicester in 2012, and in 2015 set a Premier League record by scoring in 11 straight matches.",
-    "A season later Leicester \u2014 5,000-to-1 outsiders \u2014 won the title. The ultimate reminder that the path doesn't need to be straight."
+    "A season later Leicester — 5,000-to-1 outsiders — won the title. The ultimate reminder that the path doesn't need to be straight."
    ],
    "u": "https://www.football365.com/news/jamie-vardy-v-the-world-this-decades-greatest-story",
    "b": 10,
@@ -456,7 +456,7 @@
    "by": "Javelin thrower",
    "l": "As an overweight kid in a Haryana village, Chopra was sent to a stadium in Panipat to get fit. He picked up a javelin almost by chance.",
    "m": [
-    "In Tokyo he won India's first Olympic gold in track and field. He followed it with a world title in 2023 \u2014 proof that the start line can be anywhere."
+    "In Tokyo he won India's first Olympic gold in track and field. He followed it with a world title in 2023 — proof that the start line can be anywhere."
    ],
    "u": "https://theprint.in/pageturner/excerpt/neeraj-chopra-entered-sports-to-lose-weight-boys-would-tease-him-call-him-sarpanch/1865202",
    "b": 9,
@@ -481,10 +481,10 @@
   {
    "t": "interviews",
    "h": "Jeff Bezos and the 'regret minimisation framework'",
-   "by": "Interview \u00b7 recounted many times since the late 1990s",
+   "by": "Interview · recounted many times since the late 1990s",
    "l": "Weighing whether to quit a great Wall Street job to sell books online, Bezos imagined himself at 80 looking back.",
    "m": [
-    "He realised he'd never regret trying and failing at the internet \u2014 but he might regret never trying. That made the decision easy, and he left to start Amazon in 1994.",
+    "He realised he'd never regret trying and failing at the internet — but he might regret never trying. That made the decision easy, and he left to start Amazon in 1994.",
     "A tool you can borrow: when a choice scares you, ask which option your 80-year-old self would be prouder of."
    ],
    "u": "https://fortune.com/2026/11/03/jeff-bezos-regret-framework-career-guidance-quit-wall-street-found-amazon-now-billionaire/",
@@ -498,11 +498,11 @@
   {
    "t": "interviews",
    "h": "Steve Jobs: three stories at Stanford",
-   "by": "Commencement speech \u00b7 2005",
+   "by": "Commencement speech · 2005",
    "l": "Jobs told graduates about dropping out of college, being fired from Apple, and facing a cancer diagnosis.",
    "m": [
     "Getting fired, he said, turned out to be the best thing that could have happened to him: the heaviness of success was replaced by the lightness of being a beginner again. That period produced NeXT and Pixar.",
-    "His ask: don't settle \u2014 keep looking for work you love."
+    "His ask: don't settle — keep looking for work you love."
    ],
    "b": 10,
    "d": "2026-11-29",
@@ -514,10 +514,10 @@
   {
    "t": "interviews",
    "h": "Sara Blakely: 'What did you fail at this week?'",
-   "by": "Interviews \u00b7 various",
+   "by": "Interviews · various",
    "l": "Blakely has told the dinner-table story in countless interviews because it rewired how she sees failure.",
    "m": [
-    "Her father redefined failure as not trying, rather than as the outcome. She says that's why rejection never stopped her \u2014 it simply meant she'd been brave that week."
+    "Her father redefined failure as not trying, rather than as the outcome. She says that's why rejection never stopped her — it simply meant she'd been brave that week."
    ],
    "u": "https://www.entrepreneur.com/leadership/failure-is-not-trying-and-other-fatherly-advice-to/223772",
    "b": 8,
@@ -527,7 +527,7 @@
   {
    "t": "interviews",
    "h": "Jensen Huang on character built in hardship",
-   "by": "Stanford SIEPR Economic Summit \u00b7 2024",
+   "by": "Stanford SIEPR Economic Summit · 2024",
    "l": "Asked what he'd wish for students, Huang surprised the room by wishing them pain and suffering.",
    "m": [
     "His reasoning: people with very high expectations often have low resilience, and resilience is what matters in success. He said he still describes Nvidia's hardest early years with joy, because they shaped the company."
@@ -543,11 +543,11 @@
   {
    "t": "football",
    "h": "Tonight: Arsenal vs Manchester City at the Emirates",
-   "by": "Premier League \u00b7 Sun 29 Nov \u00b7 4:30pm UK / 10pm IST",
+   "by": "Premier League · Sun 29 Nov · 4:30pm UK / 10pm IST",
    "l": "The champions lead City by six points; a win would put them nine clear. Arsenal have the league's only 100% home record and its best defence.",
    "m": [
     "Arsenal have taken 16 of the last 18 points available, though they were held 2-2 at Newcastle last time out.",
-    "City won their first seven, then lost three in a row and drew 1-1 at home to Fulham \u2014 one point from their last 12. Haaland hasn't scored in three league games.",
+    "City won their first seven, then lost three in a row and drew 1-1 at home to Fulham — one point from their last 12. Haaland hasn't scored in three league games.",
     "Team news: Saka and Zubimendi are still out for Arsenal; Max Dowman is back from suspension. City are fully fit apart from Semenyo."
    ],
    "u": "https://www.sportsmole.co.uk/football/arsenal/preview/arsenal-vs-man-city-prediction-team-news-lineups_609996.html",
@@ -558,8 +558,8 @@
   {
    "t": "football",
    "h": "Matchweek 12 so far: Brentford hit four at Old Trafford",
-   "by": "Premier League \u00b7 27\u201328 Nov",
-   "l": "Forest 3-2 Chelsea \u00b7 Leeds 3-0 Coventry \u00b7 Man United 0-4 Brentford \u00b7 Ipswich 2-2 Aston Villa.",
+   "by": "Premier League · 27–28 Nov",
+   "l": "Forest 3-2 Chelsea · Leeds 3-0 Coventry · Man United 0-4 Brentford · Ipswich 2-2 Aston Villa.",
    "m": [
     "Morgan Gibbs-White scored twice, one a penalty, as Forest edged Chelsea on Friday night.",
     "Brentford spoiled Mauricio Pochettino's first home game in charge of United.",
@@ -573,8 +573,8 @@
   {
    "t": "football",
    "h": "Leeds win at Stamford Bridge for the first time since 1999",
-   "by": "Premier League \u00b7 Matchweek 11",
-   "l": "Leeds thrashed Chelsea 4-1 \u2014 their first away win against the Blues since December 1999, and their first four-goal haul there since 1970.",
+   "by": "Premier League · Matchweek 11",
+   "l": "Leeds thrashed Chelsea 4-1 — their first away win against the Blues since December 1999, and their first four-goal haul there since 1970.",
    "m": [
     "Elsewhere in Matchweek 11: Hull scored twice in stoppage time to beat Brighton 2-0, Liverpool beat Manchester United 4-0, and Bournemouth made it five league wins in a row."
    ],
@@ -586,7 +586,7 @@
   {
    "t": "football",
    "h": "An 18-year-old stars on his first Premier League start",
-   "by": "Premier League \u00b7 Matchweek 11",
+   "by": "Premier League · Matchweek 11",
    "l": "Luca Williams-Barnett shone for Tottenham in a 2-0 win over Ipswich, on the same weekend Brentford beat Everton 4-0 to climb to sixth.",
    "u": "https://www.hospitalitycentre.co.uk/premier-league-2026-27-gw11-review/",
    "b": 6,
@@ -597,13 +597,13 @@
    "t": "philosophy",
    "long": 1,
    "h": "Sisyphus and the boulder: finding joy in the climb",
-   "by": "Greek myth \u00b7 retold, with Albert Camus' reading",
-   "l": "The gods condemned Sisyphus to roll a huge stone up a hill forever. Every time he neared the top, it rolled back down. It sounds like the bleakest punishment ever invented \u2014 until you look at it another way.",
+   "by": "Greek myth · retold, with Albert Camus' reading",
+   "l": "The gods condemned Sisyphus to roll a huge stone up a hill forever. Every time he neared the top, it rolled back down. It sounds like the bleakest punishment ever invented — until you look at it another way.",
    "m": [
     "In the Greek story, Sisyphus was a clever king of Corinth who cheated death twice. As punishment, Zeus gave him a task with no end: push the boulder to the summit, watch it fall, walk back down, begin again.",
-    "For centuries this was read as a picture of futility. Then, in 1942, the French writer Albert Camus turned it around in his essay 'The Myth of Sisyphus'. He asked us to notice the walk back down the hill. In that moment, Sisyphus knows exactly what his fate is \u2014 and he chooses to go on anyway.",
+    "For centuries this was read as a picture of futility. Then, in 1942, the French writer Albert Camus turned it around in his essay 'The Myth of Sisyphus'. He asked us to notice the walk back down the hill. In that moment, Sisyphus knows exactly what his fate is — and he chooses to go on anyway.",
     "Camus' point was that meaning doesn't come from finally reaching the top. It comes from how we meet the work itself. The struggle toward the heights, he wrote, is enough to fill a person's heart. His famous last line asks us to imagine Sisyphus happy.",
-    "For anyone building something \u2014 a company, a career, a body, a skill \u2014 this is freeing. Most days the boulder rolls back a little: a deal falls through, a draft gets rejected, a match is lost. If your joy depends only on the summit, you'll be miserable most of the time. If it lives in the pushing, you've already won.",
+    "For anyone building something — a company, a career, a body, a skill — this is freeing. Most days the boulder rolls back a little: a deal falls through, a draft gets rejected, a match is lost. If your joy depends only on the summit, you'll be miserable most of the time. If it lives in the pushing, you've already won.",
     "Try it today: pick the hardest, most repetitive task on your list and do it as if it were the point, not the price."
    ],
    "u": "https://www.thecollector.com/imagine-sisyphus-happy/",
@@ -616,12 +616,12 @@
    "t": "philosophy",
    "long": 1,
    "h": "Arjuna's doubt: do your work, let go of the fruit",
-   "by": "India \u00b7 Bhagavad Gita \u00b7 retold",
+   "by": "India · Bhagavad Gita · retold",
    "l": "On the edge of the great battle of Kurukshetra, the warrior Arjuna lowers his bow. He can't bring himself to fight. His charioteer, Krishna, answers with one of the most influential teachings ever recorded.",
    "m": [
     "The Bhagavad Gita is a 700-verse conversation inside the Mahabharata. Arjuna, frozen by doubt and grief, asks Krishna what the right thing to do is.",
-    "Krishna's answer, often called karma yoga, is simple to say and hard to live: you have a right to your actions, but not to their results. Do your duty fully and well \u2014 and release your grip on the outcome.",
-    "This isn't permission to stop caring. It's the opposite. When your attention is on the result, fear and greed creep in: you play safe, you cut corners, you freeze. When your attention is on doing the work with excellence, the work itself gets better \u2014 and you stay steady whether you win or lose.",
+    "Krishna's answer, often called karma yoga, is simple to say and hard to live: you have a right to your actions, but not to their results. Do your duty fully and well — and release your grip on the outcome.",
+    "This isn't permission to stop caring. It's the opposite. When your attention is on the result, fear and greed creep in: you play safe, you cut corners, you freeze. When your attention is on doing the work with excellence, the work itself gets better — and you stay steady whether you win or lose.",
     "Athletes call this 'focusing on the process'. Founders call it 'controlling the controllables'. Thousands of years earlier, Krishna told a terrified warrior the same thing: act fully, then let go.",
     "A question to carry today: what would I do differently if I only cared about doing this well, not about how it turns out?"
    ],
@@ -635,11 +635,11 @@
    "t": "philosophy",
    "long": 1,
    "h": "The farmer whose horse ran away: 'Maybe'",
-   "by": "China \u00b7 Huainanzi, 2nd century BC \u00b7 retold",
+   "by": "China · Huainanzi, 2nd century BC · retold",
    "l": "An old man lived near the frontier. One day his horse ran off. 'What bad luck,' said his neighbours. The old man only said: 'Who knows if it is bad?'",
    "m": [
     "Months later the horse came home, bringing a fine wild horse with it. 'What good fortune!' said the neighbours. 'Who knows if it is good?' said the old man.",
-    "His son loved riding the new horse \u2014 until he fell and broke his leg. 'Such bad luck,' the neighbours sighed. The old man shrugged again.",
+    "His son loved riding the new horse — until he fell and broke his leg. 'Such bad luck,' the neighbours sighed. The old man shrugged again.",
     "A year later war came. The young men of the village were taken to fight, and most never returned. The son, with his injured leg, was spared.",
     "The story, known in Chinese as 'Sai Weng lost his horse', has become a proverb: a misfortune may turn out to be a blessing. It doesn't ask you to pretend bad things are good. It asks you to hold your judgements loosely, because you rarely see the whole chain.",
     "Every founder story in this feed has a 'maybe' moment: the rejection that forced a better pitch, the firing that led to Pixar, the release from a youth academy that led to a title-winning career."
@@ -654,13 +654,13 @@
    "t": "philosophy",
    "long": 1,
    "h": "Kisa Gotami and the mustard seed",
-   "by": "India \u00b7 Buddhist tradition \u00b7 retold",
+   "by": "India · Buddhist tradition · retold",
    "l": "Mad with grief, a young mother named Kisa Gotami carried her dead child from house to house, begging for medicine. Someone sent her to the Buddha.",
    "m": [
-    "The Buddha told her he could help. Bring me a handful of mustard seeds, he said \u2014 but only from a house where no one has ever died.",
+    "The Buddha told her he could help. Bring me a handful of mustard seeds, he said — but only from a house where no one has ever died.",
     "Kisa Gotami went door to door. Everyone was willing to give her seeds. But at every house, someone had lost a parent, a child, a husband, a friend.",
     "By evening she understood. She wasn't alone, and loss wasn't a punishment aimed at her. It was part of every life she touched. Her grief didn't disappear, but it softened into compassion, and she later became a respected nun.",
-    "The story is about grief, but its lesson reaches further: when we're struggling, we often feel uniquely cursed. Knock on a few doors \u2014 talk to other founders, athletes, artists \u2014 and you'll find almost everyone has carried something heavy. That shared weight is strangely lighter."
+    "The story is about grief, but its lesson reaches further: when we're struggling, we often feel uniquely cursed. Knock on a few doors — talk to other founders, athletes, artists — and you'll find almost everyone has carried something heavy. That shared weight is strangely lighter."
    ],
    "u": "https://accesstoinsight.org/noncanon/comy/thiga-10-01-ao0",
    "b": 8,
@@ -672,13 +672,13 @@
    "t": "philosophy",
    "long": 1,
    "h": "Epictetus: the enslaved man who taught emperors",
-   "by": "Greece & Rome \u00b7 real life, c. 50\u2013135 AD",
+   "by": "Greece & Rome · real life, c. 50–135 AD",
    "l": "Epictetus was born into slavery and is said to have walked with a limp all his life. He became one of the most influential teachers of Stoic philosophy.",
    "m": [
     "After gaining his freedom he taught in Rome, then in Nicopolis in Greece. He wrote nothing himself; his student Arrian recorded his lessons, which survive as the Discourses and the short handbook called the Enchiridion.",
     "His central idea opens the handbook: some things are within our power and some are not. Our judgements, choices and efforts are ours. Our body, reputation, wealth and other people's opinions are not fully ours.",
     "Peace comes, he taught, from putting your energy only where you have control. You can't decide whether the investor says yes; you can decide how well you prepare. You can't control the referee; you can control your next run.",
-    "A century later, Emperor Marcus Aurelius filled his private notebook \u2014 now the Meditations \u2014 with ideas he'd learned from Epictetus. A man who started life owned by another person ended up shaping how a Roman emperor thought."
+    "A century later, Emperor Marcus Aurelius filled his private notebook — now the Meditations — with ideas he'd learned from Epictetus. A man who started life owned by another person ended up shaping how a Roman emperor thought."
    ],
    "u": "https://dailystoic.com/Epictetus/",
    "b": 9,
@@ -689,8 +689,8 @@
   {
    "t": "philosophy",
    "h": "Odin gave an eye for wisdom",
-   "by": "Norse myth \u00b7 short",
-   "l": "The chief of the Norse gods went to M\u00edmir's well, whose water held deep knowledge. The price of a single drink was one of his eyes. Odin paid it without hesitation \u2014 a reminder that real wisdom usually costs something.",
+   "by": "Norse myth · short",
+   "l": "The chief of the Norse gods went to Mímir's well, whose water held deep knowledge. The price of a single drink was one of his eyes. Odin paid it without hesitation — a reminder that real wisdom usually costs something.",
    "u": "https://norse-mythology.org/?p=358",
    "b": 7,
    "d": "2026-11-29",
@@ -700,7 +700,7 @@
   {
    "t": "philosophy",
    "h": "Empty your cup",
-   "by": "Japan \u00b7 Zen story of Nan-in \u00b7 short",
+   "by": "Japan · Zen story of Nan-in · short",
    "l": "A professor visited a Zen master to learn. The master poured tea into his cup and kept pouring as it overflowed. 'It's full!' cried the professor. 'Like you,' said the master. 'How can I teach you unless you first empty your cup?'",
    "u": "https://www.psychologytoday.com/au/blog/black-belt-brain/202212/life-and-learning-require-empty-cup",
    "b": 8,
@@ -711,8 +711,8 @@
   {
    "t": "philosophy",
    "h": "Diogenes asks Alexander to step aside",
-   "by": "Ancient Greece \u00b7 anecdote \u00b7 short",
-   "l": "Alexander the Great found the philosopher Diogenes resting in the sun and asked if he could do anything for him. Diogenes asked him to stand out of his sunlight. Alexander walked away impressed \u2014 a lasting picture of wanting little, and so fearing little.",
+   "by": "Ancient Greece · anecdote · short",
+   "l": "Alexander the Great found the philosopher Diogenes resting in the sun and asked if he could do anything for him. Diogenes asked him to stand out of his sunlight. Alexander walked away impressed — a lasting picture of wanting little, and so fearing little.",
    "u": "https://historycollection.com/diogenes-and-alexander-the-great/",
    "b": 7,
    "d": "2026-11-29",
@@ -722,8 +722,8 @@
   {
    "t": "philosophy",
    "h": "Anansi and the pot of wisdom",
-   "by": "West Africa \u00b7 Akan folk tale \u00b7 short",
-   "l": "Anansi gathered all the world's wisdom into one great pot and tried to hide it at the top of a tall tree. With the pot hanging in front of him, he couldn't climb \u2014 until his son pointed out it would be easier tied to his back. Furious that he hadn't thought of it, Anansi threw the pot down; it broke on a rock, and wisdom spread across the world.",
+   "by": "West Africa · Akan folk tale · short",
+   "l": "Anansi gathered all the world's wisdom into one great pot and tried to hide it at the top of a tall tree. With the pot hanging in front of him, he couldn't climb — until his son pointed out it would be easier tied to his back. Furious that he hadn't thought of it, Anansi threw the pot down; it broke on a rock, and wisdom spread across the world.",
    "u": "https://www.surlalunefairytales.com/oldsite/books/africa/barker/howwisdom.html",
    "b": 8,
    "d": "2026-11-29",
@@ -732,9 +732,9 @@
   },
   {
    "t": "philosophy",
-   "h": "M\u0101ui slows the sun",
-   "by": "Polynesia \u00b7 M\u0101ori myth \u00b7 short",
-   "l": "The days were so short that people couldn't finish their work. M\u0101ui and his brothers wove strong ropes, snared the sun as it rose, and beat it until it agreed to cross the sky more slowly. The lesson: if the conditions are against you, change the conditions.",
+   "h": "Māui slows the sun",
+   "by": "Polynesia · Māori myth · short",
+   "l": "The days were so short that people couldn't finish their work. Māui and his brothers wove strong ropes, snared the sun as it rose, and beat it until it agreed to cross the sky more slowly. The lesson: if the conditions are against you, change the conditions.",
    "u": "https://www.teara.govt.nz/en/first-peoples-in-maori-tradition/1/2",
    "b": 7,
    "d": "2026-11-29",
@@ -744,8 +744,8 @@
   {
    "t": "philosophy",
    "h": "Robert the Bruce and the spider",
-   "by": "Scotland \u00b7 legend \u00b7 short",
-   "l": "Defeated and hiding in a cave, the Scottish king is said to have watched a spider fail again and again to swing its thread across a gap \u2014 then succeed. Inspired, he tried once more and went on to win at Bannockburn in 1314. Historians think the spider was added to his story centuries later, but the lesson has outlived the doubt.",
+   "by": "Scotland · legend · short",
+   "l": "Defeated and hiding in a cave, the Scottish king is said to have watched a spider fail again and again to swing its thread across a gap — then succeed. Inspired, he tried once more and went on to win at Bannockburn in 1314. Historians think the spider was added to his story centuries later, but the lesson has outlived the doubt.",
    "u": "https://discoverulsterscots.com/history-culture/robert-bruce-700/spider-legend",
    "b": 8,
    "d": "2026-11-29",
@@ -755,8 +755,8 @@
   {
    "t": "philosophy",
    "h": "Kintsugi: the beauty of the repair",
-   "by": "Japan \u00b7 tradition \u00b7 short",
-   "l": "Japanese craftsmen mend broken pottery with lacquer mixed with gold, so the cracks shine instead of hiding. The break becomes part of the object's story \u2014 and often makes it more valuable than before.",
+   "by": "Japan · tradition · short",
+   "l": "Japanese craftsmen mend broken pottery with lacquer mixed with gold, so the cracks shine instead of hiding. The break becomes part of the object's story — and often makes it more valuable than before.",
    "u": "https://www.weforum.org/stories/2019/11/japanese-art-principle-failure-success-kintsugi/",
    "b": 9,
    "d": "2026-11-29",
@@ -766,7 +766,7 @@
   {
    "t": "philosophy",
    "h": "Ubuntu: I am because we are",
-   "by": "Southern Africa \u00b7 philosophy \u00b7 short",
+   "by": "Southern Africa · philosophy · short",
    "l": "The Nguni idea of ubuntu says a person becomes a person through other people. Nelson Mandela and Archbishop Desmond Tutu often spoke of it: your success, your dignity and your humanity are bound up with everyone around you.",
    "u": "https://www.thecollector.com/ubuntu-philosophy-introduction/",
    "b": 8,
@@ -780,7 +780,7 @@
    "by": "Charlie Munger, borrowing from the mathematician Carl Jacobi",
    "l": "Stuck on how to succeed? Flip the question: what would guarantee failure? Then avoid those things.",
    "m": [
-    "Munger, Warren Buffett's long-time partner, loved this trick. To build a great life, list what makes a miserable one \u2014 resentment, unreliability, envy, not learning from others' mistakes \u2014 and steer clear. It's often easier to see the pits than the path."
+    "Munger, Warren Buffett's long-time partner, loved this trick. To build a great life, list what makes a miserable one — resentment, unreliability, envy, not learning from others' mistakes — and steer clear. It's often easier to see the pits than the path."
    ],
    "u": "https://fs.blog/mental-models/inversion/",
    "b": 9,
@@ -791,9 +791,9 @@
   {
    "t": "wisdom",
    "h": "The first principle: don't fool yourself",
-   "by": "Richard Feynman \u00b7 Caltech commencement, 1974",
+   "by": "Richard Feynman · Caltech commencement, 1974",
    "pull": "The first principle is that you must not fool yourself.",
-   "l": "The physicist's warning to graduates \u2014 and he added that you're the easiest person to fool.",
+   "l": "The physicist's warning to graduates — and he added that you're the easiest person to fool.",
    "m": [
     "Feynman argued that honest work means actively looking for the ways you might be wrong. For founders, that means seeking the data that could kill your idea, not just the data that flatters it."
    ],
@@ -806,10 +806,10 @@
   {
    "t": "wisdom",
    "h": "Kaizen: 1% better, every day",
-   "by": "Japan \u00b7 continuous improvement",
+   "by": "Japan · continuous improvement",
    "l": "Kaizen means 'change for the better'. Toyota made it famous: everyone, every day, makes small improvements.",
    "m": [
-    "Small gains compound. Get 1% better each day for a year and the improvements multiply far beyond 365%. The same maths that grows money grows skills, relationships and companies \u2014 the only requirement is to keep showing up."
+    "Small gains compound. Get 1% better each day for a year and the improvements multiply far beyond 365%. The same maths that grows money grows skills, relationships and companies — the only requirement is to keep showing up."
    ],
    "u": "https://mag.toyota.co.uk/kaizen",
    "b": 8,
@@ -832,8 +832,8 @@
   {
    "t": "wisdom",
    "h": "Life is long if you know how to use it",
-   "by": "Seneca \u00b7 On the Shortness of Life",
-   "l": "Seneca argued we don't have too little time \u2014 we waste too much of it. Life, used well, is long enough to accomplish great things.",
+   "by": "Seneca · On the Shortness of Life",
+   "l": "Seneca argued we don't have too little time — we waste too much of it. Life, used well, is long enough to accomplish great things.",
    "m": [
     "He criticised people who busy themselves with trivial errands, pleasing others and endless postponing. His remedy: treat your time as more precious than money, and start living now rather than 'someday'."
    ],
@@ -847,7 +847,7 @@
    "t": "proverbs",
    "q": 1,
    "h": "The best time to plant a tree was 20 years ago. The second best time is now.",
-   "by": "Proverb \u00b7 often called Chinese",
+   "by": "Proverb · often called Chinese",
    "l": "For anyone who feels they've started too late.",
    "b": 9,
    "d": "2026-11-29",
@@ -878,7 +878,7 @@
    "q": 1,
    "h": "Boond boond se sagar banta hai.",
    "by": "Hindi proverb",
-   "l": "Drop by drop, an ocean is made \u2014 small daily efforts add up to something vast.",
+   "l": "Drop by drop, an ocean is made — small daily efforts add up to something vast.",
    "b": 9,
    "d": "2026-11-29",
    "id": "2026-11-29-065"
@@ -888,7 +888,7 @@
    "q": 1,
    "h": "Fall seven times, stand up eight.",
    "by": "Japanese proverb",
-   "l": "Nana korobi ya oki \u2014 the eighth rise is the one that counts.",
+   "l": "Nana korobi ya oki — the eighth rise is the one that counts.",
    "b": 8,
    "d": "2026-11-29",
    "id": "2026-11-29-066"
@@ -897,7 +897,7 @@
    "t": "proverbs",
    "q": 1,
    "h": "The journey of a thousand miles begins with a single step.",
-   "by": "Laozi \u00b7 Tao Te Ching",
+   "by": "Laozi · Tao Te Ching",
    "l": "Big goals are only ever reached one step at a time.",
    "b": 8,
    "d": "2026-11-29",
@@ -908,7 +908,7 @@
    "q": 1,
    "h": "Little by little, a little becomes a lot.",
    "by": "Tanzanian proverb",
-   "l": "Haba na haba hujaza kibaba \u2014 in Swahili, little by little fills the measure.",
+   "l": "Haba na haba hujaza kibaba — in Swahili, little by little fills the measure.",
    "b": 7,
    "d": "2026-11-29",
    "id": "2026-11-29-068"
@@ -918,7 +918,7 @@
    "q": 1,
    "h": "Rome wasn't built in a day.",
    "by": "Medieval proverb",
-   "l": "Great things take time \u2014 and so does anything worth building.",
+   "l": "Great things take time — and so does anything worth building.",
    "b": 6,
    "d": "2026-11-29",
    "id": "2026-11-29-069"
@@ -928,7 +928,7 @@
    "q": 1,
    "h": "No one steps in the same river twice.",
    "by": "After Heraclitus",
-   "l": "Everything changes \u2014 you included. That's the good news.",
+   "l": "Everything changes — you included. That's the good news.",
    "b": 7,
    "d": "2026-11-29",
    "id": "2026-11-29-070"
@@ -962,54 +962,10 @@
    "art": "chart"
   },
   {
-   "t": "positive",
-   "h": "Days after a CPR class, a teen saved a newborn",
-   "by": "New Jersey \u00b7 Nov 2026",
-   "l": "A teen who had finished CPR training just two days earlier revived a three-week-old baby who had stopped breathing. The baby was crying and conscious when paramedics arrived.",
-   "u": "https://www.nbcphiladelphia.com/news/local/nj-teen-uses-cpr-training-to-save-newborns-life-just-days-after-class/4490089/",
-   "b": 9,
-   "d": "2026-11-29",
-   "id": "2026-11-29-073",
-   "art": "heart"
-  },
-  {
-   "t": "positive",
-   "h": "Five people survived three months adrift at sea",
-   "by": "Pacific \u00b7 Nov 2026",
-   "l": "Missing since July, their boat finally ran ashore on an island in Kiribati \u2014 and all five were alive.",
-   "u": "https://www.nytimes.com/2026/11/04/world/asia/micronesia-boat-survivors-found.html",
-   "b": 8,
-   "d": "2026-11-29",
-   "id": "2026-11-29-074",
-   "art": "wave"
-  },
-  {
-   "t": "positive",
-   "h": "Minnesota reaches an 'effective end' to veteran homelessness",
-   "by": "USA \u00b7 Nov 2026",
-   "l": "A decades-long goal was reached when Ramsey County became the last community in the state to hit the mark.",
-   "u": "https://kstp.com/kstp-news/top-news/minnesota-announces-effective-end-to-veteran-homelessness-achieving-decades-long-goal/",
-   "b": 7,
-   "d": "2026-11-29",
-   "id": "2026-11-29-075",
-   "art": "heart"
-  },
-  {
-   "t": "positive",
-   "h": "Musicians now play at children's hospital bedsides",
-   "by": "Tennessee \u00b7 Nov 2026",
-   "l": "Singer Kelsea Ballerini launched a programme at Dolly Parton Children's Hospital that brings volunteer musicians to perform for young patients.",
-   "u": "https://www.wbir.com/article/news/local/knoxville/knoxville-native-kelsea-ballerini-launches-new-program/51-95fa5ae0-acc5-497e-abfb-a73dc89ba11a",
-   "b": 7,
-   "d": "2026-11-29",
-   "id": "2026-11-29-076",
-   "art": "guitar"
-  },
-  {
    "t": "wisdom",
    "h": "Feynman: the joy of finding things out",
-   "by": "Richard Feynman \u00b7 BBC, 1981 \u00b7 video",
-   "l": "The Nobel physicist on curiosity, doubt, and why the fun is in the figuring out \u2014 not the prizes.",
+   "by": "Richard Feynman · BBC, 1981 · video",
+   "l": "The Nobel physicist on curiosity, doubt, and why the fun is in the figuring out — not the prizes.",
    "v": "https://www.youtube.com/watch?v=Bgaw9qe7DEE",
    "vlen": "50 min",
    "vsrc": "YouTube",
@@ -1020,8 +976,8 @@
   {
    "t": "wisdom",
    "h": "Feynman: physics is fun to imagine",
-   "by": "Richard Feynman \u00b7 BBC, 1983 \u00b7 video",
-   "l": "From his armchair, Feynman explains fire, magnets and rubber bands \u2014 a masterclass in seeing the ordinary with wonder.",
+   "by": "Richard Feynman · BBC, 1983 · video",
+   "l": "From his armchair, Feynman explains fire, magnets and rubber bands — a masterclass in seeing the ordinary with wonder.",
    "v": "https://www.youtube.com/watch?v=aXtnYnoutKk",
    "vlen": "1 hr",
    "vsrc": "YouTube",
@@ -1031,8 +987,8 @@
   },
   {
    "t": "founders",
-   "h": "How to Start a Startup \u2014 the full Stanford course",
-   "by": "Sam Altman, Paul Graham & YC partners \u00b7 2014 \u00b7 video series",
+   "h": "How to Start a Startup — the full Stanford course",
+   "by": "Sam Altman, Paul Graham & YC partners · 2014 · video series",
    "l": "Twenty free lectures from YC's Stanford class: ideas, product, team, growth, fundraising. Lecture 1 with Sam Altman and Dustin Moskovitz is the place to start.",
    "v": "https://startupclass.github.io",
    "vlen": "20 lectures",
@@ -1045,11 +1001,11 @@
    "t": "india",
    "art": "chart",
    "h": "Zerodha: built with zero outside money, launched in a market slump",
-   "by": "Nithin & Nikhil Kamath \u00b7 Bengaluru",
-   "l": "Nithin Kamath traded for about 12 years \u2014 including a stretch working at a call centre \u2014 before starting Zerodha on 15 August 2010, right in the middle of a trading lull after the 2009 crash.",
+   "by": "Nithin & Nikhil Kamath · Bengaluru",
+   "l": "Nithin Kamath traded for about 12 years — including a stretch working at a call centre — before starting Zerodha on 15 August 2010, right in the middle of a trading lull after the 2009 crash.",
    "m": [
     "Instead of raising venture money, the brothers bootstrapped. Their flat, low-fee model for traders went against how brokers made money at the time.",
-    "Zerodha grew into India's biggest stockbroker without outside investors. Nithin has said he likes the freedom bootstrapping gives \u2014 proof that patience and profit can be a strategy, not a compromise."
+    "Zerodha grew into India's biggest stockbroker without outside investors. Nithin has said he likes the freedom bootstrapping gives — proof that patience and profit can be a strategy, not a compromise."
    ],
    "u": "https://yourstory.com/2020/03/matrix-moments-nithin-kamath-zerodha",
    "id": "2026-11-29-n00",
@@ -1059,9 +1015,9 @@
   {
    "t": "india",
    "art": "book",
-   "h": "Flipkart started with \u20b94 lakh and two founders delivering books themselves",
-   "by": "Sachin & Binny Bansal \u00b7 Bengaluru, 2007",
-   "l": "Two IIT Delhi engineers left Amazon and started an online bookstore from a two-bedroom flat in Koramangala, with \u20b94 lakh of their own money.",
+   "h": "Flipkart started with ₹4 lakh and two founders delivering books themselves",
+   "by": "Sachin & Binny Bansal · Bengaluru, 2007",
+   "l": "Two IIT Delhi engineers left Amazon and started an online bookstore from a two-bedroom flat in Koramangala, with ₹4 lakh of their own money.",
    "m": [
     "In the early days they packed orders and delivered books themselves. To win the trust of Indians nervous about paying online, they leaned on cash on delivery.",
     "That trust-first approach turned a tiny bookstore into India's largest e-commerce company."
@@ -1075,8 +1031,8 @@
    "t": "india",
    "art": "chat",
    "h": "Zomato began with a pile of menus in an office cafeteria",
-   "by": "Deepinder Goyal & Pankaj Chaddah \u00b7 Delhi, 2008",
-   "l": "At Bain & Company, colleagues queued to flip through a stack of takeaway menus. Deepinder Goyal scanned them and put them on the office intranet \u2014 and people used it constantly.",
+   "by": "Deepinder Goyal & Pankaj Chaddah · Delhi, 2008",
+   "l": "At Bain & Company, colleagues queued to flip through a stack of takeaway menus. Deepinder Goyal scanned them and put them on the office intranet — and people used it constantly.",
    "m": [
     "That small fix became Foodiebay in 2008, a site of scanned menus from around 1,200 Delhi NCR restaurants. They bootstrapped it at first, and renamed it Zomato in 2010.",
     "In 2021 it became the first Indian unicorn to list on the stock market. The lesson: solve a small, annoying problem you see every day."
@@ -1090,10 +1046,10 @@
    "t": "india",
    "art": "keys",
    "h": "Ilaiyaraaja: from a village of folk songs to a symphony in London",
-   "by": "Composer \u00b7 Pannaipuram, Tamil Nadu",
+   "by": "Composer · Pannaipuram, Tamil Nadu",
    "l": "Born into a poor family in the village of Pannaipuram, Ilaiyaraaja grew up surrounded by Tamil folk music and worked in film orchestras for years before getting his break.",
    "m": [
-    "His first film as composer, Annakili (1976), sounded like nothing before it \u2014 folk melodies with modern orchestration. It changed how Tamil film music was made.",
+    "His first film as composer, Annakili (1976), sounded like nothing before it — folk melodies with modern orchestration. It changed how Tamil film music was made.",
     "Decades later, in 2025, he became the first Asian to present a Western classical symphony of his own in London. Roots, practised for years, became the edge."
    ],
    "u": "https://thewire.in/the-arts/an-artiste-of-the-millennium-ilaiyaraaja-at-75",
@@ -1105,8 +1061,8 @@
    "t": "india",
    "art": "mountain",
    "h": "Mithali Raj played 23 years for a sport the world ignored",
-   "by": "Cricketer \u00b7 India",
-   "l": "At 16, in 1999, she scored an unbeaten 114 on her ODI debut \u2014 at a time when women's cricket in India was cash-strapped and barely noticed.",
+   "by": "Cricketer · India",
+   "l": "At 16, in 1999, she scored an unbeaten 114 on her ODI debut — at a time when women's cricket in India was cash-strapped and barely noticed.",
    "m": [
     "She kept going for 23 years, finishing with 10,868 international runs, the most by any woman, and became the only Indian captain to lead a side to two World Cup finals.",
     "Her successor as captain said that when she started, Mithali's was the only name she'd ever heard in women's cricket. Persistence can build a whole path for others."
@@ -1119,12 +1075,12 @@
   {
    "t": "india",
    "art": "pitch",
-   "h": "Sunil Chhetri was rejected abroad \u2014 then became India's all-time top scorer",
-   "by": "Footballer \u00b7 India",
+   "h": "Sunil Chhetri was rejected abroad — then became India's all-time top scorer",
+   "by": "Footballer · India",
    "l": "A three-day trial at Coventry City didn't work out, his spell in the US with Kansas City brought one appearance, and at Sporting Lisbon in 2012 he was sent to the B team.",
    "m": [
     "Early in his career in Kolkata, the pressure was so heavy he cried and thought about quitting; his family helped him through.",
-    "He kept coming back and became India's record goalscorer \u2014 when he first retired in 2024, only Ronaldo and Messi had more international goals among active players."
+    "He kept coming back and became India's record goalscorer — when he first retired in 2024, only Ronaldo and Messi had more international goals among active players."
    ],
    "u": "https://www.asianage.com/sports/football/190420/when-sunil-chhetri-was-told-by-lisbon-coach-to-go-to-b-team.html",
    "id": "2026-11-29-n05",
@@ -1135,8 +1091,8 @@
    "t": "ancient",
    "q": 1,
    "h": "Even if fate stands against you, effort always pays its wages.",
-   "orig": "\u0ba4\u0bc6\u0baf\u0bcd\u0bb5\u0ba4\u0bcd\u0ba4\u0bbe\u0ba9\u0bcd \u0b86\u0b95\u0bbe \u0ba4\u0bc6\u0ba9\u0bbf\u0ba9\u0bc1\u0bae\u0bcd \u0bae\u0bc1\u0baf\u0bb1\u0bcd\u0b9a\u0bbf\u0ba4\u0ba9\u0bcd \u0bae\u0bc6\u0baf\u0bcd\u0bb5\u0bb0\u0bc1\u0ba4\u0bcd\u0ba4\u0b95\u0bcd \u0b95\u0bc2\u0bb2\u0bbf \u0ba4\u0bb0\u0bc1\u0bae\u0bcd \u2014 Thirukkural 619",
-   "by": "Thiruvalluvar \u00b7 Thirukkural, chapter on effort",
+   "orig": "தெய்வத்தான் ஆகா தெனினும் முயற்சிதன் மெய்வருத்தக் கூலி தரும் — Thirukkural 619",
+   "by": "Thiruvalluvar · Thirukkural, chapter on effort",
    "l": "Valluvar's promise to anyone who works hard: the result may not come the way you planned, but the effort itself is never wasted.",
    "u": "https://gurudeva.org/media/books/tirukural/web/pg_273.html",
    "id": "2026-11-29-n06",
@@ -1147,8 +1103,8 @@
    "t": "ancient",
    "q": 1,
    "h": "Do tomorrow's work today, and today's work now.",
-   "orig": "Kaal kare so aaj kar, aaj kare so ab \u2014 Kabir",
-   "by": "Kabir \u00b7 15th-century doha",
+   "orig": "Kaal kare so aaj kar, aaj kare so ab — Kabir",
+   "by": "Kabir · 15th-century doha",
    "l": "Kabir's cure for procrastination: the moment may pass, so don't wait for 'someday'.",
    "u": "https://daakvaak.com/postcards/lessons-on-mindfulness-kabirs-poetry",
    "id": "2026-11-29-n07",
@@ -1158,11 +1114,11 @@
   {
    "t": "ancient",
    "q": 1,
-   "h": "Slowly, O mind \u2014 everything happens in its own time. The gardener may pour a hundred pots, but fruit comes only in its season.",
-   "orig": "Dheere dheere re mana, dheere sab kuch hoye; maali seenche sau ghada, ritu aaye phal hoye \u2014 Kabir",
-   "by": "Kabir \u00b7 doha on patience",
+   "h": "Slowly, O mind — everything happens in its own time. The gardener may pour a hundred pots, but fruit comes only in its season.",
+   "orig": "Dheere dheere re mana, dheere sab kuch hoye; maali seenche sau ghada, ritu aaye phal hoye — Kabir",
+   "by": "Kabir · doha on patience",
    "l": "The other half of hard work: keep watering, and trust the season.",
-   "u": "https://www.mandarkaranjkar.com/kabir-doha-patience-\u0927\u0940\u0930\u0947-\u0927\u0940\u0930\u0947-\u0930\u0947-\u092e\u0928\u093e-\u0927\u0940\u0930\u0947-\u0938/",
+   "u": "https://www.mandarkaranjkar.com/kabir-doha-patience-धीरे-धीरे-रे-मना-धीरे-स/",
    "id": "2026-11-29-n08",
    "d": "2026-11-29",
    "b": 8
@@ -1171,9 +1127,9 @@
    "t": "ancient",
    "q": 1,
    "h": "Arise, awake, seek out the great and learn from them.",
-   "orig": "\u0909\u0924\u094d\u0924\u093f\u0937\u094d\u0920\u0924 \u091c\u093e\u0917\u094d\u0930\u0924 \u092a\u094d\u0930\u093e\u092a\u094d\u092f \u0935\u0930\u093e\u0928\u094d\u0928\u093f\u092c\u094b\u0927\u0924 \u2014 Katha Upanishad 1.3.14",
-   "by": "Katha Upanishad \u00b7 made famous by Swami Vivekananda",
-   "l": "Vivekananda freely rendered it as 'Arise, awake, and stop not till the goal is reached'. The verse goes on to say the path is as sharp as a razor's edge \u2014 hard, but worth walking.",
+   "orig": "उत्तिष्ठत जाग्रत प्राप्य वरान्निबोधत — Katha Upanishad 1.3.14",
+   "by": "Katha Upanishad · made famous by Swami Vivekananda",
+   "l": "Vivekananda freely rendered it as 'Arise, awake, and stop not till the goal is reached'. The verse goes on to say the path is as sharp as a razor's edge — hard, but worth walking.",
    "u": "https://sanskritdocuments.org/doc_z_misc_general/uttiShThatajAgrata.html",
    "id": "2026-11-29-n09",
    "d": "2026-11-29",
@@ -1183,9 +1139,9 @@
    "t": "ancient",
    "q": 1,
    "h": "You have a right to your work, but never to its fruits.",
-   "orig": "\u0915\u0930\u094d\u092e\u0923\u094d\u092f\u0947\u0935\u093e\u0927\u093f\u0915\u093e\u0930\u0938\u094d\u0924\u0947 \u092e\u093e \u092b\u0932\u0947\u0937\u0941 \u0915\u0926\u093e\u091a\u0928 \u2014 Bhagavad Gita 2.47",
-   "by": "Bhagavad Gita \u00b7 Krishna to Arjuna",
-   "l": "Give your full effort and let go of the outcome \u2014 the heart of karma yoga.",
+   "orig": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन — Bhagavad Gita 2.47",
+   "by": "Bhagavad Gita · Krishna to Arjuna",
+   "l": "Give your full effort and let go of the outcome — the heart of karma yoga.",
    "u": "https://www.ebsco.com/research-starters/literature-and-writing/bhagavad-gita",
    "id": "2026-11-29-n10",
    "d": "2026-11-29",
@@ -1194,14 +1150,14 @@
   {
    "t": "books",
    "art": "book",
-   "h": "Shoe Dog \u2014 Phil Knight",
-   "by": "Book \u00b7 founder memoir of Nike",
+   "h": "Shoe Dog — Phil Knight",
+   "by": "Book · founder memoir of Nike",
    "l": "The most honest startup memoir out there: years of cash crunches, angry bankers and near-collapse behind a brand that now looks inevitable.",
    "m": [
-    "1. Start with a 'crazy idea' you can't stop thinking about \u2014 Knight's was importing quality running shoes from Japan.",
+    "1. Start with a 'crazy idea' you can't stop thinking about — Knight's was importing quality running shoes from Japan.",
     "2. Sell it yourself: he sold the first shoes from the boot of his car at track meets.",
     "3. Partners matter: his old running coach, Bill Bowerman, became his co-founder and obsessive product tinkerer.",
-    "4. Cash flow can kill a growing company \u2014 Knight was nearly sunk by success more than once.",
+    "4. Cash flow can kill a growing company — Knight was nearly sunk by success more than once.",
     "5. The journey, not the finish line, is the reward."
    ],
    "buy": "https://www.amazon.in/s?k=Shoe+Dog+Phil+Knight",
@@ -1212,12 +1168,12 @@
   {
    "t": "books",
    "art": "rocket",
-   "h": "Wings of Fire \u2014 A. P. J. Abdul Kalam",
-   "by": "Book \u00b7 autobiography",
-   "l": "From a boatman's son in Rameswaram to leading India's rocket programmes \u2014 told simply, warmly, and full of lessons on teamwork.",
+   "h": "Wings of Fire — A. P. J. Abdul Kalam",
+   "by": "Book · autobiography",
+   "l": "From a boatman's son in Rameswaram to leading India's rocket programmes — told simply, warmly, and full of lessons on teamwork.",
    "m": [
     "1. Background is not destiny: Kalam's childhood was modest, but his teachers and family fed his curiosity.",
-    "2. Failure is part of the mission \u2014 the first SLV-3 launch failed before the second succeeded.",
+    "2. Failure is part of the mission — the first SLV-3 launch failed before the second succeeded.",
     "3. Great leaders take the blame for failure and give the team credit for success; Kalam saw his mentor Satish Dhawan do exactly that.",
     "4. Dream big, then break the dream into daily work."
    ],
@@ -1229,12 +1185,12 @@
   {
    "t": "books",
    "art": "bulb",
-   "h": "Man's Search for Meaning \u2014 Viktor Frankl",
-   "by": "Book \u00b7 psychiatrist and Holocaust survivor",
+   "h": "Man's Search for Meaning — Viktor Frankl",
+   "by": "Book · psychiatrist and Holocaust survivor",
    "l": "Short, devastating and somehow hopeful. Frankl survived Nazi concentration camps and came out with one big idea: we can always choose how we respond.",
    "m": [
     "1. Circumstances can take almost everything, but not your freedom to choose your attitude.",
-    "2. People who had a 'why' \u2014 someone to return to, work to finish \u2014 could bear almost any 'how'.",
+    "2. People who had a 'why' — someone to return to, work to finish — could bear almost any 'how'.",
     "3. Meaning comes from work you care about, from love, and from facing suffering with courage.",
     "4. Don't aim at success; pursue something meaningful and success follows as a side effect."
    ],
@@ -1246,12 +1202,12 @@
   {
    "t": "books",
    "art": "scroll",
-   "h": "Meditations \u2014 Marcus Aurelius",
-   "by": "Book \u00b7 a Roman emperor's private journal",
+   "h": "Meditations — Marcus Aurelius",
+   "by": "Book · a Roman emperor's private journal",
    "l": "Notes the most powerful man in the world wrote only for himself, reminding himself every day how to stay calm, fair and useful.",
    "m": [
     "1. Focus only on what is in your control: your judgements and your actions.",
-    "2. Expect difficult people each morning \u2014 and don't let them change who you are.",
+    "2. Expect difficult people each morning — and don't let them change who you are.",
     "3. Do the task in front of you as if it were the last of your life: carefully, without drama.",
     "4. Your life is shaped by the quality of your thoughts."
    ],
@@ -1264,7 +1220,7 @@
    "t": "onthisday",
    "art": "chip",
    "h": "29 November 1972: Pong launches the video game industry",
-   "by": "On this day \u00b7 Atari, California",
+   "by": "On this day · Atari, California",
    "l": "Atari released Pong, a simple bat-and-ball game. It had first been tested at Andy Capp's tavern in Sunnyvale, where it earned far more than the other machines.",
    "m": [
     "From a tiny start, Atari made its first million from Pong. The industry it kicked off is now worth more than $200 billion a year.",
@@ -1278,9 +1234,9 @@
   {
    "t": "comeback",
    "art": "mountain",
-   "h": "Lost his first five finals \u2014 then won a Masters 1000",
-   "by": "Tennis \u00b7 Alejandro Davidovich Fokina \u00b7 Oct 2026",
-   "l": "Davidovich Fokina had lost every one of his first five ATP finals. Back from two months out with a back injury, he won the Shanghai Masters \u2014 his biggest title \u2014 coming from a set down in the final.",
+   "h": "Lost his first five finals — then won a Masters 1000",
+   "by": "Tennis · Alejandro Davidovich Fokina · Oct 2026",
+   "l": "Davidovich Fokina had lost every one of his first five ATP finals. Back from two months out with a back injury, he won the Shanghai Masters — his biggest title — coming from a set down in the final.",
    "m": [
     "It was his third title of 2026. Five losses in finals didn't define him; the sixth chance did."
    ],
