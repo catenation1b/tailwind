@@ -14,7 +14,7 @@
 <meta name="apple-mobile-web-app-title" content="Tailwind">
 <meta name="theme-color" content="#ff4f3a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <style>
 /* VOICE: a personal morning paper that wakes you up — warm, direct, no doom.
    IDEA: a sports-and-founders fan zine: front page "spark" + topic boards like a forum.
@@ -205,13 +205,45 @@ button,a,.chip,.topic{touch-action:manipulation;-webkit-tap-highlight-color:tran
  .acts .ic{margin-right:5px}
  .feedhead h1{font-size:28px;letter-spacing:-.025em}
 }
+
+/* ---- frontend-design pass ----
+   Idea: a morning tailwind. One loud thing: the coral spark set in tall, condensed Archivo like a stadium scoreboard.
+   Everything else is quiet: white page, serif reading text, hierarchy by type and space, not by boxes. */
+:root{--wd-tall:"wdth" 72;--wd-head:"wdth" 88}
+.spark blockquote{font-family:"Archivo",sans-serif;font-variation-settings:var(--wd-tall);font-weight:850;font-size:clamp(40px,7vw,84px);line-height:.96;letter-spacing:-.01em;max-width:16ch}
+.feedhead h1{font-variation-settings:var(--wd-tall);font-weight:850;letter-spacing:-.005em}
+.post h3,.sheet .body h2,.card h2,.t5 h2{font-variation-settings:var(--wd-head)}
+.logo{font-variation-settings:"wdth" 80;font-weight:850;letter-spacing:0}
+.spark small{font-weight:600;opacity:.8}
+/* Today's 5: a ranked list, so the numbers carry meaning. Plum block, sun numerals. No card chrome. */
+.card.t5{background:var(--plum);color:#fff;border:0;border-radius:0;margin:0 0 22px;padding:20px 20px 16px}
+.t5 .cardhead h2{color:#fff;font-size:22px}
+.t5 .streak{background:transparent;color:var(--sun);padding:0;display:inline-flex;align-items:center;gap:6px}
+.t5 .streak svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.t5list{list-style:none;padding:0!important;margin:10px 0 0!important;counter-reset:t5}
+.t5list li{counter-increment:t5;display:grid;grid-template-columns:34px 1fr;align-items:baseline;margin:0!important;padding:9px 0;border-top:1px solid rgb(255 255 255/.14)}
+.t5list li::before{content:counter(t5);font:850 26px/1 "Archivo",sans-serif;font-variation-settings:var(--wd-tall);color:var(--sun)}
+.t5list .linkish{color:#fff;font-size:16px;line-height:1.35;display:block}
+.t5list .dot{display:none}
+/* Journal prompt: a notebook page, not a card. */
+.card.journalcard{border:0;border-radius:0;background:transparent;padding:4px 0 6px 16px;border-left:3px solid var(--coral);margin:0 0 22px}
+.journalcard textarea{background:repeating-linear-gradient(transparent 0 31px,var(--line) 31px 32px);line-height:32px;border-radius:0;border:0;border-bottom:1px solid var(--line);padding:0 2px;font-size:17px}
+/* Sunday recap and the week/journal views: plain sections divided by space and a hairline. */
+.card{border:0;border-radius:0;background:transparent;padding:16px 0;margin:0;border-top:1px solid var(--line)}
+.card.recapcard{border-top:0;border-left:3px solid var(--sun);padding:6px 0 6px 16px;margin:0 0 22px}
+.card.jentry{padding:14px 0}
+.feedhead+.tools+#top>.card.t5:first-child{margin-top:4px}
+@media(max-width:600px){.card.t5{margin:0 -16px 22px;padding:20px 16px 14px}}
+.btn.solid{color:#fff}
+.media .vlabel{font-weight:600}
+@media(max-width:600px){.sun{opacity:.4;right:-140px}}
 </style>
 </head>
 <body>
 <header class="top"><div class="in">
   <div class="logo"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1b0d0a"/><g stroke="#ffd23f" stroke-width="2" stroke-linecap="round"><path d="M16 7v3M9.5 9.5l2 2M22.5 9.5l-2 2M6.5 16h2.5M23 16h2.5"/></g><path d="M10 19a6 6 0 0 1 12 0z" fill="#ffd23f"/><path d="M8 23h11M13 26h11" stroke="#ff4f3a" stroke-width="2" stroke-linecap="round"/></svg>Tailwind</div>
   <div class="date" id="date"></div>
-  <button class="hbtn" id="reelsBtn">▶ Reels</button>
+  <button class="hbtn" id="reelsBtn">Reels</button>
   <button class="hbtn" id="install" hidden>Install app</button>
 </div></header>
 
@@ -255,7 +287,7 @@ button,a,.chip,.topic{touch-action:manipulation;-webkit-tap-highlight-color:tran
     </div>
     <div id="top"></div>
     <div id="feed"></div>
-    <p class="note">Quotes are short and credited; essays, interviews and stories are summarised in my own words — tap “Read the original” for the full piece. New posts are added every morning.</p>
+    <p class="note">Quotes are short and credited; essays, interviews and stories are summarised in my own words — tap Article for the full piece. New posts are added every morning.</p>
   </section>
 </main>
 <nav class="tabbar" aria-label="Sections">
@@ -354,7 +386,7 @@ function initSpark(){
 function spark(){if(!quotes.length)return;const p=quotes[hist[pos]];
  $("sparkQ").textContent=p.q?p.h:p.h;$("sparkA").textContent="— "+p.by;$("sparkC").textContent=p.l;
  $("sparkLabel").textContent=pos===0?"Your spark":"Spark "+(pos+1)+" of "+hist.length;$("saveSpark").textContent=saved.has(p.id)?"Saved":"Save";
- $("prev").disabled=pos===0;$("another").textContent=pos<hist.length-1?"Next →":"Another spark"}
+ $("prev").disabled=pos===0;$("another").textContent=pos<hist.length-1?"Next spark":"Another spark"}
 $("prev").onclick=()=>{if(pos>0){pos--;spark()}};
 $("another").onclick=()=>{if(!quotes.length)return;if(pos<hist.length-1){pos++;spark();return}
  const seen=new Set(hist),pool=quotes.map((_,i)=>i).filter(i=>!seen.has(i));const opts=pool.length?pool:quotes.map((_,i)=>i).filter(i=>i!==hist[pos]);
@@ -425,7 +457,7 @@ function artSVG(p,tp,fit){const k=(p.art&&M[p.art])?p.art:ART_BY_TOPIC[p.t]||"bu
  return `<svg viewBox="0 0 640 240" preserveAspectRatio="xMidYMid ${fit?"meet":"slice"}" aria-hidden="true"><defs><linearGradient id="g${esc(p.id)}${fit?"r":""}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${tp.c}"/><stop offset="1" stop-color="${tp.c}" stop-opacity=".72"/></linearGradient></defs><rect width="640" height="240" fill="${tp.c}"/><rect width="640" height="240" fill="url(#g${esc(p.id)}${fit?"r":""})"/>${fit?"":`<rect width="640" height="240" fill="rgba(0,0,0,.08)"/>`}${M[k]()}</svg>`}
 function mediaHTML(p,tp){
  const v=safeUrl(p.v);
- if(v)return `<a class="media video" href="${esc(v)}" target="_blank" rel="noopener" aria-label="Watch video: ${esc(p.h)}">${artSVG(p,{...tp,c:"#17131f"})}<span class="play"><svg viewBox="0 0 24 24" width="30" height="30"><path d="M8 5v14l11-7z" fill="#17131f"/></svg></span><span class="vlabel">▶ Watch${p.vlen?" · "+esc(p.vlen):""} · ${esc(p.vsrc||"YouTube")} ↗</span></a>`;
+ if(v)return `<a class="media video" href="${esc(v)}" target="_blank" rel="noopener" aria-label="Watch video: ${esc(p.h)}">${artSVG(p,{...tp,c:"#17131f"})}<span class="play"><svg viewBox="0 0 24 24" width="30" height="30"><path d="M8 5v14l11-7z" fill="#17131f"/></svg></span><span class="vlabel">Watch on ${esc(p.vsrc||"YouTube")}${p.vlen?", "+esc(p.vlen):""}</span></a>`;
  if(p.q)return "";
  return `<div class="media">${artSVG(p,tp)}</div>`;
 }
@@ -441,21 +473,21 @@ function todays5(){const pool=P.filter(p=>p.d===latest&&!p.q);return pool.slice(
 function topHTML(){
  if(topic!=="all"||query)return"";
  const t5=todays5(),st=streak();
- let h=`<section class="card t5"><div class="cardhead"><h2>Today's 5</h2><span class="streak" title="Days in a row you've opened Tailwind">🔥 ${st} day${st===1?"":"s"} streak</span></div>
-  <ol>${t5.map(p=>`<li><button class="linkish" data-jump="${esc(p.id)}"><span class="dot" style="background:${(T[p.t]||{}).c||"#555"}"></span>${esc(p.h)}</button></li>`).join("")}</ol></section>`;
+ let h=`<section class="card t5"><div class="cardhead"><h2>Today's 5</h2><span class="streak" title="Days in a row you've opened Tailwind"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17a7 7 0 0 1 14 0z"/><path d="M12 4v3M5.5 7.5l2 2M18.5 7.5l-2 2M3 21h18"/></svg>${st}-day streak</span></div>
+  <ol class="t5list">${t5.map(p=>`<li><button class="linkish" data-jump="${esc(p.id)}"><span class="dot" style="background:${(T[p.t]||{}).c||"#555"}"></span>${esc(p.h)}</button></li>`).join("")}</ol></section>`;
  if(journalDue())h+=`<section class="card journalcard"><h2>What did you fail at this week?</h2><p class="sub">Sara Blakely's dad asked this every week. Failing means you tried. Your answer stays private.</p>
   <form data-journal><textarea name="t" rows="3" placeholder="I tried… and it didn't work because… Next time I'll…"></textarea><div class="row"><button class="btn2">Save to my journal</button><button type="button" class="linkish" data-t="journal">See past entries</button></div></form></section>`;
  if(isSunday())h+=`<section class="card recapcard"><h2>Your week in Tailwind</h2><p class="sub">${weekStats()}</p><button class="btn2" data-t="week">Open the weekly recap</button></section>`;
  return h;
 }
-function weekStats(){const w=weekAgo();const posts=P.filter(p=>dayOf(p.d)>=w).length;const sv=Object.values(prefs.saved).filter(s=>s.savedAt>=+w).length;const days=prefs.visits.filter(v=>dayOf(v)>=w).length;return `${posts} new posts · you saved ${sv} · opened Tailwind on ${days} of the last 7 days`}
+function weekStats(){const w=weekAgo();const posts=P.filter(p=>dayOf(p.d)>=w).length;const sv=Object.values(prefs.saved).filter(s=>s.savedAt>=+w).length;const days=prefs.visits.filter(v=>dayOf(v)>=w).length;return `${posts} new posts. You saved ${sv} and opened Tailwind on ${days} of the last 7 days.`}
 function weekHTML(){const w=weekAgo();
  const best=P.filter(p=>dayOf(p.d)>=w&&!p.q).sort((a,b)=>(b.b||0)-(a.b||0)).slice(0,7);
  const sv=Object.values(prefs.saved).filter(s=>s.savedAt>=+w);
  const qs=P.filter(p=>dayOf(p.d)>=w&&p.q).sort((a,b)=>(b.b||0)-(a.b||0)).slice(0,3);
  const j=prefs.journal.filter(e=>e.at>=+w);
  return `<section class="card"><h2>This week</h2><p class="sub">${weekStats()}</p></section>
- <section class="card"><h2>Best of the week</h2><ol>${best.map(p=>`<li><button class="linkish" data-jump="${esc(p.id)}">${esc(p.h)}</button> <span class="muted">· ${esc((T[p.t]||{name:p.t}).name)}</span></li>`).join("")||"<li class='muted'>Nothing new yet.</li>"}</ol></section>
+ <section class="card"><h2>Best of the week</h2><ol>${best.map(p=>`<li><button class="linkish" data-jump="${esc(p.id)}">${esc(p.h)}</button> <span class="muted">${esc((T[p.t]||{name:p.t}).name)}</span></li>`).join("")||"<li class='muted'>Nothing new yet.</li>"}</ol></section>
  <section class="card"><h2>Words to carry into next week</h2>${qs.map(p=>`<p class="pull">${esc(p.h)} <span class="muted">— ${esc(p.by)}</span></p>`).join("")||"<p class='muted'>No new quotes this week.</p>"}</section>
  <section class="card"><h2>You saved</h2>${sv.length?`<ul>${sv.map(p=>`<li>${esc(p.h)}${p.note?`<div class="muted">Your note: ${esc(p.note)}</div>`:""}</li>`).join("")}</ul>`:"<p class='muted'>Nothing saved this week.</p>"}</section>
  <section class="card"><h2>Your journal this week</h2>${j.length?j.map(e=>`<p>${esc(e.text)}</p>`).join(""):"<p class='muted'>No entry yet — one honest line is enough.</p>"}</section>`}
@@ -468,7 +500,7 @@ function render(){
  const L=list();
  $("top").innerHTML=topHTML();
  $("feedTitle").textContent=topic==="all"?"Everything":topic==="saved"?"Saved":topic==="new"?"New today":T[topic]?.name||"Everything";
- $("feedCount").textContent=L.length+(L.length===1?" post":" posts")+(latest?" · updated "+new Date(latest+"T12:00").toLocaleDateString(undefined,{day:"numeric",month:"short"}):"");
+ $("feedCount").textContent=L.length+(L.length===1?" post":" posts")+(latest?", updated "+new Date(latest+"T12:00").toLocaleDateString(undefined,{day:"numeric",month:"short"}):"");
  if(!L.length){$("feed").innerHTML=`<p class="empty">${topic==="saved"&&!query?"Tap Save on any post to keep it here.":"Nothing here yet. Try another topic or word."}</p>`;return}
  $("feed").innerHTML=L.map(p=>{
   const tp=T[p.t]||{name:p.t,c:"#555"},sv=saved.has(p.id),op=open.has(p.id),hasMore=p.m&&p.m.length,u=safeUrl(p.u),buy=safeUrl(p.buy);
@@ -497,7 +529,7 @@ function openReels(){const R=$("reels");const items=reelItems();
  R.querySelector(".rtrack").innerHTML=items.map(p=>{const tp=T[p.t]||{name:p.t,c:"#555"},v=safeUrl(p.v),u=safeUrl(p.u);
   return `<section class="reel" style="--rc:${tp.c}"><div class="rart">${artSVG(p,tp,1)}</div><div class="rbody"><span class="tag" style="background:rgba(0,0,0,.35)">${esc(tp.name)}</span>
   <h3 class="${p.q?"rq":""}">${esc(p.h)}</h3>${p.orig?`<p class="orig">${esc(p.orig)}</p>`:""}<p>${esc(p.l)}</p><p class="rby">${esc(p.by)}</p>
-  <div class="racts"><button class="rbtn" data-save="${esc(p.id)}">${saved.has(p.id)?"Saved ✓":"Save"}</button>${v?`<a class="rbtn" href="${esc(v)}" target="_blank" rel="noopener">▶ Watch</a>`:""}${u?`<a class="rbtn" href="${esc(u)}" target="_blank" rel="noopener">Read ↗</a>`:""}</div></div></section>`}).join("");
+  <div class="racts"><button class="rbtn" data-save="${esc(p.id)}">${saved.has(p.id)?"Saved":"Save"}</button>${v?`<a class="rbtn" href="${esc(v)}" target="_blank" rel="noopener">Watch</a>`:""}${u?`<a class="rbtn" href="${esc(u)}" target="_blank" rel="noopener">Read the article</a>`:""}</div></div></section>`}).join("");
  R.hidden=false;document.body.style.overflow="hidden";R.querySelector(".rtrack").scrollTop=0;R.querySelector(".rclose").focus()}
 function closeReels(){$("reels").hidden=true;document.body.style.overflow="";render()}
 // ---- install as desktop app ----
@@ -508,7 +540,7 @@ let toastT=0;function toast(t){const el=$("toast");el.textContent=t;el.classList
 let sheetFrom=null;
 function openSheet(id){const p=P.find(x=>x.id===id)||prefs.saved[id];if(!p)return;const tp=T[p.t]||{name:p.t,c:"#555"};
  $("sheetT").textContent=tp.name;
- $("sheetB").innerHTML=`<div class="meta"><span class="tag" style="background:${tp.c}">${esc(tp.name)}</span>${p.long?`<span class="len">${mins(p)} min read</span>`:""}<span>${esc(p.by)}</span></div><h2>${esc(p.h)}</h2>${p.orig?`<p class="orig">${esc(p.orig)}</p>`:""}<p>${esc(p.l)}</p>${p.pull?`<p class="pull">${esc(p.pull)}</p>`:""}${(p.m||[]).map(x=>`<p>${esc(x)}</p>`).join("")}<div class="acts"><button data-save="${esc(p.id)}" class="${saved.has(p.id)?"on":""}">${saved.has(p.id)?"Saved":"Save"}</button>${safeUrl(p.u)?`<a href="${esc(safeUrl(p.u))}" target="_blank" rel="noopener">Read the article ↗</a>`:""}${safeUrl(p.buy)?`<a href="${esc(safeUrl(p.buy))}" target="_blank" rel="noopener">Order the book ↗</a>`:""}</div>`;
+ $("sheetB").innerHTML=`<div class="meta"><span class="tag" style="background:${tp.c}">${esc(tp.name)}</span>${p.long?`<span class="len">${mins(p)} min read</span>`:""}<span>${esc(p.by)}</span></div><h2>${esc(p.h)}</h2>${p.orig?`<p class="orig">${esc(p.orig)}</p>`:""}<p>${esc(p.l)}</p>${p.pull?`<p class="pull">${esc(p.pull)}</p>`:""}${(p.m||[]).map(x=>`<p>${esc(x)}</p>`).join("")}<div class="acts"><button data-save="${esc(p.id)}" class="${saved.has(p.id)?"on":""}">${saved.has(p.id)?"Saved":"Save"}</button>${safeUrl(p.u)?`<a href="${esc(safeUrl(p.u))}" target="_blank" rel="noopener">Read the article</a>`:""}${safeUrl(p.buy)?`<a href="${esc(safeUrl(p.buy))}" target="_blank" rel="noopener">Order the book</a>`:""}</div>`;
  sheetFrom=document.activeElement;$("sheet").hidden=false;document.body.style.overflow="hidden";$("sheetB").scrollTop=0;$("sheetX").focus()}
 function closeSheet(){if($("sheet").hidden)return;$("sheet").hidden=true;document.body.style.overflow="";$("sheet").querySelector(".panel").style.transform="";sheetFrom&&sheetFrom.focus&&sheetFrom.focus()}
 $("sheetX").onclick=closeSheet;
@@ -521,7 +553,7 @@ const narrow=()=>matchMedia("(max-width:600px)").matches;
 document.addEventListener("click",e=>{
  const b=e.target.closest("button");if(!b)return;
  if(b.dataset.t){if(b.closest(".tabbar")&&b.dataset.t===topic){scrollTo({top:0,behavior:"smooth"});return}topic=b.dataset.t;history.replaceState(null,"",topic==="all"?location.pathname:"#"+topic);render();scrollTo({top:document.querySelector(".wrap").offsetTop-8,behavior:"smooth"});return}
- if(b.dataset.save){toggleSave(b.dataset.save);toast(saved.has(b.dataset.save)?"Saved":"Removed");spark();if(!$("sheet").hidden&&b.closest("#sheet")){const on=saved.has(b.dataset.save);b.textContent=on?"Saved":"Save";b.classList.toggle("on",on);render();return}if(!$("reels").hidden){b.textContent=saved.has(b.dataset.save)?"Saved ✓":"Save";return}render();return}
+ if(b.dataset.save){toggleSave(b.dataset.save);toast(saved.has(b.dataset.save)?"Saved":"Removed");spark();if(!$("sheet").hidden&&b.closest("#sheet")){const on=saved.has(b.dataset.save);b.textContent=on?"Saved":"Save";b.classList.toggle("on",on);render();return}if(!$("reels").hidden){b.textContent=saved.has(b.dataset.save)?"Saved":"Save";return}render();return}
  if(b.dataset.open){const id=b.dataset.open;if(narrow()&&!open.has(id)){openSheet(id);return}open.has(id)?open.delete(id):open.add(id);render();return}
  if(b.dataset.ask){const id=b.dataset.ask;asks[id]=asks[id]||{open:false,q:"",answer:"",busy:false,err:""};asks[id].open=!asks[id].open;render();if(asks[id].open)document.querySelector(`[data-askform="${CSS.escape(id)}"] input`)?.focus();return}
  if(b.dataset.askq){runAsk(b.dataset.askq,b.dataset.q);return}
