@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "posts": [
   {
    "t": "founders",
@@ -539,21 +539,6 @@
    "v": "https://www.youtube.com/watch?v=cEg8cOx7UZk",
    "vlen": "1 hr",
    "vsrc": "YouTube"
-  },
-  {
-   "t": "football",
-   "h": "Tonight: Arsenal vs Manchester City at the Emirates",
-   "by": "Premier League · Sun 29 Nov · 4:30pm UK / 10pm IST",
-   "l": "The champions lead City by six points; a win would put them nine clear. Arsenal have the league's only 100% home record and its best defence.",
-   "m": [
-    "Arsenal have taken 16 of the last 18 points available, though they were held 2-2 at Newcastle last time out.",
-    "City won their first seven, then lost three in a row and drew 1-1 at home to Fulham — one point from their last 12. Haaland hasn't scored in three league games.",
-    "Team news: Saka and Zubimendi are still out for Arsenal; Max Dowman is back from suspension. City are fully fit apart from Semenyo."
-   ],
-   "u": "https://www.sportsmole.co.uk/football/arsenal/preview/arsenal-vs-man-city-prediction-team-news-lineups_609996.html",
-   "b": 9,
-   "d": "2026-11-29",
-   "id": "2026-11-29-040"
   },
   {
    "t": "football",
@@ -1244,6 +1229,153 @@
    "id": "2026-11-29-n16",
    "d": "2026-11-29",
    "b": 8
+  },
+  {
+   "t": "football",
+   "art": "pitch",
+   "h": "Timber's late leveller keeps Arsenal six points clear",
+   "by": "Premier League · Sun 29 Nov · Arsenal 2-2 Man City",
+   "l": "City led twice at the Emirates, through Haaland and Enzo Fernández. Havertz headed Arsenal level, and Jurriën Timber bundled in a corner on 83 minutes to rescue a point.",
+   "m": [
+    "Timber's goal came after Donnarumma fumbled the corner, and it survived a long VAR check.",
+    "Arsenal stay top after 12 games on 29 points, six ahead of City, who move up to second.",
+    "Never out of it until the final whistle: twice behind, twice back."
+   ],
+   "u": "https://www.espn.com/soccer/report/_/gameId/401878753",
+   "b": 8,
+   "id": "2026-11-30-00",
+   "d": "2026-11-30"
+  },
+  {
+   "t": "philosophy",
+   "long": 1,
+   "art": "mountain",
+   "h": "The Foolish Old Man who moved the mountains",
+   "by": "China · Liezi · legend retold",
+   "l": "Two giant mountains blocked an old man's door. At nearly ninety, he picked up a shovel. Everyone laughed. He kept digging.",
+   "m": [
+    "The legend comes from the Liezi, an ancient Chinese text, in the chapter 'Tang Wen'. Mount Taihang and Mount Wangwu stood so vast between the north and the south that anyone leaving home had to take a long detour around them.",
+    "Yugong — the 'Foolish Old Man' — was nearly ninety. He gathered his family and proposed the impossible: flatten both mountains and cut a straight road south. His wife asked where all the earth and rock would even go. To the sea, the family said. The next morning he, his sons and his grandsons began digging, hauling baskets of rubble to the coast. A widow's young son, seven or eight years old, came to help too.",
+    "A wise elder named Zhisou came to scoff. With the few years you have left, he said, you can't even scratch these mountains. Yugong's reply is the heart of the story: when I die, my sons will carry on; their sons will carry on after them, generation after generation. But the mountains will never grow any taller. So why can't we level them? Zhisou had no answer.",
+    "In the legend, the mountain spirit saw this stubborn devotion and reported it to the Emperor of Heaven, who was so moved that he sent two mighty beings to carry the mountains away. The road was clear.",
+    "The idiom 愚公移山 (yú gōng yí shān) is still used across China to mean unbreakable perseverance. The 'foolish' one turned out to be the only person who did the maths: the problem was fixed in size, and the effort could keep growing.",
+    "A question for today: what's your mountain — and what small basket of it can you carry away before tonight?"
+   ],
+   "pull": "The mountains will never grow any taller. So why can't we level them?",
+   "u": "https://en.5000yan.com/chinese-idioms/foolish-old-man-moves-mountains.html",
+   "b": 10,
+   "id": "2026-11-30-01",
+   "d": "2026-11-30"
+  },
+  {
+   "t": "india",
+   "art": "chip",
+   "h": "J. C. Bose sent radio waves before Marconi — and refused to patent it",
+   "by": "Jagadish Chandra Bose · born 30 Nov 1858",
+   "l": "Working from a tiny room at Presidency College in Kolkata, Bose demonstrated wireless signals with radio waves around two years before Marconi's radio system.",
+   "m": [
+    "He believed knowledge belonged to everyone, so he didn't patent his work. In his view, the invention mattered more than the inventor.",
+    "He went on to show that plants respond to stimuli, and on his 60th birthday — 30 November 1917 — he founded the Bose Institute, which he called a temple, not just a lab."
+   ],
+   "u": "https://theprint.in/feature/j-c-bose-father-of-radio-science-who-was-forgotten-by-west-due-to-his-aversion-to-patents/552556/?amp",
+   "b": 9,
+   "id": "2026-11-30-02",
+   "d": "2026-11-30"
+  },
+  {
+   "t": "ancient",
+   "q": 1,
+   "h": "Lift yourself up by your own effort; never drag yourself down. Your mind can be your truest friend — or your worst enemy.",
+   "orig": "उद्धरेदात्मनात्मानं नात्मानमवसादयेत् । आत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः — Bhagavad Gita 6.5",
+   "by": "Bhagavad Gita · Krishna to Arjuna",
+   "l": "Nobody else can do your rising for you — and nobody can stop it either.",
+   "u": "https://www.holy-bhagavad-gita.org/chapter/6/verse/5/",
+   "b": 9,
+   "id": "2026-11-30-03",
+   "d": "2026-11-30"
+  },
+  {
+   "t": "onthisday",
+   "art": "pitch",
+   "h": "30 November 1872: the world's first international football match",
+   "by": "On this day · Glasgow",
+   "l": "Scotland and England met at Hamilton Crescent, a cricket ground in Partick, Glasgow, in front of close to 4,000 people. It ended 0-0.",
+   "m": [
+    "Both sides played eight forwards, and a late Scottish shot hit the tape — goals had no crossbar then.",
+    "Kick-off was 20 minutes late, admission was a shilling, and no photos survive. From that goalless afternoon, a global game was born."
+   ],
+   "u": "https://www.thefa.com/news/2014/nov/18/england-v-scotland-the-oldest-international",
+   "b": 8,
+   "id": "2026-11-30-04",
+   "d": "2026-11-30"
+  },
+  {
+   "t": "comeback",
+   "art": "steps",
+   "h": "Lakshya Sen: from a season of early exits to 13 wins in a row",
+   "by": "Badminton · Lakshya Sen · Nov 2026",
+   "l": "After first-round losses, an elbow injury and an early exit at the home World Championships, Lakshya Sen won two titles in two weeks and booked a World Tour Finals spot.",
+   "m": [
+    "In the Kumamoto Masters final he lost the first game, then came back to beat Koki Watanabe — the first Indian to win that event.",
+    "He qualified for the World Tour Finals in Hangzhou, 9–13 December, his first appearance there since 2021."
+   ],
+   "u": "https://thebridge.in/badminton/lakshya-sen-turned-faltering-season-world-tour-finals-comeback-58464",
+   "b": 9,
+   "id": "2026-11-30-05",
+   "d": "2026-11-30"
+  },
+  {
+   "t": "founders",
+   "art": "seed",
+   "h": "Kiran Mazumdar-Shaw started Biocon in a garage with ₹10,000",
+   "by": "Founder story · Biocon · Bengaluru",
+   "l": "At 25, with no business experience and ₹10,000 in the bank, she started a biotech company from her garage — a business she says nobody understood.",
+   "m": [
+    "Banks didn't get it and kept asking for her father's guarantee, until a Canara Bank banker gave her a credit line. People didn't want to work for a woman, so her first two hires were retired tractor mechanics.",
+    "Her first product was enzymes, backed by an Irish partner who agreed to buy them. She has called it 'foolish courage' — the kind that builds companies."
+   ],
+   "u": "https://www.businesstoday.in/latest/trends/story/no-biz-experience-rs-10000-in-bank-how-kiran-mazumdar-shaw-struggled-to-start-biocon-392400-2023-08-02",
+   "b": 9,
+   "id": "2026-11-30-06",
+   "d": "2026-11-30"
+  },
+  {
+   "t": "books",
+   "art": "steps",
+   "h": "Atomic Habits — James Clear",
+   "by": "Book · habits & self-improvement",
+   "l": "A practical guide to getting a little better every day, built on the idea that small habits compound into big results.",
+   "m": [
+    "1. Tiny gains add up: getting slightly better each day compounds over months and years.",
+    "2. Fix your systems, not just your goals — the daily process decides where you end up.",
+    "3. Change who you think you are: every action is a vote for the person you want to become.",
+    "4. Make good habits obvious, attractive, easy and satisfying; flip those four to break bad ones.",
+    "5. Design your surroundings so the right choice is the easy choice."
+   ],
+   "buy": "https://www.amazon.in/s?k=Atomic+Habits+James+Clear",
+   "b": 8,
+   "id": "2026-11-30-07",
+   "d": "2026-11-30"
+  },
+  {
+   "t": "proverbs",
+   "q": 1,
+   "h": "Be not afraid of growing slowly; be afraid only of standing still.",
+   "by": "Proverb · often called Chinese",
+   "l": "Slow progress is still progress.",
+   "b": 8,
+   "id": "2026-11-30-08",
+   "d": "2026-11-30"
+  },
+  {
+   "t": "quotes",
+   "q": 1,
+   "h": "It always seems impossible until it's done.",
+   "by": "Attributed to Nelson Mandela",
+   "l": "Every finished thing was once an impossible thing.",
+   "b": 8,
+   "id": "2026-11-30-09",
+   "d": "2026-11-30"
   }
  ]
 }

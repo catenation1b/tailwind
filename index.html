@@ -476,7 +476,12 @@ const isSunday=()=>new Date().getDay()===0;
 const weekAgo=()=>{const d=new Date();d.setDate(d.getDate()-7);return d};
 function lastJournal(){return prefs.journal[0]||null}
 function journalDue(){const j=lastJournal();return !j||Date.now()-j.at>6*864e5}
-function todays5(){const pool=P.filter(p=>p.d===latest&&!p.q);return pool.slice().sort((a,b)=>(b.b||0)-(a.b||0)).slice(0,5)}
+function todays5(){const tk=todayKey();
+ if(latest===tk){const pool=P.filter(p=>p.d===latest&&!p.q);if(pool.length>=5)return pool.slice().sort((a,b)=>(b.b||0)-(a.b||0)).slice(0,5)}
+ // no fresh posts yet today: a different pick every day, the same all day (seeded by the date)
+ let h=0;for(const c of tk)h=(h*31+c.charCodeAt(0))>>>0;const rnd=()=>{h=(h*1664525+1013904223)>>>0;return h/4294967296};
+ const pool=P.filter(p=>!p.q&&(p.b||0)>=7).map(p=>[rnd(),p]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]);
+ const out=[],seen=new Set();for(const p of pool){if(seen.has(p.t))continue;seen.add(p.t);out.push(p);if(out.length===5)break}return out}
 function topHTML(){
  if(topic!=="all"||query)return"";
  const t5=todays5(),st=streak();
