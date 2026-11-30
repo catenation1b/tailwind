@@ -8,14 +8,19 @@
    "pull": "Do things that don't scale.",
    "l": "The most common reason early startups stall isn't a bad idea — it's founders waiting for users to arrive by themselves.",
    "m": [
-    "Graham's advice is to go out and recruit users by hand, one at a time. Stripe's founders famously installed their product on new users' laptops on the spot instead of sending a link.",
-    "Early on, the unscalable work — personal onboarding, over-the-top customer care, hand-built features — is the engine. You only automate once you know what people actually love."
+    "Paul Graham wrote this 2013 essay after watching hundreds of Y Combinator startups stall at the same moment: right after launch, waiting for users who never came.",
+    "His core point is that the first users rarely arrive by themselves. Founders have to go out and get them, one at a time, through work that feels too small and too manual to matter.",
+    "Stripe is his favourite example. Its founders were known for asking people to try the product and then setting it up on their laptops on the spot, instead of sending a link and hoping.",
+    "Airbnb's founders went door to door in New York, meeting hosts and taking better photos of their homes themselves. None of it scaled, and all of it taught them what users actually needed.",
+    "Graham also argues for over-the-top care for early users. A big company can't make each customer feel like a friend; a tiny startup can, and that delight is what spreads by word of mouth.",
+    "The lesson: in the beginning, do the unglamorous, hand-built work. Automation is for later, once you know exactly what is worth automating."
    ],
    "u": "https://paulgraham.com/ds.html",
    "b": 9,
    "d": "2026-11-29",
    "id": "2026-11-29-000",
-   "art": "chat"
+   "art": "chat",
+   "long": 1
   },
   {
    "t": "founders",
@@ -24,14 +29,19 @@
    "pull": "Live in the future, then build what's missing.",
    "l": "The best startup ideas usually aren't brainstormed. They're noticed — by people already living slightly ahead of everyone else.",
    "m": [
-    "Graham argues that 'made-up' ideas sound plausible but nobody wants them. Organic ideas come from problems you personally hit, especially at the edge of a fast-changing field.",
-    "His practical test: are you building something you yourself want, and do you know a few people who badly need it right now? A small group that loves it beats a large group that kind of likes it."
+    "In this 2012 essay, Paul Graham argues that the best startup ideas are rarely thought up on purpose. They are noticed, usually by people living slightly ahead of everyone else.",
+    "Facebook, Apple and Google all began as things their founders wanted for themselves. The founders were early users of a future that most people hadn't reached yet.",
+    "Graham's advice is to live in the future: work on interesting problems, pay attention to new technology, and notice what feels missing or broken in your own life.",
+    "He warns against 'sitcom ideas', the plausible-sounding concepts that nobody actually wants. The test is whether a small group of people want it urgently, not whether many people might like it mildly.",
+    "He also suggests turning off the filter that rejects ideas for being unsexy or hard. Some of the best ideas look like schleps or toys at first.",
+    "The lesson: build the thing you, and a few people like you, badly need. If it's real, the rest of the world will catch up."
    ],
    "u": "https://paulgraham.com/startupideas.html",
    "b": 8,
    "d": "2026-11-29",
    "id": "2026-11-29-001",
-   "art": "rocket"
+   "art": "rocket",
+   "long": 1
   },
   {
    "t": "founders",
@@ -40,14 +50,19 @@
    "pull": "Be relentlessly resourceful.",
    "l": "After years of watching founders, Graham boiled the winning trait down to two words.",
    "m": [
-    "The best founders aren't the most brilliant; they're the ones who keep finding a way. Hit a wall, try a door. Door locked, try a window.",
-    "The opposite is being hapless — waiting for the world to cooperate. The good news: resourcefulness is a habit, and habits can be trained."
+    "Asked to describe the ideal founder in two words, Paul Graham settled on 'relentlessly resourceful'.",
+    "Relentless means you keep pushing when the world pushes back. Resourceful means you don't just push harder; you find a cleverer way around the wall.",
+    "He contrasts this with being a hapless founder who waits for instructions, and with a blunt founder who only knows how to grind. The best founders do both: they persist and they improvise.",
+    "In his telling, the best founders sound like people who could be dropped somewhere unfamiliar and still get what they need, a phone call, a meeting, a favour, a working prototype.",
+    "He found this quality mattered more than the idea itself, because ideas change. The founders who survived were the ones who kept finding new paths.",
+    "The lesson: when a door is closed, try the window, the side gate and the phone number on the wall. Then try again tomorrow."
    ],
    "u": "https://paulgraham.com/relres.html",
    "b": 7,
    "d": "2026-11-29",
    "id": "2026-11-29-002",
-   "art": "mountain"
+   "art": "mountain",
+   "long": 1
   },
   {
    "t": "founders",
@@ -55,14 +70,19 @@
    "by": "Paul Graham · essay, 2012",
    "l": "A startup isn't defined by being new or techy. It's a company designed to grow very fast — and that single fact shapes every decision.",
    "m": [
-    "Graham suggests picking one growth number and aiming for 5–7% a week. Tracking it every week gives a small team brutal focus: anything that doesn't move the number can wait.",
-    "It's also a hopeful frame — compounding small weekly wins turns into something enormous within a couple of years."
+    "Paul Graham's 2012 essay 'Startup = Growth' makes one claim very clearly: a startup is a company designed to grow fast. Everything else follows from that.",
+    "A restaurant or a consultancy can be a fine business, but it is not a startup in his sense, because it can't grow to millions of customers quickly.",
+    "He suggests measuring weekly growth. At Y Combinator, 5 to 7 per cent a week was considered good, and 10 per cent exceptional.",
+    "Growth becomes a compass. Faced with a decision, a founder can ask: which option helps us grow? That cuts through endless debate.",
+    "He also notes how compounding works. Small weekly gains look unimpressive at first, then suddenly become enormous over a year or two.",
+    "The lesson: pick one number that captures real progress, and make it go up every week."
    ],
    "u": "https://paulgraham.com/growth.html",
    "b": 6,
    "d": "2026-11-29",
    "id": "2026-11-29-003",
-   "art": "chart"
+   "art": "chart",
+   "long": 1
   },
   {
    "t": "founders",
@@ -70,13 +90,19 @@
    "by": "Paul Graham · essay, 2015",
    "l": "One simple question every founder should be able to answer: if nothing changes, do you reach profitability before the money runs out?",
    "m": [
-    "Graham found many founders genuinely didn't know. Asking the question early turns panic into a plan — you can calculate it, then fix it while there's still time."
+    "In 'Default Alive or Default Dead?' (2015), Paul Graham poses a simple question every founder should be able to answer.",
+    "If expenses and growth stay as they are, will the company reach profitability before the money runs out? If yes, it is default alive. If not, it is default dead.",
+    "He found many founders didn't know the answer, and were quietly assuming the next funding round would save them.",
+    "His fix is to do the arithmetic early, while there is still time to change course, cut costs or focus on revenue.",
+    "He also warns against hiring too fast to look impressive. Extra people burn cash and can slow a company down.",
+    "The lesson: know your runway, and build so that survival doesn't depend on a stranger saying yes."
    ],
    "u": "https://paulgraham.com/aord.html",
    "b": 5,
    "d": "2026-11-29",
    "id": "2026-11-29-004",
-   "art": "chart"
+   "art": "chart",
+   "long": 1
   },
   {
    "t": "founders",
@@ -84,14 +110,19 @@
    "by": "Paul Graham · essay, 2023",
    "l": "A long, generous essay on the recipe behind great work in any field — art, science, sport or startups.",
    "m": [
-    "The core loop: choose work you have a natural aptitude for and deep interest in, learn enough to reach the frontier, then notice the gaps others ignore. Curiosity, delight and the urge to show off something impressive are the fuel.",
-    "He insists on keeping going even when the work feels small or unglamorous — consistent effort compounds far more than bursts of genius."
+    "'How to Do Great Work' (2023) is one of Paul Graham's longest essays, distilled from years of watching ambitious people.",
+    "He starts with choosing what to work on: something you have aptitude for, deep interest in, and a chance to do great work in. Curiosity is the best guide.",
+    "Next comes learning enough to reach the frontier of a field, then looking for the gaps, the questions nobody seems to be asking.",
+    "He stresses consistency over intensity. Great work usually comes from showing up for years, letting small gains compound.",
+    "He also praises boldness in choosing problems, and honesty about whether your work is actually good.",
+    "The lesson: follow your curiosity, work steadily, and aim at problems that make you a little nervous."
    ],
    "u": "https://paulgraham.com/greatwork.html",
    "b": 9,
    "d": "2026-11-29",
    "id": "2026-11-29-005",
-   "art": "bulb"
+   "art": "bulb",
+   "long": 1
   },
   {
    "t": "founders",
@@ -99,13 +130,19 @@
    "by": "Paul Graham · essay, 2023",
    "l": "In most of life, effort and reward line up neatly. At the frontier they don't — the best results are wildly better than the merely good.",
    "m": [
-    "Knowledge, audiences and companies all compound. That's why, Graham says, it pays to work on things that can grow and to keep learning for its own sake: you never know which curiosity snowballs."
+    "In 'Superlinear Returns' (2023), Paul Graham explains why outcomes in many fields aren't proportional to effort.",
+    "In some kinds of work, doing a bit better doesn't give you a bit more reward; it can give you vastly more. The best startup, book or scientist gets far more than the tenth best.",
+    "Two forces cause this: exponential growth, and thresholds where you either clear a bar or you don't.",
+    "Learning compounds too. The more you know, the faster you learn the next thing, so the gap between the curious and the incurious widens over time.",
+    "He suggests seeking out work where returns are superlinear, and staying with it long enough for compounding to kick in.",
+    "The lesson: small, steady improvements in the right field can add up to something extraordinary."
    ],
    "u": "https://paulgraham.com/superlinear.html",
    "b": 6,
    "d": "2026-11-29",
    "id": "2026-11-29-006",
-   "art": "chart"
+   "art": "chart",
+   "long": 1
   },
   {
    "t": "founders",
@@ -113,14 +150,19 @@
    "by": "Paul Graham · essay, 2012",
    "l": "Some of the biggest opportunities hide behind work so tedious that smart people's minds quietly skip over them.",
    "m": [
-    "Stripe is his example: payments were such a painful mess that most programmers never even considered fixing them. The schlep itself was the moat.",
-    "Takeaway: when a problem makes you groan, look again — that groan might be a business."
+    "Paul Graham coined 'schlep blindness' in 2012 for a strange pattern: founders unconsciously avoid ideas that involve tedious, painful work.",
+    "Stripe is his main example. Online payments were an obvious problem, but fixing them meant dealing with banks, regulation and fraud. Most programmers looked away.",
+    "Because so many people avoid schleps, the problems that remain are often valuable and uncrowded.",
+    "Graham suggests asking: what problem would I solve if someone else would handle the boring parts? The answer may point to a real opportunity.",
+    "Being young or naive can help here, because you don't yet know how hard it will be.",
+    "The lesson: the unglamorous problems everyone avoids are often where the biggest opportunities hide."
    ],
    "u": "https://paulgraham.com/schlep.html",
    "b": 5,
    "d": "2026-11-29",
    "id": "2026-11-29-007",
-   "art": "steps"
+   "art": "steps",
+   "long": 1
   },
   {
    "t": "founders",
@@ -128,14 +170,19 @@
    "by": "Sam Altman · blog post, 2019",
    "l": "Thirteen compact lessons from running Y Combinator, starting with: compound yourself.",
    "m": [
-    "Altman's list includes having almost too much self-belief, learning to think independently, getting good at selling your ideas, being willing to take risks, focusing hard, and working hard on the right things.",
-    "His point about compounding is the most energising: small, steady improvements to yourself pile up into results nobody can predict."
+    "Sam Altman's 2019 essay 'How To Be Successful' collects 13 lessons from years of working with founders at Y Combinator.",
+    "He starts with compounding: build skills, relationships and wealth that keep growing, and think in decades.",
+    "He stresses self-belief, alongside staying open to being wrong. You need enough confidence to try things others think are crazy.",
+    "Other lessons include learning to think independently, getting good at selling, taking risks while the downside is limited, and focusing hard on a few things.",
+    "He also writes about working hard, being bold, building a network and owning things, so that you share in the value you create.",
+    "The lesson: pick a direction, believe in it, and let years of steady effort compound."
    ],
    "u": "https://blog.samaltman.com/how-to-be-successful",
    "b": 7,
    "d": "2026-11-29",
    "id": "2026-11-29-008",
-   "art": "mountain"
+   "art": "mountain",
+   "long": 1
   },
   {
    "t": "founders",
@@ -143,14 +190,19 @@
    "by": "Founder story · 2008",
    "l": "Deep in debt and rejected by investors, Brian Chesky and Joe Gebbia designed election-themed cereal boxes — 'Obama O's' and 'Cap'n McCain's' — and sold them to keep the company alive.",
    "m": [
-    "The stunt raised about $30,000 and, crucially, impressed Paul Graham, who said founders that scrappy were hard to kill. Airbnb joined YC in early 2009.",
-    "They then went door to door in New York, photographing hosts' apartments themselves — a textbook case of doing things that don't scale."
+    "In 2008, Airbnb's founders were broke, carrying credit-card debt, and their site barely had users.",
+    "With the US election in the news, Brian Chesky and Joe Gebbia designed novelty cereal boxes: 'Obama O's' and 'Cap'n McCain's'.",
+    "They bought cheap cereal, packed it into the boxes themselves, and sold them as collectors' items. Several hundred boxes sold, bringing in tens of thousands of dollars.",
+    "The money kept the company alive. Just as importantly, the stunt impressed Paul Graham, who said that founders that scrappy could survive almost anything.",
+    "Airbnb joined Y Combinator in early 2009, met hosts in person in New York, improved the listings, and slowly found growth.",
+    "The lesson: when the runway ends, get creative. Resourcefulness can buy the time your idea needs."
    ],
    "u": "https://www.cnbc.com/2023/04/18/airbnb-ceo-says-he-wooed-first-investors-with-boxes-of-cereal.html",
    "b": 10,
    "d": "2026-11-29",
    "id": "2026-11-29-009",
-   "art": "cereal"
+   "art": "cereal",
+   "long": 1
   },
   {
    "t": "quotes",
@@ -279,14 +331,19 @@
    "by": "Entrepreneur",
    "l": "Huang started at Denny's at 15, washing dishes and busing tables. In 1993 he and two co-founders sketched out Nvidia in a booth at a Denny's in San Jose.",
    "m": [
-    "Nvidia nearly ran out of money in its early years after a chip bet went wrong. He has often recalled how close the young company came to running out of money.",
-    "He kept the humility of that first job — he still talks about how waiting tables taught him to work hard and treat every task as worth doing well."
+    "Jensen Huang was born in Taiwan and sent to the United States as a child. As a teenager in Oregon, he took a job at Denny's, washing dishes, busing tables and later waiting on customers.",
+    "He has said that job taught him to work hard, stay humble and take pride in doing small tasks well. He still talks about it decades later.",
+    "After studying electrical engineering, he worked at chip companies before meeting Chris Malachowsky and Curtis Priem. In 1993 the three sketched out Nvidia over meals at a Denny's in San Jose.",
+    "The early years were rough. An early chip bet went wrong, and the young company came close to running out of money before a later graphics chip finally found buyers.",
+    "Nvidia went on to make the graphics cards that powered gaming, and then the chips that power much of today's AI.",
+    "The lesson: humble beginnings and near-misses don't decide the ending. Staying in the game does."
    ],
    "u": "https://fortune.com/2024/03/12/billionaire-nvidia-ceo-first-job-dennys/",
    "b": 9,
    "d": "2026-11-29",
    "id": "2026-11-29-022",
-   "art": "chip"
+   "art": "chip",
+   "long": 1
   },
   {
    "t": "stories",
@@ -294,14 +351,19 @@
    "by": "Entrepreneur",
    "l": "After seven years selling fax machines door to door, Blakely cut the feet off her pantyhose, saw a product, and invested her $5,000 savings.",
    "m": [
-    "Mill after mill turned her down until one owner agreed — because his daughters thought it was a great idea. She wrote her own patent from a textbook.",
-    "Her dad used to ask the family at dinner what they'd failed at that week. If nobody had failed, he was disappointed. She credits that ritual for her fearlessness."
+    "Sara Blakely spent years selling fax machines door to door in Florida, getting turned away again and again. She later said it made her fearless about rejection.",
+    "One day, wanting a smooth look under white trousers, she cut the feet off a pair of tights. The idea for Spanx was born.",
+    "With about $5,000 in savings, she researched patents herself, wrote her own patent application, and drove around visiting hosiery mills. Most said no; one mill owner finally agreed after his daughters liked the idea.",
+    "She pitched department store buyers personally, once taking a buyer into the bathroom to show the before-and-after.",
+    "A big break came when Oprah Winfrey named Spanx a favourite product. Blakely kept the company debt-free and owned it outright for years.",
+    "The lesson: no experience, no investors and plenty of rejection are not the end. Persistence and nerve can be enough to start."
    ],
    "u": "https://www.cnbc.com/2019/04/03/self-made-billionaire-spanx-founder-sara-blakely-sold-fax-machines-before-making-it-big.html",
    "b": 10,
    "d": "2026-11-29",
    "id": "2026-11-29-023",
-   "art": "mountain"
+   "art": "mountain",
+   "long": 1
   },
   {
    "t": "stories",
@@ -309,14 +371,19 @@
    "by": "Entrepreneur",
    "l": "Koum arrived in California from Ukraine at 16, lived with his mother on food stamps and swept floors at a grocery store.",
    "m": [
-    "Years later he co-founded WhatsApp with Brian Acton — who had himself been rejected for jobs at Twitter and Facebook.",
-    "When Facebook bought WhatsApp in 2014, Koum signed the paperwork leaning against the door of the old Mountain View welfare office where he used to collect food stamps."
+    "Jan Koum grew up in a small town near Kyiv in Soviet Ukraine. At 16 he moved to California with his mother, living on food stamps while she babysat and he swept the floor of a grocery store.",
+    "He taught himself networking from second-hand manuals and later joined Yahoo, where he met Brian Acton.",
+    "After leaving Yahoo, both men applied for jobs at Facebook and were turned down. In 2009 Koum started WhatsApp, a simple messaging app with no ads and no games.",
+    "The app grew fast, especially in countries where text messages were expensive. Koum kept the team small and the product simple.",
+    "In 2014 Facebook agreed to buy WhatsApp for about $19 billion. Koum chose to sign the papers outside the welfare office in Mountain View where he had once collected food stamps.",
+    "The lesson: where you start doesn't limit where you can go, and it's worth remembering the road you walked."
    ],
    "u": "https://phys.org/news/2014-02-whatsapp-founders-swap-struggle-billionaire.html",
    "b": 9,
    "d": "2026-11-29",
    "id": "2026-11-29-024",
-   "art": "chat"
+   "art": "chat",
+   "long": 1
   },
   {
    "t": "stories",
@@ -324,14 +391,19 @@
    "by": "Inventor",
    "l": "Over about five years in a garden shed, Dyson made 5,127 versions of his bagless vacuum while his family lived on his wife's art-teacher income.",
    "m": [
-    "Every major manufacturer turned the design down. He licensed it in Japan, used the money to start his own company, and the cyclone vacuum became a bestseller in Britain.",
-    "He often says failure is the most important part of invention — each prototype was one step of learning."
+    "In the late 1970s, James Dyson got frustrated that his vacuum cleaner lost suction as its bag filled up. He wondered if the cyclone technology used in sawmills could work in a home vacuum.",
+    "He spent about five years building prototypes in a shed, making 5,127 versions before he got it right. His wife's art-teacher income kept the family going.",
+    "When it worked, every major manufacturer turned him down, partly because selling replacement bags was a profitable business.",
+    "He licensed the design in Japan, where a pink version called the G-Force sold as a luxury item. That money let him start his own company in Britain in 1993.",
+    "The Dyson vacuum became a bestseller, and the company went on to make fans, hand dryers and hair tools.",
+    "The lesson: each failed prototype is one more thing learned. Most people stop at five. He kept going past five thousand."
    ],
    "u": "https://www.london.edu/think/diie-innovation-icons-dyson",
    "b": 8,
    "d": "2026-11-29",
    "id": "2026-11-29-025",
-   "art": "cyclone"
+   "art": "cyclone",
+   "long": 1
   },
   {
    "t": "stories",
@@ -339,14 +411,19 @@
    "by": "Entrepreneur",
    "l": "A university tutor in Perth, Perkins watched students struggle with clunky design software and decided design should be simple for everyone.",
    "m": [
-    "She pitched investors for about three years and was rejected again and again. She kept refining the pitch from every 'no'.",
-    "Canva launched in 2013 and grew into one of the world's most valuable software companies, used by well over a hundred million people."
+    "While teaching design software at university in Perth, Melanie Perkins saw students spend weeks just learning where the buttons were. She thought design should be simple enough for anyone.",
+    "With her partner Cliff Obrecht, she first built Fusion Books, a tool for designing school yearbooks, run from her mother's living room.",
+    "To build something bigger, she went to Silicon Valley to raise money. Over about three years, investor after investor said no.",
+    "She reworked her pitch after each rejection and eventually found backers, including people who helped her recruit strong engineers.",
+    "Canva launched in 2013 and grew into a design tool used by over a hundred million people, with Perkins as one of the world's youngest self-made billionaires.",
+    "The lesson: every 'no' is feedback. Improve the pitch and keep knocking."
    ],
    "u": "https://www.inc.com/carmine-gallo/how-canvas-melanie-perkins-learned-to-pitch-persuasively-after-more-than-100-rejections.html",
    "b": 9,
    "d": "2026-11-29",
    "id": "2026-11-29-026",
-   "art": "rocket"
+   "art": "rocket",
+   "long": 1
   },
   {
    "t": "stories",
@@ -354,14 +431,19 @@
    "by": "Artist",
    "l": "Rahman lost his father at nine. The family got by renting out his father's instruments, and by 11 he was playing keyboards professionally to support them, often missing school.",
    "m": [
-    "He later turned a garage studio in Chennai into a home for experimentation, broke through with 'Roja' in 1992, and reshaped Indian film music.",
-    "In 2009 he won two Academy Awards for 'Slumdog Millionaire' — and accepted with a line in Tamil about choosing love."
+    "A. R. Rahman, born A. S. Dileep Kumar in Chennai, lost his father, a music composer, when he was nine. The family struggled, and they rented out his father's instruments to get by.",
+    "He began playing keyboards professionally as a child to support his mother and sisters, working in studios and with bands while still in school.",
+    "He later composed music for advertising jingles, where he learned to work fast and experiment with sound.",
+    "His first film score, for Mani Ratnam's 'Roja' in 1992, changed Indian film music, blending Carnatic, Western and electronic styles.",
+    "In 2009 he won two Academy Awards for 'Slumdog Millionaire', for the score and the song 'Jai Ho'.",
+    "The lesson: early hardship can become discipline. He turned responsibility into mastery."
    ],
    "u": "https://yourstory.com/2017/03/a-r-rahman-rags-to-riches",
    "b": 10,
    "d": "2026-11-29",
    "id": "2026-11-29-027",
-   "art": "keys"
+   "art": "keys",
+   "long": 1
   },
   {
    "t": "stories",
@@ -369,14 +451,19 @@
    "by": "Author",
    "l": "A single mother living on state benefits in Edinburgh, Rowling wrote much of the first Harry Potter in cafés.",
    "m": [
-    "The manuscript was rejected by a dozen publishers. Bloomsbury took it — reportedly after the chairman's eight-year-old daughter read the first chapter and demanded more.",
-    "She later described that low point as a foundation: having hit rock bottom, she had nothing left to fear."
+    "J. K. Rowling began writing Harry Potter in 1990 after the idea came to her on a delayed train. Over the next years she faced her mother's death, a divorce, and life as a single parent in Edinburgh.",
+    "She wrote much of the first book in cafes, while living on very little money.",
+    "Her agent sent the manuscript to publishers, and it was turned down by about twelve of them.",
+    "Bloomsbury finally accepted it, reportedly after the chairman's young daughter read the first chapter and asked for more. It was published in 1997 with a small first print run.",
+    "The series became one of the best-selling in history and turned a generation into readers.",
+    "The lesson: rejection is often a filter, not a verdict. One yes can be enough."
    ],
    "u": "https://www.biography.com/authors-writers/a99894286/jk-rowling-harry-potter-facts",
    "b": 8,
    "d": "2026-11-29",
    "id": "2026-11-29-028",
-   "art": "book"
+   "art": "book",
+   "long": 1
   },
   {
    "t": "stories",
@@ -384,13 +471,19 @@
    "by": "Author",
    "l": "Working at a laundry and teaching while living in a trailer, King threw the first pages of 'Carrie' away in frustration.",
    "m": [
-    "His wife Tabitha fished them out, read them and told him to keep going. The novel became his first published book in 1974 — and his career took off from there."
+    "In the early 1970s, Stephen King was teaching English in Maine, writing at night and living with his wife Tabitha and their children in a trailer. Money was very tight.",
+    "He started a short story about a bullied girl with telekinetic powers, but he felt he didn't understand the character and threw the pages in the bin.",
+    "Tabitha took them out, read them and told him he had something. She helped him understand the girl's world and urged him to finish.",
+    "The story grew into the novel 'Carrie'. Doubleday bought it, and when the paperback rights sold for a large sum, King was able to quit teaching and write full time.",
+    "He went on to publish dozens of best-selling books.",
+    "The lesson: sometimes the people around us see our work more clearly than we do. Listen to them."
    ],
    "u": "https://www.bostonglobe.com/2024/04/04/special-projects/stephen-king-talks-about-first-horror-novel-carrie/",
    "b": 8,
    "d": "2026-11-29",
    "id": "2026-11-29-029",
-   "art": "book"
+   "art": "book",
+   "long": 1
   },
   {
    "t": "stories",
@@ -398,13 +491,19 @@
    "by": "Musician",
    "l": "Moving to London as a teenager, Sheeran couch-surfed and sometimes slept rough, playing any open mic that would have him.",
    "m": [
-    "In 2009 alone he played over 300 shows. He built a fanbase selling EPs at gigs before a label ever signed him."
+    "Ed Sheeran grew up in Suffolk, England, and taught himself guitar as a kid. He started writing songs and playing open mics as a teenager.",
+    "He moved to London around 16 and lived a nomadic life, couch-surfing with friends and sometimes sleeping rough, while playing anywhere that would have him.",
+    "He has said he played more than 300 gigs in a single year, around 2009. He sold self-released EPs at shows and built a loyal fanbase without a label.",
+    "Videos of his performances spread online, and in 2011 he signed with a record label. His first album, '+', was a big hit.",
+    "He became one of the best-selling artists in the world.",
+    "The lesson: reps matter. Hundreds of small shows built the skill that big stages later rewarded."
    ],
    "u": "https://www.bigissue.com/interviews/ed-sheeran-i-everything-i-shouldve-done-everything-i-shouldnt/",
    "b": 7,
    "d": "2026-11-29",
    "id": "2026-11-29-030",
-   "art": "guitar"
+   "art": "guitar",
+   "long": 1
   },
   {
    "t": "stories",
@@ -412,14 +511,19 @@
    "by": "Boxer",
    "l": "From a farming family in Manipur, Mary Kom took up boxing despite her family's worries — and won world titles.",
    "m": [
-    "After having twins she was told her career was over. She came back to win more world championships, an Olympic bronze at London 2012 and, years later, a sixth world title — a record.",
-    "Her message to young athletes: being a mother, from a small town, or a woman is not a limit."
+    "Mary Kom grew up in a farming family in Manipur. Inspired by boxer Dingko Singh, she took up boxing as a teenager, at first without telling her parents.",
+    "She won her first world championship title in 2002 and kept winning, becoming known as 'Magnificent Mary'.",
+    "She married and had twin sons in 2007, and many assumed her career was over. She returned to the ring and won more world titles.",
+    "She won a bronze medal at the 2012 London Olympics, the year women's boxing was first included, and went on to become a six-time world champion.",
+    "She also opened a boxing academy in Manipur to train young athletes.",
+    "The lesson: a pause is not an ending. Returning can be as heroic as starting."
    ],
    "u": "https://www.bloombergquint.com/quint/mary-kom-wins-world-championship-final",
    "b": 10,
    "d": "2026-11-29",
    "id": "2026-11-29-031",
-   "art": "gloves"
+   "art": "gloves",
+   "long": 1
   },
   {
    "t": "stories",
@@ -427,14 +531,19 @@
    "by": "Footballer",
    "l": "Released by Sheffield Wednesday as a teenager, Vardy played non-league football while working in a factory making medical splints.",
    "m": [
-    "He moved up the divisions one by one, joined Leicester in 2012, and in 2015 set a Premier League record by scoring in 11 straight matches.",
-    "A season later Leicester — 5,000-to-1 outsiders — won the title. The ultimate reminder that the path doesn't need to be straight."
+    "Jamie Vardy was released by Sheffield Wednesday as a teenager for being too small. He kept playing non-league football while working in a factory making medical splints.",
+    "For a time he played matches while wearing an electronic tag after a conviction, and had to leave games early to meet his curfew.",
+    "He worked his way up through Stocksbridge Park Steels, FC Halifax and Fleetwood Town, scoring goals at every level.",
+    "Leicester City signed him in 2012. In the 2015-16 season he scored in 11 Premier League games in a row, a record, as Leicester won the title against odds of 5,000 to 1.",
+    "He went on to play for England and won the Golden Boot.",
+    "The lesson: being overlooked early doesn't mean you can't reach the top. Keep scoring at whatever level you're at."
    ],
    "u": "https://www.football365.com/news/jamie-vardy-v-the-world-this-decades-greatest-story",
    "b": 10,
    "d": "2026-11-29",
    "id": "2026-11-29-032",
-   "art": "pitch"
+   "art": "pitch",
+   "long": 1
   },
   {
    "t": "stories",
@@ -442,13 +551,19 @@
    "by": "Surfer",
    "l": "At 13, Hamilton lost her left arm to a tiger shark off Kauai in 2003.",
    "m": [
-    "She was back on a board within a month, taught herself to paddle and pop up one-armed, and won a national title in 2005. She went on to compete against the world's best for years."
+    "Bethany Hamilton grew up surfing in Hawaii and was already a promising competitive surfer as a young teenager.",
+    "In 2003, at 13, she was attacked by a tiger shark while surfing and lost her left arm. She lost a lot of blood and nearly died.",
+    "About a month later she was back on a surfboard, learning to paddle and balance with one arm. She used a slightly modified board and kicked harder to catch waves.",
+    "Within two years she won a national title, and she went on to compete professionally against the world's best.",
+    "Her story became the book and film 'Soul Surfer'.",
+    "The lesson: what happens to you doesn't decide who you become. Getting back on the board does."
    ],
    "u": "https://www.outsideonline.com/2337701/bethany-hamilton-is-unstoppable",
    "b": 9,
    "d": "2026-11-29",
    "id": "2026-11-29-033",
-   "art": "wave"
+   "art": "wave",
+   "long": 1
   },
   {
    "t": "stories",
@@ -456,13 +571,19 @@
    "by": "Javelin thrower",
    "l": "As an overweight kid in a Haryana village, Chopra was sent to a stadium in Panipat to get fit. He picked up a javelin almost by chance.",
    "m": [
-    "In Tokyo he won India's first Olympic gold in track and field. He followed it with a world title in 2023 — proof that the start line can be anywhere."
+    "Neeraj Chopra grew up in a village in Haryana, India. As a child he was overweight, and his family encouraged him to go to a stadium in Panipat to get fit.",
+    "There he watched athletes throwing the javelin and tried it himself. Coaches noticed his natural arm and encouraged him to train seriously.",
+    "He moved to train at better facilities, set a junior world record in 2016, and recovered from an elbow injury and surgery.",
+    "At the Tokyo Olympics in 2021, he won gold in the javelin, India's first Olympic gold in track and field. In 2023 he became world champion.",
+    "He has since become a hero to young Indian athletes.",
+    "The lesson: the starting point can be ordinary. Curiosity and work can turn it into something historic."
    ],
    "u": "https://theprint.in/pageturner/excerpt/neeraj-chopra-entered-sports-to-lose-weight-boys-would-tease-him-call-him-sarpanch/1865202",
    "b": 9,
    "d": "2026-11-29",
    "id": "2026-11-29-034",
-   "art": "javelin"
+   "art": "javelin",
+   "long": 1
   },
   {
    "t": "stories",
@@ -470,13 +591,19 @@
    "by": "American football",
    "l": "Undrafted and cut, Warner stocked shelves at a supermarket for about $5.50 an hour and played arena football.",
    "m": [
-    "Given his chance with the St. Louis Rams in 1999 after an injury to the starter, he won league MVP and the Super Bowl in the same season."
+    "Kurt Warner went undrafted after college and was cut by the Green Bay Packers. To pay the bills, he stocked shelves at a supermarket in Iowa for about $5.50 an hour.",
+    "He kept playing, first in arena football and then in NFL Europe, waiting for another chance.",
+    "He joined the St. Louis Rams as a backup. In 1999, when the starting quarterback was injured in preseason, Warner got the job.",
+    "That season he was named league MVP, then led the Rams to the Super Bowl and was named Super Bowl MVP.",
+    "He later reached two more Super Bowls and was inducted into the Hall of Fame.",
+    "The lesson: stay ready. Your chance might come late, but it can still come."
    ],
    "u": "https://www.si.com/nfl/2016/01/31/nfl-super-bowl-kurt-warner-hy-vee-grocery-story",
    "b": 7,
    "d": "2026-11-29",
    "id": "2026-11-29-035",
-   "art": "mountain"
+   "art": "mountain",
+   "long": 1
   },
   {
    "t": "interviews",
@@ -484,8 +611,12 @@
    "by": "Interview · recounted many times since the late 1990s",
    "l": "Weighing whether to quit a great Wall Street job to sell books online, Bezos imagined himself at 80 looking back.",
    "m": [
-    "He realised he'd never regret trying and failing at the internet — but he might regret never trying. That made the decision easy, and he left to start Amazon in 1994.",
-    "A tool you can borrow: when a choice scares you, ask which option your 80-year-old self would be prouder of."
+    "In 1994, Jeff Bezos was a well-paid executive at a hedge fund in New York when he noticed how fast the web was growing.",
+    "He wanted to start an online bookstore but was nervous about leaving a secure job, especially with a bonus coming.",
+    "He imagined himself at 80, looking back on his life, and asked which choice he would regret. He realised he wouldn't regret trying and failing, but he might regret never trying.",
+    "He called this his 'regret minimisation framework'. He quit, drove west with his wife MacKenzie, and started Amazon in a garage in Seattle.",
+    "Amazon grew from books to almost everything.",
+    "The lesson: when a decision feels scary, picture your future self. Pick the choice they'd thank you for."
    ],
    "u": "https://fortune.com/2026/11/03/jeff-bezos-regret-framework-career-guidance-quit-wall-street-found-amazon-now-billionaire/",
    "b": 9,
@@ -493,7 +624,8 @@
    "id": "2026-11-29-036",
    "v": "https://www.youtube.com/watch?v=jwG_qR6XmDQ",
    "vlen": "2 min",
-   "vsrc": "YouTube"
+   "vsrc": "YouTube",
+   "long": 1
   },
   {
    "t": "interviews",
@@ -501,15 +633,20 @@
    "by": "Commencement speech · 2005",
    "l": "Jobs told graduates about dropping out of college, being fired from Apple, and facing a cancer diagnosis.",
    "m": [
-    "Getting fired, he said, turned out to be the best thing that could have happened to him: the heaviness of success was replaced by the lightness of being a beginner again. That period produced NeXT and Pixar.",
-    "His ask: don't settle — keep looking for work you love."
+    "In 2005, Steve Jobs gave the commencement speech at Stanford. He told three stories from his life.",
+    "The first was about connecting the dots. After dropping out of college, he sat in on a calligraphy class that seemed useless, but ten years later its influence showed up in the Mac's beautiful typography.",
+    "The second was about love and loss. He was fired from Apple, the company he co-founded, and called it one of the best things that happened to him because it freed him to start again with NeXT and Pixar.",
+    "The third was about death. Diagnosed with cancer, he said remembering that life is short helps you avoid the trap of thinking you have something to lose.",
+    "He ended with words he'd read on the back of the Whole Earth Catalog: stay hungry, stay foolish.",
+    "The lesson: trust that the dots will connect, do what you love, and don't waste time living someone else's life."
    ],
    "b": 10,
    "d": "2026-11-29",
    "id": "2026-11-29-037",
    "v": "https://www.youtube.com/watch?v=UF8uR6Z6KLc",
    "vlen": "15 min",
-   "vsrc": "YouTube"
+   "vsrc": "YouTube",
+   "long": 1
   },
   {
    "t": "interviews",
@@ -517,12 +654,18 @@
    "by": "Interviews · various",
    "l": "Blakely has told the dinner-table story in countless interviews because it rewired how she sees failure.",
    "m": [
-    "Her father redefined failure as not trying, rather than as the outcome. She says that's why rejection never stopped her — it simply meant she'd been brave that week."
+    "Sara Blakely, the founder of Spanx, has often told a story about her childhood dinner table in Florida.",
+    "Her father would ask her and her brother each week what they had failed at. If they had nothing to share, he was disappointed.",
+    "He was teaching them that failure meant not trying, rather than a bad outcome. Trying something hard and falling short was something to be proud of.",
+    "Blakely says this changed how she saw rejection. When she sold fax machines door to door and later pitched Spanx, every 'no' was just proof she was trying.",
+    "Tailwind's weekly failure journal is inspired by this habit.",
+    "The lesson: make failure something to report, not hide. It means you were brave."
    ],
    "u": "https://www.entrepreneur.com/leadership/failure-is-not-trying-and-other-fatherly-advice-to/223772",
    "b": 8,
    "d": "2026-11-29",
-   "id": "2026-11-29-038"
+   "id": "2026-11-29-038",
+   "long": 1
   },
   {
    "t": "interviews",
@@ -530,7 +673,12 @@
    "by": "Stanford SIEPR Economic Summit · 2024",
    "l": "Asked what he'd wish for students, Huang surprised the room by wishing them pain and suffering.",
    "m": [
-    "His reasoning: people with very high expectations often have low resilience, and resilience is what matters in success. He said he still describes Nvidia's hardest early years with joy, because they shaped the company."
+    "At a Stanford economic summit in 2024, Nvidia's Jensen Huang was asked what advice he would give to students.",
+    "He surprised the audience by wishing them 'ample doses of pain and suffering'.",
+    "He explained that people with very high expectations often have low resilience, and resilience matters most for success. Character, he said, is built through hardship.",
+    "He talked about the hard early years at Nvidia, when the company nearly failed, and said he describes them with joy because they shaped who they became.",
+    "He added that he still believes in doing every task well, including the small ones.",
+    "The lesson: hard times build the resilience that easy times can't."
    ],
    "u": "https://fortune.com/2024/03/13/nvidia-founder-ceo-jensen_huang-stanford-students-genz-grads-low-expectations-successful/",
    "b": 9,
@@ -538,7 +686,8 @@
    "id": "2026-11-29-039",
    "v": "https://www.youtube.com/watch?v=cEg8cOx7UZk",
    "vlen": "1 hr",
-   "vsrc": "YouTube"
+   "vsrc": "YouTube",
+   "long": 1
   },
   {
    "t": "football",
@@ -645,7 +794,8 @@
     "The Buddha told her he could help. Bring me a handful of mustard seeds, he said — but only from a house where no one has ever died.",
     "Kisa Gotami went door to door. Everyone was willing to give her seeds. But at every house, someone had lost a parent, a child, a husband, a friend.",
     "By evening she understood. She wasn't alone, and loss wasn't a punishment aimed at her. It was part of every life she touched. Her grief didn't disappear, but it softened into compassion, and she later became a respected nun.",
-    "The story is about grief, but its lesson reaches further: when we're struggling, we often feel uniquely cursed. Knock on a few doors — talk to other founders, athletes, artists — and you'll find almost everyone has carried something heavy. That shared weight is strangely lighter."
+    "The story is about grief, but its lesson reaches further: when we're struggling, we often feel uniquely cursed. Knock on a few doors — talk to other founders, athletes, artists — and you'll find almost everyone has carried something heavy. That shared weight is strangely lighter.",
+    "The story is told in early Buddhist texts and is still among the best-known teachings about grief in Asia."
    ],
    "u": "https://accesstoinsight.org/noncanon/comy/thiga-10-01-ao0",
    "b": 8,
@@ -663,7 +813,8 @@
     "After gaining his freedom he taught in Rome, then in Nicopolis in Greece. He wrote nothing himself; his student Arrian recorded his lessons, which survive as the Discourses and the short handbook called the Enchiridion.",
     "His central idea opens the handbook: some things are within our power and some are not. Our judgements, choices and efforts are ours. Our body, reputation, wealth and other people's opinions are not fully ours.",
     "Peace comes, he taught, from putting your energy only where you have control. You can't decide whether the investor says yes; you can decide how well you prepare. You can't control the referee; you can control your next run.",
-    "A century later, Emperor Marcus Aurelius filled his private notebook — now the Meditations — with ideas he'd learned from Epictetus. A man who started life owned by another person ended up shaping how a Roman emperor thought."
+    "A century later, Emperor Marcus Aurelius filled his private notebook — now the Meditations — with ideas he'd learned from Epictetus. A man who started life owned by another person ended up shaping how a Roman emperor thought.",
+    "His most famous lesson is easy to try today: before reacting to anything, ask whether it is up to you. If it is, act. If it isn't, let it go."
    ],
    "u": "https://dailystoic.com/Epictetus/",
    "b": 9,
@@ -680,7 +831,16 @@
    "b": 7,
    "d": "2026-11-29",
    "id": "2026-11-29-049",
-   "art": "well"
+   "art": "well",
+   "m": [
+    "In Norse mythology, Odin is the chief of the gods, known for always hungering after knowledge, even more than power.",
+    "Beneath the world tree Yggdrasil lay a well guarded by Mímir, a being of great wisdom. Whoever drank from it would understand the past and see what was to come.",
+    "Odin asked for a drink. Mímir named the price: one of his eyes.",
+    "Odin didn't hesitate. He tore out his eye, dropped it into the well, and drank. From then on he is pictured with one eye, but seeing further than anyone.",
+    "In another myth he hangs on the world tree for nine nights to learn the secret of the runes. Again, wisdom comes at a cost.",
+    "The lesson: real understanding is rarely free. Be willing to pay in time, comfort or pride to gain it."
+   ],
+   "long": 1
   },
   {
    "t": "philosophy",
@@ -691,7 +851,16 @@
    "b": 8,
    "d": "2026-11-29",
    "id": "2026-11-29-050",
-   "art": "cup"
+   "art": "cup",
+   "m": [
+    "This story is usually told about Nan-in, a Japanese Zen master of the Meiji era, and a university professor who came to ask about Zen.",
+    "The professor talked at length about his own ideas while Nan-in quietly prepared tea.",
+    "Nan-in poured the professor's cup full and kept pouring. Tea spilled over the table.",
+    "The professor couldn't stand it and cried out that the cup was overflowing and no more would go in.",
+    "Nan-in replied that the professor was like the cup, so full of his own opinions that nothing new could fit. First empty your cup, he said, then we can talk.",
+    "The lesson: to learn, make room. Arrive curious, not certain."
+   ],
+   "long": 1
   },
   {
    "t": "philosophy",
@@ -702,7 +871,16 @@
    "b": 7,
    "d": "2026-11-29",
    "id": "2026-11-29-051",
-   "art": "barrel"
+   "art": "barrel",
+   "m": [
+    "Diogenes of Sinope was a Greek philosopher who lived with almost nothing. He is said to have slept in a large clay jar in Athens and to have mocked comfort and status.",
+    "Ancient writers tell of a meeting in Corinth with Alexander the Great, the young king who would soon conquer much of the known world.",
+    "Alexander found Diogenes lying in the sun and offered him anything he wished.",
+    "Diogenes asked only that Alexander move a little, because he was blocking the sunlight.",
+    "Alexander's companions laughed, but Alexander is said to have replied that if he were not Alexander, he would wish to be Diogenes. Like many ancient anecdotes, it may be more legend than record.",
+    "The lesson: someone who wants little can't easily be bought or frightened."
+   ],
+   "long": 1
   },
   {
    "t": "philosophy",
@@ -713,7 +891,16 @@
    "b": 8,
    "d": "2026-11-29",
    "id": "2026-11-29-052",
-   "art": "pot"
+   "art": "pot",
+   "m": [
+    "Anansi the spider is a trickster hero of Akan folk tales from what is now Ghana, and his stories travelled across the Caribbean too.",
+    "In this tale, Anansi decided to collect all the world's wisdom for himself. He gathered it into a great pot and set off to hide it at the top of a tall tree.",
+    "He tied the pot to his front and began to climb, but it kept getting in the way, and he kept slipping.",
+    "His young son Ntikuma watched and suggested tying the pot to his back instead.",
+    "Anansi was furious to be outsmarted by a child while carrying all the world's wisdom. He flung the pot down; it smashed, and wisdom scattered everywhere for everyone to share.",
+    "The lesson: no one can own all wisdom, and good ideas can come from anyone, even the youngest in the room."
+   ],
+   "long": 1
   },
   {
    "t": "philosophy",
@@ -724,7 +911,16 @@
    "b": 7,
    "d": "2026-11-29",
    "id": "2026-11-29-053",
-   "art": "sunrope"
+   "art": "sunrope",
+   "m": [
+    "Māui is a hero and trickster in the myths of Māori and other Polynesian peoples.",
+    "In his time, the story goes, the sun raced across the sky so fast that the days were too short. People couldn't finish fishing, farming or cooking before dark.",
+    "Māui decided to fix it. With his brothers he wove strong ropes from flax and travelled east to the pit where the sun rose.",
+    "As the sun climbed out, they caught it in their nooses and held it while Māui beat it with a magic jawbone, until the sun agreed to travel more slowly.",
+    "From then on, the days were long enough for people to do their work.",
+    "The lesson: if the conditions are against you, don't just complain. Change them."
+   ],
+   "long": 1
   },
   {
    "t": "philosophy",
@@ -735,7 +931,16 @@
    "b": 8,
    "d": "2026-11-29",
    "id": "2026-11-29-054",
-   "art": "web"
+   "art": "web",
+   "m": [
+    "Robert the Bruce became King of Scots in 1306, but early on he was defeated by the English and forced into hiding.",
+    "According to the legend, he sheltered in a cave, low in spirit, and watched a spider trying to spin its web from one wall to another.",
+    "The spider failed again and again. But it kept trying, and at last the thread caught.",
+    "Inspired, Robert decided to try once more. In 1314 his army won the Battle of Bannockburn, a key step toward Scottish independence.",
+    "Historians note that the spider story first appears in writing centuries later, so it is almost certainly a legend. The battle and the comeback are real.",
+    "The lesson: if at first you don't succeed, try, try again."
+   ],
+   "long": 1
   },
   {
    "t": "philosophy",
@@ -746,7 +951,16 @@
    "b": 9,
    "d": "2026-11-29",
    "id": "2026-11-29-055",
-   "art": "kintsugi"
+   "art": "kintsugi",
+   "m": [
+    "Kintsugi means 'golden joinery'. It is a Japanese method of repairing broken pottery with lacquer mixed with powdered gold, silver or platinum.",
+    "Instead of hiding the cracks, the repair highlights them. The bowl shows its history in shining lines.",
+    "The practice is linked to the Japanese love of wabi-sabi, finding beauty in imperfection and impermanence.",
+    "A popular story says it began when a shogun sent a broken tea bowl to China for repair and got it back held together with ugly metal staples, so Japanese craftsmen looked for a more beautiful way. Like many origin tales, it's hard to verify.",
+    "Repaired pieces are often valued more than they were before the break.",
+    "The lesson: your setbacks don't have to be hidden. They can become part of what makes you strong and unique."
+   ],
+   "long": 1
   },
   {
    "t": "philosophy",
@@ -757,7 +971,16 @@
    "b": 8,
    "d": "2026-11-29",
    "id": "2026-11-29-056",
-   "art": "circle"
+   "art": "circle",
+   "m": [
+    "Ubuntu is a word from the Nguni languages of southern Africa, such as Zulu and Xhosa. It is often summed up as 'I am because we are'.",
+    "It means a person becomes fully human through their relationships with others, through sharing, kindness and community.",
+    "Archbishop Desmond Tutu explained that a person with ubuntu is open and available to others, and feels diminished when others are humiliated.",
+    "Nelson Mandela often spoke about it too, and the idea shaped South Africa's attempts at reconciliation after apartheid.",
+    "It reminds us that success isn't only individual. Teams, families and communities lift each other.",
+    "The lesson: help others rise. Your own growth is tied to theirs."
+   ],
+   "long": 1
   },
   {
    "t": "wisdom",
@@ -765,13 +988,19 @@
    "by": "Charlie Munger, borrowing from the mathematician Carl Jacobi",
    "l": "Stuck on how to succeed? Flip the question: what would guarantee failure? Then avoid those things.",
    "m": [
-    "Munger, Warren Buffett's long-time partner, loved this trick. To build a great life, list what makes a miserable one — resentment, unreliability, envy, not learning from others' mistakes — and steer clear. It's often easier to see the pits than the path."
+    "Munger, Warren Buffett's long-time partner, loved this trick. To build a great life, list what makes a miserable one — resentment, unreliability, envy, not learning from others' mistakes — and steer clear. It's often easier to see the pits than the path.",
+    "The idea comes from the mathematician Carl Jacobi, who liked to solve hard problems by turning them around. Munger applied it to business and life.",
+    "For a startup, ask: what would make our users leave? Then fix those things first.",
+    "For a career, ask: what would make people stop trusting me? Then never do them.",
+    "Munger was fond of saying that all he wanted to know was where he was going to die, so he'd never go there.",
+    "The lesson: avoiding stupidity can be easier, and just as powerful, as chasing brilliance."
    ],
    "u": "https://fs.blog/mental-models/inversion/",
    "b": 9,
    "d": "2026-11-29",
    "id": "2026-11-29-057",
-   "art": "chart"
+   "art": "chart",
+   "long": 1
   },
   {
    "t": "wisdom",
@@ -780,13 +1009,19 @@
    "pull": "The first principle is that you must not fool yourself.",
    "l": "The physicist's warning to graduates — and he added that you're the easiest person to fool.",
    "m": [
-    "Feynman argued that honest work means actively looking for the ways you might be wrong. For founders, that means seeking the data that could kill your idea, not just the data that flatters it."
+    "Feynman argued that honest work means actively looking for the ways you might be wrong. For founders, that means seeking the data that could kill your idea, not just the data that flatters it.",
+    "In the 1974 speech, later published as 'Cargo Cult Science', Feynman described people who copy the outward form of science without its honesty.",
+    "He told graduates to report all the results, including the ones that don't support their theory, and to bend over backwards to show how they might be wrong.",
+    "He said the first principle is not to fool yourself, and you are the easiest person to fool.",
+    "This applies far beyond physics. A founder can fall in love with an idea; an athlete can avoid weak spots; anyone can believe what's comfortable.",
+    "The lesson: look hardest for the evidence you're wrong. It's the fastest path to getting it right."
    ],
    "u": "https://calteches.library.caltech.edu/51/2/CargoCult.htm",
    "b": 8,
    "d": "2026-11-29",
    "id": "2026-11-29-058",
-   "art": "bulb"
+   "art": "bulb",
+   "long": 1
   },
   {
    "t": "wisdom",
@@ -794,13 +1029,19 @@
    "by": "Japan · continuous improvement",
    "l": "Kaizen means 'change for the better'. Toyota made it famous: everyone, every day, makes small improvements.",
    "m": [
-    "Small gains compound. Get 1% better each day for a year and the improvements multiply far beyond 365%. The same maths that grows money grows skills, relationships and companies — the only requirement is to keep showing up."
+    "Small gains compound. Get 1% better each day for a year and the improvements multiply far beyond 365%. The same maths that grows money grows skills, relationships and companies — the only requirement is to keep showing up.",
+    "Toyota's production system invited every worker, not just managers, to suggest small fixes, and even to stop the line if something was wrong.",
+    "Each change might save a few seconds or prevent a single defect. Over thousands of changes, the results were huge.",
+    "The idea works for people too: a little more practice, one better habit, a small tweak to a routine.",
+    "It removes the pressure of big transformations. You only need to be slightly better than yesterday.",
+    "The lesson: don't wait for a breakthrough. Stack small wins every day."
    ],
    "u": "https://mag.toyota.co.uk/kaizen",
    "b": 8,
    "d": "2026-11-29",
    "id": "2026-11-29-059",
-   "art": "steps"
+   "art": "steps",
+   "long": 1
   },
   {
    "t": "wisdom",
@@ -812,7 +1053,16 @@
    "b": 8,
    "d": "2026-11-29",
    "id": "2026-11-29-060",
-   "art": "steps"
+   "art": "steps",
+   "m": [
+    "The line 'We are what we repeatedly do. Excellence, then, is not an act, but a habit' is often credited to Aristotle.",
+    "It was actually written by the historian Will Durant in his 1926 book The Story of Philosophy, as a summary of Aristotle's ideas.",
+    "Aristotle did argue, in the Nicomachean Ethics, that virtues are formed by practice. We become brave by doing brave acts and fair by doing fair acts.",
+    "So the idea is Aristotle's, even if the famous wording is Durant's.",
+    "It means character isn't decided in a single dramatic moment, but in small daily choices.",
+    "The lesson: choose today's actions carefully. They're becoming who you are."
+   ],
+   "long": 1
   },
   {
    "t": "wisdom",
@@ -820,13 +1070,19 @@
    "by": "Seneca · On the Shortness of Life",
    "l": "Seneca argued we don't have too little time — we waste too much of it. Life, used well, is long enough to accomplish great things.",
    "m": [
-    "He criticised people who busy themselves with trivial errands, pleasing others and endless postponing. His remedy: treat your time as more precious than money, and start living now rather than 'someday'."
+    "He criticised people who busy themselves with trivial errands, pleasing others and endless postponing. His remedy: treat your time as more precious than money, and start living now rather than 'someday'.",
+    "Seneca, a Roman philosopher and statesman, wrote On the Shortness of Life as a letter to his friend Paulinus around 49 AD.",
+    "He noticed people guard their money carefully but give away their time to anyone who asks.",
+    "He warned against always living for the future and delaying real life until retirement.",
+    "Instead, he urged people to spend time on what matters: learning, reflection, good relationships and meaningful work.",
+    "The lesson: you have enough time if you stop wasting it. Start the important things today."
    ],
    "u": "https://www.themarginalian.org/2014/09/01/seneca-on-the-shortness-of-life/",
    "b": 9,
    "d": "2026-11-29",
    "id": "2026-11-29-061",
-   "art": "bulb"
+   "art": "bulb",
+   "long": 1
   },
   {
    "t": "proverbs",
@@ -924,13 +1180,19 @@
    "by": "Scientist & President of India",
    "l": "Growing up in Rameswaram, young Kalam distributed newspapers to help his family. He became a key figure in India's space and missile programmes and later served as President, still known as 'the People's President'.",
    "m": [
-    "As project director of India's first satellite launch vehicle, SLV-3, he faced a failed first launch in 1979 and considered resigning. His team tried again, and in 1980 SLV-3 put the Rohini satellite into orbit. He often said the path to progress was perseverance, hard work and patience."
+    "A. P. J. Abdul Kalam grew up in Rameswaram, Tamil Nadu, in a family of modest means. As a boy he helped support them by distributing newspapers in the early morning.",
+    "He was a hardworking student who loved mathematics and was fascinated by birds in flight. He went on to study aerospace engineering in Madras.",
+    "He joined India's defence research and then the space programme. He led the SLV-3 rocket project; its first launch in 1979 failed.",
+    "He took responsibility for the failure in public. The next attempt in 1980 succeeded and put the Rohini satellite into orbit.",
+    "He later led India's missile programme and served as President of India from 2002 to 2007, known as the 'People's President'.",
+    "The lesson: humble beginnings and public failures can still lead to great achievements."
    ],
    "u": "https://www.thedailystar.net/wide-angle/the-rameswaram-boy-who-became-president-119581",
    "b": 10,
    "d": "2026-11-29",
    "id": "2026-11-29-071",
-   "art": "rocket"
+   "art": "rocket",
+   "long": 1
   },
   {
    "t": "stories",
@@ -938,13 +1200,19 @@
    "by": "Entrepreneur",
    "l": "At 17 he moved to Aden, then a British colony, and worked as a clerk at the trading firm A. Besse & Co., learning trade, accounting and commodities.",
    "m": [
-    "He returned to Bombay in 1958 and started Reliance Commercial Corporation from a small office, trading spices and later polyester yarn. From there he built Reliance into one of India's largest companies."
+    "Dhirubhai Ambani was born in a village in Gujarat, the son of a schoolteacher. As a teenager he sold snacks to pilgrims to earn money.",
+    "At around 16 he went to Aden, in Yemen, where he worked as a clerk at a trading company and later at a petrol station business, learning how trade worked.",
+    "He returned to India in the late 1950s and started trading spices and later yarn from a small office in Mumbai.",
+    "He built a textile business, then went into polyester and petrochemicals, and created Reliance Industries.",
+    "He was one of the first to bring ordinary Indians into the stock market. Reliance grew into one of India's biggest companies.",
+    "The lesson: think big, even when you start small."
    ],
    "u": "https://theprint.in/culture/remembering-dhirubhai-ambani-the-polyester-prince-who-made-himself-king-of-india-inc/169949",
    "b": 9,
    "d": "2026-11-29",
    "id": "2026-11-29-072",
-   "art": "chart"
+   "art": "chart",
+   "long": 1
   },
   {
    "t": "wisdom",
@@ -990,12 +1258,17 @@
    "l": "Nithin Kamath traded for about 12 years — including a stretch working at a call centre — before starting Zerodha on 15 August 2010, right in the middle of a trading lull after the 2009 crash.",
    "m": [
     "Instead of raising venture money, the brothers bootstrapped. Their flat, low-fee model for traders went against how brokers made money at the time.",
-    "Zerodha grew into India's biggest stockbroker without outside investors. Nithin has said he likes the freedom bootstrapping gives — proof that patience and profit can be a strategy, not a compromise."
+    "Zerodha grew into India's biggest stockbroker without outside investors. Nithin has said he likes the freedom bootstrapping gives — proof that patience and profit can be a strategy, not a compromise.",
+    "Zerodha's name combines 'zero' and 'rodha', the Sanskrit word for barrier, reflecting the aim of removing barriers to investing.",
+    "They built their own technology, including the Kite trading platform, and spent heavily on teaching investors through Varsity, a free learning resource.",
+    "When India's investing boom came, Zerodha was ready, and millions of new investors opened accounts.",
+    "The lesson: you don't need outside money to build big. Patience, low costs and trust can compound."
    ],
    "u": "https://yourstory.com/2020/03/matrix-moments-nithin-kamath-zerodha",
    "id": "2026-11-29-n00",
    "d": "2026-11-29",
-   "b": 8
+   "b": 8,
+   "long": 1
   },
   {
    "t": "india",
@@ -1005,12 +1278,17 @@
    "l": "Two IIT Delhi engineers left Amazon and started an online bookstore from a two-bedroom flat in Koramangala, with ₹4 lakh of their own money.",
    "m": [
     "In the early days they packed orders and delivered books themselves. To win the trust of Indians nervous about paying online, they leaned on cash on delivery.",
-    "That trust-first approach turned a tiny bookstore into India's largest e-commerce company."
+    "That trust-first approach turned a tiny bookstore into India's largest e-commerce company.",
+    "Sachin and Binny Bansal are not related, despite sharing a surname. They met at IIT Delhi and later worked at Amazon in Bengaluru.",
+    "They started Flipkart in 2007, believing Indians would buy online if the experience was trustworthy.",
+    "Over time they added electronics, fashion and more, and built their own logistics network.",
+    "In 2018 Walmart bought a majority stake in Flipkart for about $16 billion. The lesson: earn trust first; growth follows."
    ],
    "u": "https://www.business-standard.com/article/pti-stories/sachin-binny-journey-from-kart-to-mart-118050901408_1.html",
    "id": "2026-11-29-n01",
    "d": "2026-11-29",
-   "b": 8
+   "b": 8,
+   "long": 1
   },
   {
    "t": "india",
@@ -1020,12 +1298,17 @@
    "l": "At Bain & Company, colleagues queued to flip through a stack of takeaway menus. Deepinder Goyal scanned them and put them on the office intranet — and people used it constantly.",
    "m": [
     "That small fix became Foodiebay in 2008, a site of scanned menus from around 1,200 Delhi NCR restaurants. They bootstrapped it at first, and renamed it Zomato in 2010.",
-    "In 2021 it became the first Indian unicorn to list on the stock market. The lesson: solve a small, annoying problem you see every day."
+    "In 2021 it became the first Indian unicorn to list on the stock market. The lesson: solve a small, annoying problem you see every day.",
+    "Goyal and Chaddah kept adding cities, and the menus grew into restaurant reviews, ratings and online ordering.",
+    "The company expanded abroad, then returned its focus to India, and launched food delivery as more people got smartphones.",
+    "It faced tough competition and losses, but kept adapting, and later launched Blinkit for quick grocery delivery.",
+    "The lesson: the best ideas often start as a quick fix for something annoying right in front of you."
    ],
    "u": "https://mena.entrepreneur.com/entrepreneurs/batting-it-out-of-the-park-zomato-founder-and-ceo/302209",
    "id": "2026-11-29-n02",
    "d": "2026-11-29",
-   "b": 8
+   "b": 8,
+   "long": 1
   },
   {
    "t": "india",
@@ -1035,12 +1318,17 @@
    "l": "Born into a poor family in the village of Pannaipuram, Ilaiyaraaja grew up surrounded by Tamil folk music and worked in film orchestras for years before getting his break.",
    "m": [
     "His first film as composer, Annakili (1976), sounded like nothing before it — folk melodies with modern orchestration. It changed how Tamil film music was made.",
-    "Decades later, in 2025, he became the first Asian to present a Western classical symphony of his own in London. Roots, practised for years, became the edge."
+    "Decades later, in 2025, he became the first Asian to present a Western classical symphony of his own in London. Roots, practised for years, became the edge.",
+    "Ilaiyaraaja learned Western classical music and guitar while working as a session musician, and studied through Trinity College London's exams.",
+    "He has composed music for well over a thousand films in Tamil, Telugu, Malayalam, Kannada and Hindi.",
+    "He is famous for writing scores very quickly, often entire background scores in a few days.",
+    "The lesson: deep roots plus years of practice can produce something entirely new."
    ],
    "u": "https://thewire.in/the-arts/an-artiste-of-the-millennium-ilaiyaraaja-at-75",
    "id": "2026-11-29-n03",
    "d": "2026-11-29",
-   "b": 8
+   "b": 8,
+   "long": 1
   },
   {
    "t": "india",
@@ -1050,12 +1338,17 @@
    "l": "At 16, in 1999, she scored an unbeaten 114 on her ODI debut — at a time when women's cricket in India was cash-strapped and barely noticed.",
    "m": [
     "She kept going for 23 years, finishing with 10,868 international runs, the most by any woman, and became the only Indian captain to lead a side to two World Cup finals.",
-    "Her successor as captain said that when she started, Mithali's was the only name she'd ever heard in women's cricket. Persistence can build a whole path for others."
+    "Her successor as captain said that when she started, Mithali's was the only name she'd ever heard in women's cricket. Persistence can build a whole path for others.",
+    "Mithali Raj grew up in Hyderabad and first trained in Bharatanatyam dance before switching to cricket.",
+    "She played through years with small crowds and little pay, before the BCCI took over women's cricket and attention grew.",
+    "India reached the World Cup finals in 2005 and 2017 under her captaincy; the 2017 run sparked huge interest in the women's game.",
+    "The lesson: keep going even when no one is watching. You might be building the stage for those who come after you."
    ],
    "u": "https://www.aljazeera.com/amp/sports/2022/6/13/tribute-to-mithali-raj-indias-batting-genius",
    "id": "2026-11-29-n04",
    "d": "2026-11-29",
-   "b": 8
+   "b": 8,
+   "long": 1
   },
   {
    "t": "india",
@@ -1065,12 +1358,17 @@
    "l": "A three-day trial at Coventry City didn't work out, his spell in the US with Kansas City brought one appearance, and at Sporting Lisbon in 2012 he was sent to the B team.",
    "m": [
     "Early in his career in Kolkata, the pressure was so heavy he cried and thought about quitting; his family helped him through.",
-    "He kept coming back and became India's record goalscorer — when he first retired in 2024, only Ronaldo and Messi had more international goals among active players."
+    "He kept coming back and became India's record goalscorer — when he first retired in 2024, only Ronaldo and Messi had more international goals among active players.",
+    "Sunil Chhetri was born in Secunderabad to a family with football in its blood; his mother played for Nepal's national team.",
+    "He captained India for many years, scoring in the SAFF Championship, the Nehru Cup and the Intercontinental Cup.",
+    "In 2018 he made a video appeal asking fans to come to the stadium, and the next match sold out.",
+    "The lesson: setbacks abroad didn't stop him. He found where he could make the most difference and kept scoring."
    ],
    "u": "https://www.asianage.com/sports/football/190420/when-sunil-chhetri-was-told-by-lisbon-coach-to-go-to-b-team.html",
    "id": "2026-11-29-n05",
    "d": "2026-11-29",
-   "b": 8
+   "b": 8,
+   "long": 1
   },
   {
    "t": "ancient",
@@ -1209,12 +1507,17 @@
    "l": "Atari released Pong, a simple bat-and-ball game. It had first been tested at Andy Capp's tavern in Sunnyvale, where it earned far more than the other machines.",
    "m": [
     "From a tiny start, Atari made its first million from Pong. The industry it kicked off is now worth more than $200 billion a year.",
-    "Founder Nolan Bushnell's rule still holds for any product: easy to learn, hard to master."
+    "Founder Nolan Bushnell's rule still holds for any product: easy to learn, hard to master.",
+    "Atari was founded by Nolan Bushnell and Ted Dabney in 1972. Engineer Allan Alcorn built Pong as a training exercise.",
+    "The test machine at Andy Capp's tavern reportedly broke down because its coin box was too full of quarters.",
+    "Pong's success led to home versions and helped make video games a part of everyday life.",
+    "The lesson: start simple. A tiny, delightful idea can launch an entire industry."
    ],
    "u": "https://www.history.com/this-day-in-history/november-29/pong-released",
    "id": "2026-11-29-n15",
    "d": "2026-11-29",
-   "b": 8
+   "b": 8,
+   "long": 1
   },
   {
    "t": "comeback",
