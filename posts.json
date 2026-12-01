@@ -2996,6 +2996,222 @@
    "art": "web",
    "b": 7,
    "d": "2026-12-01"
+  },
+  {
+   "id": "fin-013",
+   "d": "2026-12-01",
+   "t": "finance",
+   "h": "Inside information: the mosaic theory",
+   "by": "CFA Level 1 · Ethical and professional standards",
+   "l": "Piecing public clues together is fine. Trading on a leak is not.",
+   "m": [
+    "Material nonpublic information (MNPI) is any fact that would likely move a share price and that the market doesn't yet know. The CFA Standards say you must not act on it or pass it on. In India, SEBI's insider trading rules say the same thing.",
+    "The mosaic theory is the safe harbour: an analyst may combine lots of public facts, plus small non-material bits of private chat, into a strong conclusion. The insight is yours because you did the work, not because someone leaked it.",
+    "Example: you notice a cement company's trucks are busier, its dealers say demand is up, and fuel costs fell. You conclude its profit will rise from ₹200 crore to about ₹240 crore and recommend buying. That's a legitimate mosaic. If instead the CFO tells you the ₹240 crore number before results, that's MNPI and you must not trade.",
+    "Common mistake: thinking information is 'public' because a few people know it. It becomes public only when it has been released widely, such as a stock-exchange filing, so that all investors can see it.",
+    "Takeaway: build your view from public pieces. If a single private fact gives you the answer, stop."
+   ],
+   "long": 1,
+   "art": "scroll",
+   "b": 7
+  },
+  {
+   "id": "fin-014",
+   "d": "2026-12-01",
+   "t": "finance",
+   "h": "Suitability: the right product for this client",
+   "by": "CFA Level 1 · Ethical and professional standards",
+   "l": "A great investment can still be wrong for the person in front of you.",
+   "m": [
+    "Under the Duties to Clients standard, an adviser must understand a client's goals, risk tolerance, time horizon and constraints before recommending anything. This is usually written down in an Investment Policy Statement (IPS).",
+    "Every recommendation is then checked against the IPS. The question isn't 'is this a good stock?' but 'does this fit the whole portfolio and this person's needs?' The IPS should be reviewed at least yearly or when life changes.",
+    "Example: a 65-year-old retiree has ₹50 lakh and needs steady income. Putting 80% (₹40 lakh) into small-cap funds could mean a 30% fall wipes out ₹12 lakh just when she needs the money. A mix of FDs, debt funds and a smaller equity slice would be suitable.",
+    "Nuance: if a client insists on an unsuitable trade they started themselves, the adviser can carry it out but should explain the risk, and may need fresh client sign-off before changing the overall plan.",
+    "Takeaway: suitability is about the person, not the product."
+   ],
+   "long": 1,
+   "art": "steps",
+   "b": 7
+  },
+  {
+   "id": "fin-015",
+   "d": "2026-12-01",
+   "t": "finance",
+   "h": "Clients first, then the firm, then you",
+   "by": "CFA Level 1 · Ethical and professional standards",
+   "l": "When interests clash, the order of priority is fixed.",
+   "m": [
+    "The Conflicts of Interest standard requires two things: disclose any conflict that could affect your objectivity, and put client trades ahead of your employer's and your own trades.",
+    "So if an analyst owns a stock she is about to recommend, she says so. And when a buy recommendation is issued, clients get the chance to act before the analyst or the firm trades in their own accounts. Firms often use blackout periods for staff.",
+    "Example: you plan to upgrade a stock trading at ₹500. If you buy 1,000 shares for yourself first and the upgrade pushes the price to ₹520, you've made ₹20,000 at your clients' expense, since they now pay more. Correct order: clients trade first, you later.",
+    "Nuance: you may still own and trade shares you cover. The rule isn't 'never invest', it's 'disclose clearly and never jump the queue'.",
+    "Takeaway: disclose conflicts and let clients go first, every time."
+   ],
+   "long": 1,
+   "art": "keys",
+   "b": 7
+  },
+  {
+   "id": "fin-016",
+   "d": "2026-12-01",
+   "t": "finance",
+   "h": "GIPS: honest performance numbers",
+   "by": "CFA Level 1 · Ethical and professional standards",
+   "l": "Firms can't show only their best portfolio and hide the rest.",
+   "m": [
+    "The Global Investment Performance Standards (GIPS) are voluntary rules for how investment firms report returns, so that results from different firms can be compared fairly.",
+    "The key idea is the composite: every actual fee-paying portfolio managed with a similar strategy goes into one group, and the firm reports the group's asset-weighted return. Picking and choosing portfolios isn't allowed.",
+    "Example: a firm runs three equity portfolios: ₹50 lakh earning 18%, ₹30 lakh earning 6% and ₹20 lakh earning 9%. Advertising '18% returns' is cherry-picking. The composite return is (0.5×18) + (0.3×6) + (0.2×9) = 12.6%.",
+    "Nuance: a firm must comply with GIPS across the whole firm, not just for one product, and can only claim compliance if it meets all the requirements.",
+    "Takeaway: if a track record looks too good, ask whether it covers all portfolios or just the winners."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
+  },
+  {
+   "id": "fin-017",
+   "d": "2026-12-01",
+   "t": "finance",
+   "h": "Stated rate vs effective rate",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "12% a year isn't always 12% a year.",
+   "m": [
+    "The stated (or nominal) annual rate is the headline number. The effective annual rate (EAR) is what you actually earn once interest is compounded more than once a year.",
+    "Formula: EAR = (1 + stated rate ÷ m)^m − 1, where m is the number of compounding periods a year. More frequent compounding means interest earns interest sooner, so EAR rises.",
+    "Example: ₹1,00,000 at 12% compounded monthly earns 1% a month. After a year it grows to 1,00,000 × 1.01^12 = ₹1,12,683, so the EAR is 12.68%, not 12%. Many bank FDs compound quarterly for the same reason.",
+    "Common mistake: comparing a loan at 11.8% compounded monthly with one at 12% compounded yearly by the headline rate alone. Convert both to EAR first (12.46% vs 12%).",
+    "Takeaway: always compare rates on an effective annual basis."
+   ],
+   "long": 1,
+   "art": "wave",
+   "b": 7
+  },
+  {
+   "id": "fin-018",
+   "d": "2026-12-01",
+   "t": "finance",
+   "h": "Annuities: how a SIP adds up",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "Equal payments, made regularly, with compounding on top.",
+   "m": [
+    "An annuity is a series of equal payments at equal intervals. An ordinary annuity pays at the end of each period; an annuity due pays at the start, like rent or many SIP instalments.",
+    "Future value of an ordinary annuity = payment × [(1 + r)^n − 1] ÷ r. For an annuity due, multiply that result by (1 + r), because each payment gets one extra period of growth.",
+    "Example: a SIP of ₹5,000 a month for 12 months at 1% a month. As an ordinary annuity: 5,000 × (1.01^12 − 1) ÷ 0.01 = ₹63,413. Paid at the start of each month (annuity due): 63,413 × 1.01 = ₹64,047. You invested ₹60,000 either way.",
+    "Common mistake: using a yearly rate with monthly payments. The rate and the period must match: monthly payments need a monthly rate and the number of months.",
+    "Takeaway: match r and n to the payment frequency, and know whether cash flows come at the start or the end."
+   ],
+   "long": 1,
+   "art": "steps",
+   "b": 7
+  },
+  {
+   "id": "fin-019",
+   "d": "2026-12-01",
+   "t": "finance",
+   "h": "NPV and IRR: should we invest?",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "Two ways to ask if a project beats its cost of money.",
+   "m": [
+    "Net present value (NPV) is the present value of all future cash inflows minus the upfront cost, discounted at the required return. Internal rate of return (IRR) is the discount rate that makes NPV exactly zero.",
+    "Decision rules: accept a project if NPV is above zero, or if IRR is above the required return. For a single standalone project with normal cash flows, both give the same answer.",
+    "Example: invest ₹1,00,000 now to get ₹40,000 a year for 3 years, with a 10% required return. PV of inflows = ₹99,474, so NPV = −₹526: reject. The IRR works out to about 9.7%, below 10%, which agrees.",
+    "Nuance: when choosing between two projects of different size or timing, NPV and IRR can disagree. Go with NPV, because it measures the actual rupee value added.",
+    "Takeaway: positive NPV creates value; when in doubt, trust NPV over IRR."
+   ],
+   "long": 1,
+   "art": "bulb",
+   "b": 7
+  },
+  {
+   "id": "fin-020",
+   "d": "2026-12-01",
+   "t": "finance",
+   "h": "Mean vs median: which average to trust",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "One huge number can drag the mean far away from typical.",
+   "m": [
+    "The arithmetic mean adds everything and divides by the count. The median is the middle value when the data is sorted. The mode is the value that appears most often.",
+    "The mean uses every number, so it's sensitive to outliers. The median ignores how extreme the ends are, so it better describes the 'typical' value when data is skewed.",
+    "Example: five people earn ₹30k, ₹35k, ₹40k, ₹45k and ₹3,00,000 a month. The mean is ₹90k, but four out of five earn far less. The median, ₹40k, is the better picture of a typical salary.",
+    "Nuance: for investment returns over several years, the geometric mean (compound growth) is the right measure of what actually happened, and it's always at or below the arithmetic mean.",
+    "Takeaway: if the data has big outliers, check the median before believing the mean."
+   ],
+   "long": 1,
+   "art": "web",
+   "b": 7
+  },
+  {
+   "id": "fin-021",
+   "d": "2026-12-01",
+   "t": "finance",
+   "h": "Expected value: weighing the outcomes",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "The probability-weighted average of what could happen.",
+   "m": [
+    "Expected value is each possible outcome multiplied by its probability, all added up. It's the average result you'd get if the same bet were repeated many times.",
+    "Probabilities must add up to 1 (100%). The expected value doesn't have to be an outcome that can actually happen; it's a long-run average.",
+    "Example: you invest ₹1,00,000 in a share. There's a 50% chance it gains 20%, a 30% chance it stays flat, and a 20% chance it falls 10%. Expected return = 0.5×20 + 0.3×0 + 0.2×(−10) = 8%, or ₹8,000.",
+    "Common mistake: treating expected value as the likely outcome. Here you'll never actually earn exactly 8%; you'll get +20%, 0% or −10%. That spread is risk, measured by variance.",
+    "Takeaway: expected value tells you the average; always ask how wide the range around it is."
+   ],
+   "long": 1,
+   "art": "cup",
+   "b": 7
+  },
+  {
+   "id": "fin-022",
+   "d": "2026-12-01",
+   "t": "finance",
+   "h": "The normal distribution and the 68-95-99 rule",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "A quick way to sense the range of likely returns.",
+   "m": [
+    "The normal distribution is the symmetric bell curve. It is fully described by two numbers: the mean and the standard deviation. Mean, median and mode are all equal.",
+    "Rule of thumb: about 68% of outcomes fall within 1 standard deviation of the mean, about 95% within 2 (more precisely 1.96), and about 99.7% within 3.",
+    "Example: an equity fund has an average yearly return of 12% and a standard deviation of 15%. In roughly 68% of years, returns land between −3% and 27%; in about 95% of years, between −18% and 42%. On ₹1,00,000, a typical bad year could mean losing ₹18,000.",
+    "Nuance: real market returns have fatter tails than a normal curve, so big crashes happen more often than the bell curve predicts. Normality is a handy approximation, not a law.",
+    "Takeaway: mean ± 2 standard deviations gives a rough 95% range, but expect occasional surprises beyond it."
+   ],
+   "long": 1,
+   "art": "bow",
+   "b": 7
+  },
+  {
+   "id": "fin-023",
+   "d": "2026-12-01",
+   "t": "finance",
+   "h": "Correlation: why mixing assets lowers risk",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "How two investments move together, on a scale from −1 to +1.",
+   "m": [
+    "Covariance measures whether two returns tend to move in the same direction. Correlation scales it to between −1 and +1: correlation = covariance ÷ (standard deviation A × standard deviation B).",
+    "+1 means they move in lockstep, 0 means no linear link, and −1 means they move exactly opposite. The lower the correlation, the more risk is cancelled out when you hold both.",
+    "Example: ₹1,00,000 split 50/50 between two funds with standard deviations of 20% and 15% and covariance of 0.006. Correlation = 0.006 ÷ (0.20 × 0.15) = 0.2. Portfolio risk = √(0.25×0.04 + 0.25×0.0225 + 2×0.25×0.006) ≈ 13.6%, well below the 17.5% simple average.",
+    "Common mistake: reading correlation as causation, or assuming a correlation stays fixed. In a crisis, correlations between shares often jump towards 1.",
+    "Takeaway: combine assets that don't move together and portfolio risk falls below the average of the parts."
+   ],
+   "long": 1,
+   "art": "wave",
+   "b": 7
+  },
+  {
+   "id": "fin-024",
+   "d": "2026-12-01",
+   "t": "finance",
+   "h": "Hypothesis testing: is it skill or luck?",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "A structured way to test a claim with data.",
+   "m": [
+    "You start with a null hypothesis (H0), the boring 'nothing special' claim, and an alternative (Ha). You then check whether the data is unusual enough to reject H0 at a chosen significance level, often 5%.",
+    "Steps: compute a test statistic, such as t = (sample mean − hypothesised value) ÷ standard error, where standard error = standard deviation ÷ √n. Compare it with a critical value, or check whether the p-value is below the significance level.",
+    "Example: a fund on a ₹10 lakh portfolio beat the Nifty by an average 1% a month (about ₹10,000) over 36 months, with a standard deviation of 4%. Standard error = 4 ÷ √36 = 0.67%, so t = 1 ÷ 0.67 = 1.5. The one-tailed 5% critical value is about 1.69. Since 1.5 < 1.69, we can't reject H0: the outperformance may be luck.",
+    "Nuance: 'fail to reject' isn't the same as 'proved no skill'. A Type I error rejects a true H0; a Type II error fails to reject a false one.",
+    "Takeaway: before crediting a manager with skill, check whether the result clears the statistical bar."
+   ],
+   "long": 1,
+   "art": "book",
+   "b": 7
   }
  ]
 }
