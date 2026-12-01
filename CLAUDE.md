@@ -3,7 +3,7 @@
 This repo serves two versions of the Tailwind feed on GitHub Pages:
 
 - **Aryaman's app** (root): `index.html`, `posts.json`, icons, `manifest.webmanifest`. Link: https://catenation1b.github.io/tailwind/
-- **Friend's app** (`friend/` folder): `friend/index.html`, `friend/manifest.webmanifest`. Link: https://catenation1b.github.io/tailwind/friend/
+- **Friend's app** (`friend/` folder): `friend/index.html`, `friend/manifest.webmanifest`. Her link: https://catenation1b.github.io/tailwind/?finance (the root page shows friend/ inside a full-screen frame when ?finance is used; that phone remembers it). friend/ also works directly.
   It shows every topic except Football, plus "Finance & CFA", and reads posts from the shared `../posts.json`.
 
 ## If you are working for the friend
