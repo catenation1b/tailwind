@@ -2660,6 +2660,222 @@
    "q": 1,
    "art": "bulb",
    "b": 7
+  },
+  {
+   "id": "fin-001",
+   "d": "2026-12-01",
+   "t": "finance",
+   "h": "Ethics comes first: the CFA Code in one minute",
+   "by": "CFA Level 1 · Ethical and professional standards",
+   "l": "The CFA exam starts with ethics, and so does every good finance career.",
+   "m": [
+    "The CFA Institute's Code of Ethics asks members to act with integrity, competence and respect, and to put clients' interests and the integrity of markets above their own.",
+    "In practice that means: don't trade on inside information, don't mislead clients about performance, disclose conflicts of interest, and give advice only when you have a reasonable basis for it.",
+    "Ethics carries real weight on the Level 1 exam, and many candidates say it decides close results.",
+    "Example: an analyst hears about an unannounced merger from a friend at the company. Even if it would make easy money, acting on it, or tipping others, breaks the rules on material non-public information.",
+    "Takeaway: trust is the product in finance. Skills can be learned; a damaged reputation is very hard to rebuild."
+   ],
+   "long": 1,
+   "art": "scroll",
+   "b": 7
+  },
+  {
+   "id": "fin-002",
+   "d": "2026-12-01",
+   "t": "finance",
+   "h": "Time value of money: why ₹100 today beats ₹100 next year",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "Money now can be invested, so it's worth more than the same money later.",
+   "m": [
+    "If you can earn 10% a year, ₹100 today grows to ₹110 in a year. So ₹110 next year and ₹100 today are worth the same to you.",
+    "Future value: FV = PV × (1 + r)^n. ₹1,00,000 at 10% for 10 years grows to about ₹2,59,374.",
+    "Present value works backwards: PV = FV ÷ (1 + r)^n. ₹2,59,374 due in 10 years is worth ₹1,00,000 today at 10%.",
+    "Rule of 72: divide 72 by the interest rate to estimate how many years money takes to double. At 8%, about 9 years; at 12%, about 6.",
+    "Takeaway: start early. Compounding rewards time more than anything else."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
+  },
+  {
+   "id": "fin-003",
+   "d": "2026-12-01",
+   "t": "finance",
+   "h": "Inflation: the silent tax on cash",
+   "by": "CFA Level 1 · Economics",
+   "l": "If prices rise 6% a year and your savings earn 3%, you're getting poorer.",
+   "m": [
+    "Inflation is the general rise in prices over time, which means each rupee buys a little less.",
+    "Real return ≈ nominal return − inflation. A fixed deposit paying 7% with inflation at 5% gives a real return of roughly 2%.",
+    "Central banks, like the Reserve Bank of India, usually raise interest rates to cool inflation and cut them to support growth.",
+    "Assets react differently: cash and long-term bonds tend to suffer when inflation surprises upwards, while some real assets and equities can keep up over long periods.",
+    "Takeaway: always judge returns after inflation, not before."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
+  },
+  {
+   "id": "fin-004",
+   "d": "2026-12-01",
+   "t": "finance",
+   "h": "The three financial statements, simply",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "Every company tells its story in three documents.",
+   "m": [
+    "The income statement shows performance over a period: revenue, minus expenses, gives profit (net income).",
+    "The balance sheet is a snapshot at one moment: assets = liabilities + equity. What the company owns is funded by what it owes plus what shareholders put in and kept.",
+    "The cash flow statement shows real cash moving in and out, split into operating, investing and financing activities.",
+    "Profit and cash are not the same. A company can report profit while running out of cash, for example if customers are slow to pay.",
+    "Takeaway: read all three together. Strong profit with weak operating cash flow is a warning sign worth investigating."
+   ],
+   "long": 1,
+   "art": "book",
+   "b": 7
+  },
+  {
+   "id": "fin-005",
+   "d": "2026-12-01",
+   "t": "finance",
+   "h": "P/E ratio: what you pay for each rupee of profit",
+   "by": "CFA Level 1 · Equity investments",
+   "l": "A quick way to compare how expensive shares are.",
+   "m": [
+    "Price-to-earnings (P/E) = share price ÷ earnings per share. A share at ₹500 with ₹25 EPS has a P/E of 20.",
+    "It means investors pay ₹20 for every ₹1 of yearly profit.",
+    "A high P/E can mean the market expects fast growth, or that the share is expensive. A low P/E can mean good value, or real problems.",
+    "Compare P/Es within the same industry and alongside growth. A bank and a software company usually trade on very different multiples.",
+    "Takeaway: P/E is a starting question, not an answer. Always ask why it is high or low."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
+  },
+  {
+   "id": "fin-006",
+   "d": "2026-12-01",
+   "t": "finance",
+   "h": "Bonds: when rates go up, prices go down",
+   "by": "CFA Level 1 · Fixed income",
+   "l": "The seesaw every investor should understand.",
+   "m": [
+    "A bond pays fixed interest (the coupon) and returns its face value at maturity.",
+    "If new bonds start paying higher rates, older bonds with lower coupons become less attractive, so their prices fall. When rates drop, older bonds rise in price.",
+    "Duration measures how sensitive a bond's price is to rate changes. Roughly, a bond with duration 5 falls about 5% if rates rise by 1 percentage point.",
+    "Longer maturities and lower coupons usually mean higher duration, so more price swing.",
+    "Takeaway: rates and bond prices move in opposite directions, and duration tells you by how much."
+   ],
+   "long": 1,
+   "art": "steps",
+   "b": 7
+  },
+  {
+   "id": "fin-007",
+   "d": "2026-12-01",
+   "t": "finance",
+   "h": "Risk = how much returns wobble",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "Standard deviation turns 'risky' into a number.",
+   "m": [
+    "Standard deviation measures how spread out returns are around their average.",
+    "If a fund averages 12% a year with a standard deviation of 18%, in roughly two years out of three its return lands between −6% and +30% (assuming returns are roughly normal).",
+    "A fixed deposit has almost zero standard deviation; a small-cap fund has a high one.",
+    "Higher expected return usually comes with higher volatility. The question is whether you're paid enough for the extra wobble.",
+    "Takeaway: never look at return alone. Ask how bumpy the ride is."
+   ],
+   "long": 1,
+   "art": "wave",
+   "b": 7
+  },
+  {
+   "id": "fin-008",
+   "d": "2026-12-01",
+   "t": "finance",
+   "h": "ROE and the DuPont breakdown",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "Return on equity tells you how hard shareholders' money is working.",
+   "m": [
+    "ROE = net income ÷ shareholders' equity. A company earning ₹20 crore on ₹100 crore of equity has an ROE of 20%.",
+    "DuPont splits ROE into three parts: profit margin × asset turnover × leverage (assets ÷ equity).",
+    "Two companies can have the same ROE for very different reasons: one through high margins, another through heavy borrowing.",
+    "High ROE driven by debt is riskier than high ROE driven by margins or efficiency.",
+    "Takeaway: don't just admire a high ROE. Find out where it comes from."
+   ],
+   "long": 1,
+   "art": "keys",
+   "b": 7
+  },
+  {
+   "id": "fin-009",
+   "d": "2026-12-01",
+   "t": "finance",
+   "h": "WACC: the hurdle every project must clear",
+   "by": "CFA Level 1 · Corporate issuers",
+   "l": "A company's average cost of money from lenders and shareholders.",
+   "m": [
+    "WACC = weighted average cost of capital: the blend of what a company pays for debt (after tax) and what shareholders expect for equity.",
+    "Debt is usually cheaper, because interest is tax-deductible and lenders get paid first. Equity is more expensive because shareholders take more risk.",
+    "A project only creates value if its return beats the WACC. Earning 9% when capital costs 11% destroys value, even if it shows a profit.",
+    "WACC is also the discount rate in many valuations of whole companies.",
+    "Takeaway: profit isn't enough. Returns must beat the cost of the money used."
+   ],
+   "long": 1,
+   "art": "steps",
+   "b": 7
+  },
+  {
+   "id": "fin-010",
+   "d": "2026-12-01",
+   "t": "finance",
+   "h": "Diversification: the only free lunch",
+   "by": "CFA Level 1 · Portfolio management",
+   "l": "Mixing assets that don't move together lowers risk without giving up much return.",
+   "m": [
+    "If you hold one stock, a single bad event can wipe out a big part of your money. Holding many reduces that company-specific risk.",
+    "The key is correlation. Assets that don't move in step smooth each other out.",
+    "Diversification removes unsystematic (company-specific) risk, but not systematic risk, the market-wide moves that hit everything.",
+    "That's why investors are rewarded for bearing market risk, measured by beta, but not for risk they could have diversified away.",
+    "Takeaway: spread your bets across companies, sectors and asset classes."
+   ],
+   "long": 1,
+   "art": "web",
+   "b": 7
+  },
+  {
+   "id": "fin-011",
+   "d": "2026-12-01",
+   "t": "finance",
+   "h": "Forwards and futures: locking in a price today",
+   "by": "CFA Level 1 · Derivatives",
+   "l": "Agree a price now for a deal that happens later.",
+   "m": [
+    "A forward is a private contract to buy or sell something at a set price on a future date. A futures contract is similar but standardised and traded on an exchange, with gains and losses settled daily.",
+    "An importer expecting to pay dollars in three months can lock in today's exchange rate to avoid a nasty surprise. That's hedging.",
+    "Both sides are obliged to complete the deal, unlike an option, which gives a right but not an obligation.",
+    "Futures need margin, money posted as a safety deposit, and can lead to margin calls if prices move against you.",
+    "Takeaway: derivatives started as tools to manage risk. Used with leverage for speculation, they can magnify losses."
+   ],
+   "long": 1,
+   "art": "bow",
+   "b": 7
+  },
+  {
+   "id": "fin-012",
+   "d": "2026-12-01",
+   "t": "finance",
+   "h": "Options: the right, not the obligation",
+   "by": "CFA Level 1 · Derivatives",
+   "l": "Pay a small premium for the choice to buy or sell later.",
+   "m": [
+    "A call option gives the right to buy at a set strike price; a put option gives the right to sell at the strike.",
+    "The buyer pays a premium up front. If things don't go their way, they can simply let the option expire and lose only the premium.",
+    "Example: a call with strike ₹100 costing ₹5. If the share rises to ₹120, the call is worth at least ₹20, a ₹15 gain. If it stays below ₹100, the loss is ₹5.",
+    "Option sellers collect the premium but take on the obligation, and their potential losses can be large.",
+    "Takeaway: options let you pay for flexibility. Know exactly which side of the deal you're on."
+   ],
+   "long": 1,
+   "art": "keys",
+   "b": 7
   }
  ]
 }
