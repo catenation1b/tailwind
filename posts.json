@@ -3212,6 +3212,222 @@
    "long": 1,
    "art": "book",
    "b": 7
+  },
+  {
+   "id": "fin-025",
+   "d": "2026-12-01",
+   "t": "finance",
+   "h": "Holding period return, then annualise it",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "Count price gain and income, then convert to a yearly rate.",
+   "m": [
+    "Holding period return (HPR) is your total return over the whole time you held an investment: (ending price − starting price + income received) ÷ starting price.",
+    "To compare investments held for different lengths of time, annualise it: (1 + HPR)^(1 ÷ years) − 1. This assumes the return compounded evenly over the period.",
+    "Example: you buy a share at ₹200, receive a ₹10 dividend, and sell it two years later at ₹230. HPR = (230 − 200 + 10) ÷ 200 = 20%. Annualised: 1.20^(1/2) − 1 = 9.54% a year, not 10%.",
+    "Common mistake: dividing the HPR by the number of years. That ignores compounding and overstates the yearly return. Also, don't annualise a very short return (say one week); it gives silly-looking numbers.",
+    "Takeaway: include income, and compound (don't divide) when converting to a yearly figure."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
+  },
+  {
+   "id": "fin-026",
+   "d": "2026-12-01",
+   "t": "finance",
+   "h": "Time-weighted vs money-weighted return",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "One judges the manager, the other judges your own timing.",
+   "m": [
+    "Time-weighted return (TWR) chains together the returns of each sub-period, ignoring when money was added or withdrawn. Money-weighted return (MWR) is the IRR of your actual cash flows, so bigger amounts count more.",
+    "Because a fund manager doesn't control when investors add or pull money, TWR is the standard way to judge a manager. MWR tells you how your own investing actually went, including your timing.",
+    "Example: you invest ₹1,00,000; it grows 20% to ₹1,20,000. You then add another ₹1,00,000 (total ₹2,20,000), and it falls 10% to ₹1,98,000. TWR = √(1.20 × 0.90) − 1 = 3.92% a year. But your MWR is about −0.67% a year: you put in ₹2,00,000 and have ₹1,98,000, because more money was invested in the bad year.",
+    "Nuance: the mutual fund returns shown in factsheets are time-weighted, while the 'XIRR' many Indian apps show for your SIPs is money-weighted.",
+    "Takeaway: use TWR to rate the fund, MWR (XIRR) to rate your own experience."
+   ],
+   "long": 1,
+   "art": "wave",
+   "b": 7
+  },
+  {
+   "id": "fin-027",
+   "d": "2026-12-01",
+   "t": "finance",
+   "h": "Sampling and the central limit theorem",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "Why averages of samples behave nicely, even when data doesn't.",
+   "m": [
+    "We usually can't study every stock or every investor, so we take a sample. The central limit theorem says that if the sample is big enough (usually 30 or more), the sample mean follows roughly a normal distribution, whatever shape the original data had.",
+    "The spread of sample means is the standard error = population standard deviation ÷ √n. Bigger samples give smaller standard errors, so the estimate gets more precise.",
+    "Example: yearly returns of Indian mid-cap stocks have a standard deviation of about 20%. If you average the returns of 25 randomly chosen stocks, the standard error is 20% ÷ √25 = 4%. Picking 100 stocks halves it to 2%. On a ₹1,00,000 estimate, that's ±₹4,000 shrinking to ±₹2,000 per standard error.",
+    "Common mistake: thinking the CLT makes the individual data normal. It doesn't; only the distribution of the sample mean becomes normal. Also watch for biases like survivorship bias, which no sample size can fix.",
+    "Takeaway: precision grows with the square root of sample size: four times the data, half the error."
+   ],
+   "long": 1,
+   "art": "bow",
+   "b": 7
+  },
+  {
+   "id": "fin-028",
+   "d": "2026-12-01",
+   "t": "finance",
+   "h": "Simple linear regression: finding a stock's beta",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "Fit a straight line to see how one thing moves with another.",
+   "m": [
+    "Simple linear regression fits Y = a + bX, where Y is the dependent variable, X the independent variable, a the intercept and b the slope. The line is chosen to minimise the sum of squared errors.",
+    "In finance, regressing a stock's returns (Y) on the Nifty's returns (X) gives the stock's beta as the slope. R² shows what share of the stock's movement the market explains, from 0 to 1.",
+    "Example: a regression gives stock return = 1% + 1.2 × Nifty return. If the Nifty rises 5% in a month, the model predicts 1% + 1.2 × 5% = 7%. On ₹1,00,000 invested, that's a predicted gain of ₹7,000.",
+    "Nuance: a regression shows association, not cause. Predictions are also less reliable far outside the range of X values the model was built on, and the relationship can change over time.",
+    "Takeaway: the slope tells you how much Y moves per unit of X; R² tells you how much to trust it."
+   ],
+   "long": 1,
+   "art": "web",
+   "b": 7
+  },
+  {
+   "id": "fin-029",
+   "d": "2026-12-01",
+   "t": "finance",
+   "h": "Price elasticity of demand",
+   "by": "CFA Level 1 · Economics",
+   "l": "How much buyers react when the price changes.",
+   "m": [
+    "Price elasticity of demand = % change in quantity demanded ÷ % change in price. It is usually negative because people buy less when prices rise, so we often look at its absolute size.",
+    "If the absolute value is above 1, demand is elastic (buyers are sensitive) and raising prices lowers total revenue. Below 1, demand is inelastic and a price rise increases revenue. Exactly 1 is unit elastic.",
+    "Example: a café raises a coffee from ₹100 to ₹110 (+10%), and daily sales fall from 1,000 to 850 cups (−15%). Elasticity = −15% ÷ 10% = −1.5, which is elastic. Revenue drops from ₹1,00,000 to ₹93,500.",
+    "Nuance: demand is more elastic when there are close substitutes, when the item is a big share of the budget, and over longer periods. Essentials like medicines or petrol tend to be inelastic in the short run.",
+    "Takeaway: before raising prices, ask how easily customers can walk away."
+   ],
+   "long": 1,
+   "art": "steps",
+   "b": 7
+  },
+  {
+   "id": "fin-030",
+   "d": "2026-12-01",
+   "t": "finance",
+   "h": "Market structures: from many sellers to one",
+   "by": "CFA Level 1 · Economics",
+   "l": "How much competition a firm faces shapes its pricing power.",
+   "m": [
+    "There are four main market structures: perfect competition (many sellers, identical products), monopolistic competition (many sellers, slightly different products), oligopoly (a few big sellers) and monopoly (one seller).",
+    "Every firm maximises profit where marginal revenue equals marginal cost. In perfect competition, price is set by the market and long-run economic profit is zero. A monopoly can set price above marginal cost and keep profits if entry is blocked.",
+    "Example: vegetable sellers at a mandi are near-perfect competition: if one charges ₹40 a kg while others charge ₹30, nobody buys. Telecom in India is an oligopoly, where a tariff hike by one player of ₹20 a month is often matched by rivals. A firm whose product costs ₹30 to make and sells at ₹50 earns that ₹20 margin only if competitors can't easily enter.",
+    "Nuance: in an oligopoly, firms watch and react to each other, so pricing depends on rivals. Regulators like the Competition Commission of India step in against cartels.",
+    "Takeaway: the fewer the competitors and the harder it is to enter, the more pricing power a business has."
+   ],
+   "long": 1,
+   "art": "keys",
+   "b": 7
+  },
+  {
+   "id": "fin-031",
+   "d": "2026-12-01",
+   "t": "finance",
+   "h": "GDP: measuring the size of an economy",
+   "by": "CFA Level 1 · Economics",
+   "l": "Everything an economy produces, added up.",
+   "m": [
+    "Gross domestic product (GDP) is the market value of all final goods and services produced within a country in a period. By the expenditure approach, GDP = C + I + G + (X − M): consumption, investment, government spending and net exports.",
+    "Nominal GDP uses current prices; real GDP removes inflation so you can see if more is actually being produced. The GDP deflator links the two.",
+    "Example (simple numbers, in lakh crore): C = ₹180, I = ₹90, G = ₹30, exports ₹70, imports ₹80. GDP = 180 + 90 + 30 + (70 − 80) = ₹290 lakh crore. If nominal GDP grows 11% and prices rise 5%, real growth is 1.11 ÷ 1.05 − 1 ≈ 5.7%.",
+    "Common mistake: counting intermediate goods. Steel sold to a car maker isn't added separately; it's already inside the car's value. Only final goods count, to avoid double counting.",
+    "Takeaway: watch real GDP growth, not nominal, to judge whether the economy is truly expanding."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
+  },
+  {
+   "id": "fin-032",
+   "d": "2026-12-01",
+   "t": "finance",
+   "h": "Monetary policy: what the RBI's repo rate does",
+   "by": "CFA Level 1 · Economics",
+   "l": "The central bank's main lever on borrowing costs and inflation.",
+   "m": [
+    "Monetary policy is the central bank managing interest rates and money supply. In India, the RBI's Monetary Policy Committee sets the repo rate, the rate at which banks borrow short-term from the RBI, with a target of 4% CPI inflation (range 2–6%).",
+    "Cutting rates makes loans cheaper, encouraging spending and investment (expansionary). Raising rates cools borrowing and demand to fight inflation (contractionary). The effect reaches the economy with a lag.",
+    "Example: suppose a 0.25% repo cut passes through to a ₹50 lakh, 20-year home loan, lowering its rate from 8.5% to 8.25%. The EMI falls from about ₹43,391 to ₹42,603, roughly ₹788 a month or ₹1.89 lakh over the loan.",
+    "Nuance: transmission isn't instant or complete. Banks may pass on cuts slowly, and loans linked to an external benchmark like the repo adjust faster than older ones.",
+    "Takeaway: rate cuts stimulate, rate hikes cool down, and the effect takes months to show."
+   ],
+   "long": 1,
+   "art": "bulb",
+   "b": 7
+  },
+  {
+   "id": "fin-033",
+   "d": "2026-12-01",
+   "t": "finance",
+   "h": "Fiscal policy and the multiplier",
+   "by": "CFA Level 1 · Economics",
+   "l": "How government spending and taxes ripple through the economy.",
+   "m": [
+    "Fiscal policy is the government's use of spending and taxes to influence the economy. Spending more or taxing less is expansionary; the opposite is contractionary. A fiscal deficit is when spending exceeds revenue.",
+    "The multiplier exists because one person's spending is another's income. With marginal propensity to consume (MPC) and tax rate t, the simple multiplier is 1 ÷ [1 − MPC × (1 − t)].",
+    "Example: the government spends an extra ₹1 lakh crore on roads. If people spend 80% of extra income and there are no taxes, the multiplier is 1 ÷ (1 − 0.8) = 5, so GDP could rise by up to ₹5 lakh crore. With a 20% tax rate, it's 1 ÷ (1 − 0.8 × 0.8) ≈ 2.78, or about ₹2.78 lakh crore.",
+    "Nuance: real-world multipliers are smaller. Heavy government borrowing can push up interest rates and 'crowd out' private investment, and some extra income is saved or spent on imports.",
+    "Takeaway: government spending gets multiplied, but by less than the textbook formula suggests."
+   ],
+   "long": 1,
+   "art": "wave",
+   "b": 7
+  },
+  {
+   "id": "fin-034",
+   "d": "2026-12-01",
+   "t": "finance",
+   "h": "Nominal vs real interest rates: the Fisher effect",
+   "by": "CFA Level 1 · Economics",
+   "l": "What your FD really earns after inflation.",
+   "m": [
+    "The nominal interest rate is the stated rate. The real rate is what you earn in purchasing power. The Fisher relation: (1 + nominal) = (1 + real) × (1 + expected inflation), roughly nominal ≈ real + inflation.",
+    "Lenders demand compensation for expected inflation, so when inflation expectations rise, nominal rates tend to rise too.",
+    "Example: an FD pays 7% while inflation is 6%. The real return is 1.07 ÷ 1.06 − 1 ≈ 0.94%. If you are in the 30% tax bracket, the after-tax return is 4.9%, and the real after-tax return is 1.049 ÷ 1.06 − 1 ≈ −1.04%. Your ₹1,00,000 buys a little less each year.",
+    "Nuance: the simple 'nominal minus inflation' shortcut is fine when rates are low, but the exact formula matters when inflation is high. To check whether a real return is positive, use the inflation you expect, not last year's.",
+    "Takeaway: judge savings by the real, after-tax rate, not the headline rate."
+   ],
+   "long": 1,
+   "art": "cup",
+   "b": 7
+  },
+  {
+   "id": "fin-035",
+   "d": "2026-12-01",
+   "t": "finance",
+   "h": "Exchange rates and purchasing power parity",
+   "by": "CFA Level 1 · Economics",
+   "l": "Why a currency with higher inflation tends to weaken.",
+   "m": [
+    "An exchange rate is the price of one currency in another, such as ₹ per US dollar. Purchasing power parity (PPP) says that over the long run, exchange rates should adjust so the same basket of goods costs the same in both countries.",
+    "Relative PPP: the currency with higher inflation should depreciate by roughly the inflation difference. Expected future rate ≈ current rate × (1 + home inflation) ÷ (1 + foreign inflation).",
+    "Example (illustrative numbers): the rate is ₹84 per $, Indian inflation is 5% and US inflation is 2%. PPP predicts about 84 × 1.05 ÷ 1.02 ≈ ₹86.47 per $ in a year. A ₹1,00,000 US fund holding would then gain about 2.9% just from the rupee weakening.",
+    "Nuance: PPP works poorly over months; interest rates, capital flows, trade balances and RBI intervention dominate in the short run. It's a long-term anchor, not a trading signal.",
+    "Takeaway: over years, higher inflation usually means a weaker currency."
+   ],
+   "long": 1,
+   "art": "web",
+   "b": 7
+  },
+  {
+   "id": "fin-036",
+   "d": "2026-12-01",
+   "t": "finance",
+   "h": "Comparative advantage: why trade helps both sides",
+   "by": "CFA Level 1 · Economics",
+   "l": "Specialise in what you give up least to make.",
+   "m": [
+    "Absolute advantage means making something with fewer resources. Comparative advantage means making it at a lower opportunity cost, that is, giving up less of other goods. Trade gains come from comparative advantage.",
+    "Even if one country is better at everything, both can gain if each specialises in the good with its lower opportunity cost and trades for the rest.",
+    "Example: in India, a worker-day can make goods worth ₹2,000 in shirts or ₹1,000 in phones; in Country B, ₹4,000 in shirts or ₹4,000 in phones. B is better at both. But for India, making ₹1 of phones means giving up ₹2 of shirts, while B gives up only ₹1. So India should specialise in shirts, B in phones, and both end up with more.",
+    "Nuance: trade creates overall gains, but some groups lose, like workers in industries facing imports. This is why tariffs and trade policy stay politically contested.",
+    "Takeaway: what matters for trade is opportunity cost, not who is best at everything."
+   ],
+   "long": 1,
+   "art": "scroll",
+   "b": 7
   }
  ]
 }
