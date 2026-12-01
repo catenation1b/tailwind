@@ -3428,6 +3428,222 @@
    "long": 1,
    "art": "scroll",
    "b": 7
+  },
+  {
+   "id": "fin-037",
+   "d": "2026-12-02",
+   "t": "finance",
+   "h": "The business cycle: boom, slowdown, bust, recovery",
+   "by": "CFA Level 1 · Economics",
+   "l": "Economies breathe in and out, and stocks feel it first.",
+   "m": [
+    "The business cycle is the repeated rise and fall of economic activity around its long-run trend. It has four phases: expansion, peak, contraction and trough.",
+    "In expansion, jobs, spending and profits grow and inflation often picks up. Near the peak, capacity gets stretched and central banks tighten. In contraction, output and hiring fall. At the trough, rates are cut, inventories are cleared and the recovery begins.",
+    "Example: an economy worth ₹100 lakh crore grows 8% to ₹108 lakh crore, then only 4% the next year to about ₹112.3 lakh crore. Output still rose, but growth slowed by half. That slowdown alone can hit cyclical shares like cement, autos and banks hard.",
+    "Nuance: a slowdown is not a recession. A recession means output actually shrinks. Also, markets usually move before the data, so share prices often bottom while the news still looks bad.",
+    "Takeaway: know where the cycle is, because cyclical and defensive sectors take turns leading."
+   ],
+   "long": 1,
+   "art": "wave",
+   "b": 7
+  },
+  {
+   "id": "fin-038",
+   "d": "2026-12-02",
+   "t": "finance",
+   "h": "Tariffs and quotas: who wins, who pays",
+   "by": "CFA Level 1 · Economics",
+   "l": "A tax on imports helps some producers and costs every buyer.",
+   "m": [
+    "A tariff is a tax on imported goods. A quota caps how much can be imported. Both are trade restrictions that raise the domestic price of the good.",
+    "The higher price lets domestic producers sell more, and with a tariff the government collects revenue. But consumers pay more and buy less, and part of the loss is pure waste that nobody gains, called deadweight loss.",
+    "Example: imported steel costs ₹50,000 a tonne. A 20% tariff lifts the price to ₹60,000. Demand falls from 100 to 90 tonnes, local output rises from 40 to 50 tonnes, and imports drop from 60 to 40 tonnes. The government collects 40 × ₹10,000 = ₹4 lakh.",
+    "Nuance: with a quota, that ₹10,000 per tonne gap goes to whoever holds the import licences, not the government, unless the licences are auctioned.",
+    "Takeaway: protection shifts money from buyers to producers and the state, and the country as a whole usually ends up a little poorer."
+   ],
+   "long": 1,
+   "art": "bow",
+   "b": 7
+  },
+  {
+   "id": "fin-039",
+   "d": "2026-12-02",
+   "t": "finance",
+   "h": "Balance of payments: current vs capital account",
+   "by": "CFA Level 1 · Economics",
+   "l": "Every rupee leaving India has to be matched by one coming in.",
+   "m": [
+    "The balance of payments records all money flows between a country and the rest of the world. The current account covers trade in goods and services, income like interest and dividends, and transfers like remittances. The capital and financial account covers investment flows such as FDI, portfolio money and loans.",
+    "The two sides must balance. If a country spends more abroad than it earns on the current account, it has to fund the gap by selling assets or borrowing, which shows up as an inflow on the financial account.",
+    "Example (₹ thousand crore): goods exports 100, goods imports 150, so a goods deficit of 50. Add a services surplus of 30 and remittances of 10, and the current account deficit is 10. FDI of 6 and portfolio inflows of 4 fill that gap.",
+    "Nuance: a current account deficit is not automatically bad. Funding it with long-term FDI is far safer than relying on hot portfolio money that can leave in a week and pressure the rupee.",
+    "Takeaway: watch the current account and how it is funded, not just the headline deficit."
+   ],
+   "long": 1,
+   "art": "scroll",
+   "b": 7
+  },
+  {
+   "id": "fin-040",
+   "d": "2026-12-02",
+   "t": "finance",
+   "h": "Forward exchange rates: interest rates set the price",
+   "by": "CFA Level 1 · Economics",
+   "l": "The rupee forward rate is maths, not a forecast.",
+   "m": [
+    "A forward exchange rate is a rate fixed today for swapping currencies on a future date. Covered interest parity says it is set so you cannot earn a free profit by borrowing in one currency and investing in another while locking in the forward.",
+    "Formula: Forward = Spot × (1 + domestic rate) / (1 + foreign rate), for one year. The currency with the higher interest rate trades at a forward discount, meaning it buys less of the other currency in future.",
+    "Example: spot is ₹84 per $1, Indian rates are 7% and US rates 4%. One-year forward = 84 × 1.07 / 1.04 ≈ ₹86.42 per $1. The extra 3% interest on rupees is cancelled out by the weaker forward rupee.",
+    "Nuance: the forward rate is not a prediction of where the rupee will actually be in a year. It just reflects today's interest gap.",
+    "Takeaway: the higher-interest currency is cheaper in the forward market, so there is no free carry once you hedge."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
+  },
+  {
+   "id": "fin-041",
+   "d": "2026-12-02",
+   "t": "finance",
+   "h": "Breakeven and shutdown: when should a firm stop?",
+   "by": "CFA Level 1 · Economics",
+   "l": "Cover your variable costs today, your fixed costs over time.",
+   "m": [
+    "Breakeven is the output where total revenue equals total cost, so profit is zero. The shutdown point is the price below which a firm should stop producing even in the short run because it cannot cover its variable costs.",
+    "Each unit sold earns a contribution margin: price minus variable cost. Breakeven units = fixed costs ÷ contribution margin. In the short run, a firm losing money should keep going as long as price is above average variable cost, because that still chips away at fixed costs it must pay anyway.",
+    "Example: a bakery has fixed costs of ₹50,000 a month, sells a cake for ₹100 and spends ₹60 on ingredients and packing. Contribution is ₹40, so breakeven is 50,000 ÷ 40 = 1,250 cakes a month. If the price fell to ₹55, below the ₹60 variable cost, every cake would lose money and it should stop baking.",
+    "Nuance: in the long run, all costs are variable, so a firm that cannot cover total costs should exit the market even if it covers variable costs today.",
+    "Takeaway: short run, beat variable cost; long run, beat total cost."
+   ],
+   "long": 1,
+   "art": "steps",
+   "b": 7
+  },
+  {
+   "id": "fin-042",
+   "d": "2026-12-02",
+   "t": "finance",
+   "h": "Revenue recognition: when a sale really counts",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "Cash in hand is not the same as revenue earned.",
+   "m": [
+    "Revenue recognition decides when a company can count a sale as income. Under Ind AS 115 and IFRS 15, revenue is recorded when the company delivers what it promised, not simply when cash arrives.",
+    "There is a five-step model: identify the contract, identify the promises, set the price, split the price across the promises, then recognise revenue as each promise is fulfilled. Cash received early sits as a liability called deferred or unearned revenue.",
+    "Example: a gym collects ₹12,000 on 1 January for a one-year membership. By 31 March it has delivered three months, so it books ₹12,000 ÷ 12 × 3 = ₹3,000 as revenue. The other ₹9,000 stays on the balance sheet as unearned revenue.",
+    "Nuance: aggressive revenue recognition, like booking a whole multi-year deal upfront, is a classic red flag. Watch for revenue growing much faster than cash from operations.",
+    "Takeaway: revenue follows delivery, not payment."
+   ],
+   "long": 1,
+   "art": "keys",
+   "b": 7
+  },
+  {
+   "id": "fin-043",
+   "d": "2026-12-02",
+   "t": "finance",
+   "h": "Inventory costing: FIFO vs weighted average",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "The same stock can show different profits on paper.",
+   "m": [
+    "When a company buys goods at different prices, it needs a rule for which cost goes to the goods it sold. FIFO assumes the oldest units are sold first. Weighted average uses the average cost of everything bought. LIFO assumes the newest are sold first.",
+    "Cost of goods sold (COGS) hits the income statement and the leftover stock goes on the balance sheet. When prices are rising, FIFO gives lower COGS and higher profit, and leaves newer, higher costs in closing inventory.",
+    "Example: a shop buys 100 units at ₹10 and later 100 at ₹14, then sells 150. FIFO: COGS = 100 × 10 + 50 × 14 = ₹1,700, closing stock = 50 × 14 = ₹700. Weighted average: cost is ₹12 a unit, so COGS = ₹1,800 and closing stock = ₹600.",
+    "Nuance: LIFO is banned under IFRS and Ind AS, so Indian companies cannot use it. It is still allowed under US GAAP, so adjust before comparing an Indian firm with a US one.",
+    "Takeaway: in rising prices, FIFO shows higher profit and higher inventory; the cash is identical either way, apart from tax."
+   ],
+   "long": 1,
+   "art": "book",
+   "b": 7
+  },
+  {
+   "id": "fin-044",
+   "d": "2026-12-02",
+   "t": "finance",
+   "h": "Depreciation: straight-line vs reducing balance",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "Spreading a machine's cost over the years it earns money.",
+   "m": [
+    "Depreciation spreads the cost of a long-lived asset, like a machine, over its useful life. It is a non-cash expense that lowers reported profit and the asset's book value each year.",
+    "Straight-line charges the same amount every year: (cost − salvage value) ÷ useful life. Accelerated methods like double-declining balance charge more early and less later, by applying twice the straight-line rate to the remaining book value.",
+    "Example: a machine costs ₹10 lakh, will be sold for ₹1 lakh after 5 years. Straight-line: (10 − 1) ÷ 5 = ₹1.8 lakh a year. Double-declining uses 2 × 20% = 40%: year 1 is ₹4 lakh, year 2 is 40% of ₹6 lakh = ₹2.4 lakh.",
+    "Nuance: a longer useful life or higher salvage value lowers the yearly charge and boosts profit. Firms that stretch these estimates can make earnings look better without any real change in the business.",
+    "Takeaway: same total cost, different timing, so compare depreciation policies before comparing profits."
+   ],
+   "long": 1,
+   "art": "well",
+   "b": 7
+  },
+  {
+   "id": "fin-045",
+   "d": "2026-12-02",
+   "t": "finance",
+   "h": "Liquidity ratios: can the company pay its bills?",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "Current, quick and cash ratio, from loose to strict.",
+   "m": [
+    "Liquidity ratios check whether a company can meet obligations due within a year. They compare short-term assets with short-term liabilities.",
+    "Current ratio = current assets ÷ current liabilities. Quick ratio drops inventory and counts only cash, short-term investments and receivables. Cash ratio is strictest, using only cash and short-term investments.",
+    "Example: current assets ₹500 crore (inventory ₹200, receivables ₹150, cash ₹150), current liabilities ₹400 crore. Current ratio = 500 ÷ 400 = 1.25. Quick ratio = 300 ÷ 400 = 0.75. Cash ratio = 150 ÷ 400 = 0.375.",
+    "Nuance: a high current ratio is not always good. It can mean unsold inventory piling up or customers paying slowly. Some businesses, like FMCG firms with strong suppliers, run comfortably below 1.",
+    "Takeaway: look at quick ratio too, because inventory is the hardest current asset to turn into cash."
+   ],
+   "long": 1,
+   "art": "cup",
+   "b": 7
+  },
+  {
+   "id": "fin-046",
+   "d": "2026-12-02",
+   "t": "finance",
+   "h": "Solvency ratios: how much debt is too much?",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "Debt-to-equity and interest coverage tell you how much strain the balance sheet carries.",
+   "m": [
+    "Solvency ratios measure a company's ability to meet its long-term debts. They look at how much of the business is funded by borrowing and how easily profits cover interest.",
+    "Debt-to-equity = total debt ÷ shareholders' equity. Debt-to-capital = debt ÷ (debt + equity). Interest coverage = EBIT ÷ interest expense, showing how many times operating profit covers the interest bill.",
+    "Example: a company has debt of ₹600 crore and equity of ₹400 crore. Debt-to-equity = 1.5 and debt-to-capital = 60%. EBIT is ₹120 crore and interest is ₹60 crore, so coverage is just 2 times. A 50% drop in EBIT would leave it barely covering interest.",
+    "Nuance: compare within an industry. Banks, NBFCs and power utilities naturally carry far more debt than software companies. Lease liabilities now sit on the balance sheet too, so include them.",
+    "Takeaway: high debt magnifies both gains and losses, and low interest coverage is an early warning sign."
+   ],
+   "long": 1,
+   "art": "web",
+   "b": 7
+  },
+  {
+   "id": "fin-047",
+   "d": "2026-12-02",
+   "t": "finance",
+   "h": "Cash flow from operations: profit vs real cash",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "Profit is an opinion; cash is a fact.",
+   "m": [
+    "The cash flow statement shows cash moving through operating, investing and financing activities. Operating cash flow (CFO) is the cash the core business actually generated.",
+    "Most companies use the indirect method: start with net profit, add back non-cash expenses like depreciation, then adjust for working capital. A rise in receivables or inventory uses cash, so subtract it. A rise in payables keeps cash in hand, so add it.",
+    "Example: net profit ₹100 crore, depreciation ₹30 crore, receivables up ₹40 crore, inventory up ₹20 crore, payables up ₹10 crore. CFO = 100 + 30 − 40 − 20 + 10 = ₹80 crore. The company earned ₹100 crore on paper but only ₹80 crore in cash.",
+    "Nuance: under Ind AS and IFRS, interest and dividends paid can be classed as operating or financing, while US GAAP is stricter. Check the classification before comparing CFO across companies.",
+    "Takeaway: if CFO keeps lagging profit year after year, find out why."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
+  },
+  {
+   "id": "fin-048",
+   "d": "2026-12-02",
+   "t": "finance",
+   "h": "Free cash flow: FCFF and FCFE",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "The cash left over after the business reinvests in itself.",
+   "m": [
+    "Free cash flow is cash a company generates after paying for the investment needed to keep and grow the business. Free cash flow to the firm (FCFF) is available to all capital providers, both lenders and shareholders. Free cash flow to equity (FCFE) is what is left only for shareholders.",
+    "From CFO: FCFF = CFO + interest × (1 − tax rate) − capital expenditure. Interest is added back because it belongs to lenders. FCFE = CFO − capital expenditure + net borrowing.",
+    "Example: CFO ₹500 crore, interest paid ₹50 crore, tax rate 25%, capex ₹200 crore, new net borrowing ₹30 crore. FCFF = 500 + 50 × 0.75 − 200 = ₹337.5 crore. FCFE = 500 − 200 + 30 = ₹330 crore.",
+    "Nuance: this FCFF formula assumes interest paid was deducted in CFO, as under US GAAP. If an Ind AS company shows interest under financing, it is already outside CFO, so do not add it back again.",
+    "Takeaway: free cash flow, not profit, is what ultimately pays dividends, buybacks and debt."
+   ],
+   "long": 1,
+   "art": "bulb",
+   "b": 7
   }
  ]
 }
