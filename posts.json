@@ -15,7 +15,7 @@
     "Graham also argues for over-the-top care for early users. A big company can't make each customer feel like a friend; a tiny startup can, and that delight is what spreads by word of mouth.",
     "The lesson: in the beginning, do the unglamorous, hand-built work. Automation is for later, once you know exactly what is worth automating."
    ],
-   "u": "https://paulgraham.com/ds.html",
+   "u": "https://www.ycombinator.com/library/96-do-things-that-don-t-scale",
    "b": 9,
    "d": "2026-11-29",
    "id": "2026-11-29-000",
@@ -36,7 +36,7 @@
     "He also suggests turning off the filter that rejects ideas for being unsexy or hard. Some of the best ideas look like schleps or toys at first.",
     "The lesson: build the thing you, and a few people like you, badly need. If it's real, the rest of the world will catch up."
    ],
-   "u": "https://paulgraham.com/startupideas.html",
+   "u": "https://www.ycombinator.com/library/8z-how-to-get-startup-ideas",
    "b": 8,
    "d": "2026-11-29",
    "id": "2026-11-29-001",
@@ -57,7 +57,7 @@
     "He found this quality mattered more than the idea itself, because ideas change. The founders who survived were the ones who kept finding new paths.",
     "The lesson: when a door is closed, try the window, the side gate and the phone number on the wall. Then try again tomorrow."
    ],
-   "u": "https://paulgraham.com/relres.html",
+   "u": "https://www.ycombinator.com/library/94-be-relentlessly-resourceful",
    "b": 7,
    "d": "2026-11-29",
    "id": "2026-11-29-002",
@@ -77,7 +77,7 @@
     "He also notes how compounding works. Small weekly gains look unimpressive at first, then suddenly become enormous over a year or two.",
     "The lesson: pick one number that captures real progress, and make it go up every week."
    ],
-   "u": "https://paulgraham.com/growth.html",
+   "u": "https://www.ycombinator.com/library/8s-startup-growth",
    "b": 6,
    "d": "2026-11-29",
    "id": "2026-11-29-003",
@@ -97,7 +97,7 @@
     "He also warns against hiring too fast to look impressive. Extra people burn cash and can slow a company down.",
     "The lesson: know your runway, and build so that survival doesn't depend on a stranger saying yes."
    ],
-   "u": "https://paulgraham.com/aord.html",
+   "u": "https://www.ycombinator.com/library/95-default-alive-or-default-dead",
    "b": 5,
    "d": "2026-11-29",
    "id": "2026-11-29-004",
@@ -2129,7 +2129,8 @@
    "l": "Recruit users by hand at the start.",
    "q": 1,
    "art": "rocket",
-   "b": 7
+   "b": 7,
+   "u": "https://www.ycombinator.com/library/96-do-things-that-don-t-scale"
   },
   {
    "id": "spark-046",
@@ -2140,7 +2141,8 @@
    "l": "Ideas come from noticing gaps.",
    "q": 1,
    "art": "rocket",
-   "b": 7
+   "b": 7,
+   "u": "https://www.ycombinator.com/library/8z-how-to-get-startup-ideas"
   },
   {
    "id": "spark-047",
