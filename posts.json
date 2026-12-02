@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "posts": [
   {
    "t": "founders",
@@ -3644,6 +3644,160 @@
    "long": 1,
    "art": "bulb",
    "b": 7
+  },
+  {
+   "t": "football",
+   "art": "pitch",
+   "h": "Thomas-Asante's first Premier League goals lift Coventry clear of trouble",
+   "by": "Premier League · Tue 1 Dec · Coventry 2-0 Ipswich",
+   "l": "Brandon Thomas-Asante finally broke his top-flight duck just before half-time, then sealed it with a second two minutes from the end.",
+   "m": [
+    "His first goal on 42 minutes survived a VAR offside check, because the last touch came off an Ipswich player. His second, on 88 minutes, was a rebound after Ephron Mason-Clark's cross-shot.",
+    "It was Coventry's first home clean sheet of the season and their third home win in a row. They sit six points clear of the drop zone.",
+    "Keep showing up in the box: the first goal is the hardest, and the second often follows."
+   ],
+   "u": "https://www.skysports.com/football/coventry-city-vs-ipswich-town/report/559568",
+   "b": 7,
+   "id": "2026-12-02-10",
+   "d": "2026-12-02"
+  },
+  {
+   "t": "philosophy",
+   "art": "boulder",
+   "h": "Jingwei, the little bird who set out to fill the sea",
+   "by": "Chinese mythology · legend",
+   "l": "A drowned princess became a small bird, and she has been dropping pebbles into the ocean ever since.",
+   "long": 1,
+   "m": [
+    "In Chinese legend, the daughter of Emperor Yan (also called Shennong, the mythical ruler said to have taught people farming) went out to play on the Eastern Sea. A storm swamped her boat and she drowned. Her father searched for nine days and nights and never found her.",
+    "She came back as a small bird about the size of a crow, with a bright head, a white beak and red feet. People named her Jingwei, after the sound of her cry.",
+    "Jingwei made a vow: she would fill the Eastern Sea so that it could never drown anyone again. Day after day she flew to the western mountains, picked up a twig or a pebble, carried it across and dropped it into the waves.",
+    "In one telling, the sea laughs at her and says she could not fill it in a million years. She answers that she will keep going for ten million years if she has to. Some versions say she is still flying back and forth today.",
+    "The phrase 'Jingwei fills the sea' became a Chinese idiom for stubborn, patient determination in the face of a task that looks impossible.",
+    "The story isn't really about whether the sea gets filled. It's about choosing a purpose bigger than yourself and refusing to let the size of the job talk you out of doing your part today.",
+    "Lesson: one pebble looks like nothing. A lifetime of pebbles, carried for a reason you believe in, is how big things move."
+   ],
+   "u": "https://pages.ucsd.edu/~dkjordan/chin/chtales/story230.html",
+   "b": 8,
+   "id": "2026-12-02-11",
+   "d": "2026-12-02"
+  },
+  {
+   "t": "india",
+   "art": "cup",
+   "h": "Verghese Kurien went to Anand only because he had to — and stayed to make India the world's biggest milk producer",
+   "by": "Verghese Kurien · Amul · Anand, Gujarat",
+   "l": "A mechanical engineer serving out a scholarship bond ended up leading the 'white revolution' for millions of farmers.",
+   "long": 1,
+   "m": [
+    "Verghese Kurien was born in Calicut, Kerala, in 1921. He studied science and then engineering in Chennai, and in 1948 earned a master's in mechanical engineering at Michigan State University on a government scholarship.",
+    "The scholarship came with a condition: he had to work for the government afterwards. In 1949 he was sent to a government creamery in Anand, a small town in Gujarat. Dairy was not the career he had planned.",
+    "In Anand he met Tribhuvandas Patel, chairman of a struggling local cooperative of milk farmers, the Kaira District Co-operative Milk Producers' Union. Patel asked for his help, and Kurien chose to throw himself into it.",
+    "The cooperative, later known as Amul, was owned by the farmers themselves, so the money from milk flowed back to them rather than to middlemen. Kurien helped make it a reliable supplier, and pushed ideas others doubted, such as making milk powder from buffalo milk when the rest of the world used cow's milk.",
+    "In 1965 he became the first chairman of the National Dairy Development Board, a post he held until 1998. He led Operation Flood, a long programme to spread the Anand model of farmer-owned cooperatives across the country.",
+    "The results were enormous. India, once a dairy importer, became the world's largest milk producer; output rose from about 20 million tonnes a year in the 1960s to 122 million tonnes by 2011. He received the Padma Shri, the Ramon Magsaysay Award and the World Food Prize, and died in 2012.",
+    "Lesson: you don't always choose where you start. Kurien arrived somewhere he never meant to be, and turned it into his life's work by putting the people he served at the centre."
+   ],
+   "u": "https://theprint.in/theprint-profile/verghese-kurien-the-engineer-who-dairied-to-dream-and-ushered-in-the-white-revolution/288720",
+   "b": 9,
+   "id": "2026-12-02-12",
+   "d": "2026-12-02"
+  },
+  {
+   "t": "ancient",
+   "q": 1,
+   "art": "seed",
+   "h": "A lotus stem rises as high as the water is deep; a person rises as high as their spirit.",
+   "orig": "வெள்ளத் தனைய மலர்நீட்டம் மாந்தர்தம் உள்ளத் தனையது உயர்வு (Veḷḷat taṉaiya malarnīṭṭam māntartam uḷḷat taṉaiyatu uyarvu) — Thirukkural 595",
+   "by": "Thiruvalluvar · Thirukkural, chapter on energy (Ūkkam Uṭaimai)",
+   "l": "Your heights will match the size of your inner drive. Grow that first.",
+   "u": "https://www.hindu-blog.com/2025/10/thirukkural-comparison-of-mans-inner.html",
+   "b": 9,
+   "id": "2026-12-02-13",
+   "d": "2026-12-02"
+  },
+  {
+   "t": "onthisday",
+   "art": "rocket",
+   "h": "2 December 1993: astronauts set off to give Hubble its glasses",
+   "by": "On this day · STS-61 · Space Shuttle Endeavour",
+   "l": "The world's most famous telescope launched with blurry vision. Seven astronauts went up to fix it.",
+   "long": 1,
+   "m": [
+    "The Hubble Space Telescope reached orbit in 1990 with huge expectations. Within two months, NASA had to admit a painful problem: its main mirror had been ground to the wrong shape, slightly too flat near the edge.",
+    "The error was tiny, but light no longer came to one sharp focus, and the first pictures were blurry. Investigators traced it to a testing instrument used during polishing that had been set up with a lens spacing off by just 1.3 millimetres. Hubble became a punchline.",
+    "Rather than give up, engineers designed a fix. A new camera, WFPC2, had corrective optics built in, and a device called COSTAR used small mirrors to act like a pair of spectacles for the other instruments.",
+    "On 2 December 1993, Space Shuttle Endeavour launched from Kennedy Space Center on mission STS-61, with a crew of seven. They captured Hubble, berthed it in the cargo bay and carried out five back-to-back spacewalks totalling about 35 and a half hours.",
+    "It worked. Before-and-after images of the galaxy M100 showed the dramatic difference, and Hubble went on to rewrite astronomy textbooks. The new camera alone took more than 135,000 images.",
+    "Lesson: a public, embarrassing mistake is not the end of the story. Careful work, honest diagnosis and a team willing to try something hard can turn a famous failure into a famous success."
+   ],
+   "u": "https://science.nasa.gov/mission/hubble/observatory/missions-to-hubble/servicing-mission-1",
+   "b": 9,
+   "id": "2026-12-02-14",
+   "d": "2026-12-02"
+  },
+  {
+   "t": "founders",
+   "art": "chat",
+   "h": "Route Mobile began with about ₹1 lakh and a second-hand PC — and grew to a ₹10,000-crore company without VC money",
+   "by": "Rajdip Gupta · Route Mobile",
+   "l": "He left a well-paid job in the UK, asked his family for one year, and built the first version himself at home.",
+   "long": 1,
+   "m": [
+    "Rajdip Gupta had a secure, well-paying job in the UK and two young children when he became convinced that mobile phones would be the next big platform for businesses to talk to their customers.",
+    "His family was worried. He asked them for one year to test the idea. With roughly $2,000 (about ₹1 lakh) and no outside investors, he built the first messaging platform himself at home on a second-hand computer, and founded Route Mobile in 2008.",
+    "His very first customer, in Dubai, paid upfront even though a free trial was on offer. That meant the company made money from day one, and it never needed to raise venture capital to survive.",
+    "There were tests of patience. Around 2012 he walked away from a deal to sell at a ₹60 crore valuation because he felt the story wasn't finished. A first attempt at an IPO in 2018 drew a lukewarm response.",
+    "He tried again during the pandemic, and Route Mobile listed in September 2020, opening at more than double its issue price. Its value later passed ₹10,000 crore, and it expanded by buying firms abroad, such as a Malta-based SMS security company.",
+    "His advice: spot a gap early, be your own first customer, and treat small clients with the same respect as big ones.",
+    "Lesson: you don't need a huge cheque to start. A real problem, a customer who pays, and the patience to keep building can take you very far."
+   ],
+   "u": "https://yourstory.com/2024/07/bootstrapping-10000-crore-company-route-mobiles-journey",
+   "b": 8,
+   "id": "2026-12-02-15",
+   "d": "2026-12-02"
+  },
+  {
+   "t": "stories",
+   "art": "mountain",
+   "h": "Arunima Sinha was thrown from a train and lost a leg — two years later she stood on top of Everest",
+   "by": "Arunima Sinha · Ambedkar Nagar, Uttar Pradesh",
+   "l": "From a hospital bed she decided on the hardest climb in the world, and became the first woman amputee to summit it.",
+   "long": 1,
+   "m": [
+    "Arunima Sinha, from Ambedkar Nagar in Uttar Pradesh, was a national-level volleyball player. In April 2011, travelling by train from Lucknow towards Delhi, she resisted robbers who tried to snatch her gold chain, and they pushed her out of the moving train.",
+    "Another train ran over her left leg. She lay by the tracks through the night before villagers found her. Her leg had to be amputated below the knee, and she spent about four months recovering in a Delhi hospital, where she was fitted with a prosthetic leg.",
+    "Many people around her saw only what she had lost. In that hospital bed, she chose a goal that sounded impossible: to climb Mount Everest. She drew courage from cricketer Yuvraj Singh, who was fighting his way back from cancer.",
+    "She trained at the Nehru Institute of Mountaineering and joined a Tata Group-sponsored expedition. The climb took 52 days, and on 21 May 2013 she reached the summit, the first woman amputee ever to do so.",
+    "She kept going, climbing Kilimanjaro, Elbrus and Kosciuszko among the highest peaks of other continents. She received the Padma Shri, wrote 'Born Again on the Mountain', and runs a foundation and a school for children with disabilities.",
+    "Lesson: the worst day of your life does not get to write the rest of it. Arunima picked a goal bigger than her pain, and climbed toward it one step at a time."
+   ],
+   "u": "https://scmp.com/lifestyle/health-wellness/article/3027164/first-woman-amputee-summit-everest-shares-her-incredible",
+   "b": 10,
+   "id": "2026-12-02-16",
+   "d": "2026-12-02"
+  },
+  {
+   "t": "proverbs",
+   "q": 1,
+   "art": "sunrope",
+   "h": "However long the night, the dawn will break.",
+   "by": "African proverb",
+   "l": "Hard seasons end. Keep going until the light comes.",
+   "b": 8,
+   "id": "2026-12-02-17",
+   "d": "2026-12-02"
+  },
+  {
+   "t": "quotes",
+   "q": 1,
+   "art": "steps",
+   "h": "Do not go where the path may lead; go instead where there is no path and leave a trail.",
+   "by": "Attributed to Ralph Waldo Emerson",
+   "l": "Sometimes the way forward is the one you make yourself.",
+   "b": 8,
+   "id": "2026-12-02-18",
+   "d": "2026-12-02"
   }
  ]
 }
