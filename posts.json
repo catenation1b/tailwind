@@ -3798,6 +3798,222 @@
    "b": 8,
    "id": "2026-12-02-18",
    "d": "2026-12-02"
+  },
+  {
+   "id": "fin-049",
+   "d": "2026-12-03",
+   "t": "finance",
+   "h": "EPS: basic vs diluted",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "How much profit belongs to each share, today and if everything converts.",
+   "m": [
+    "Earnings per share (EPS) is net profit available to ordinary shareholders divided by the weighted average number of shares outstanding. Basic EPS uses the shares that exist now; diluted EPS asks what EPS would be if convertible bonds, convertible preference shares and options turned into shares.",
+    "Basic EPS = (net income − preference dividends) ÷ weighted average shares. For diluted EPS, add back anything that would disappear on conversion (like after-tax interest on convertible bonds) to the top, and add the new shares to the bottom.",
+    "Example: net income ₹120 crore, preference dividends ₹20 crore, 50 crore shares. Basic EPS = 100 ÷ 50 = ₹2.00. Convertible bonds pay ₹8 crore interest (₹6 crore after 25% tax) and would become 5 crore shares. Diluted EPS = (100 + 6) ÷ (50 + 5) = ₹1.93.",
+    "Nuance: a security is only included if it lowers EPS. Here each new share brings ₹6 crore ÷ 5 crore = ₹1.20 of profit, below ₹2.00, so it dilutes. If it would raise EPS (antidilutive), it is left out, so diluted EPS can never exceed basic EPS.",
+    "Takeaway: diluted EPS is the conservative number; check the gap between the two."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
+  },
+  {
+   "id": "fin-050",
+   "d": "2026-12-03",
+   "t": "finance",
+   "h": "Activity ratios and the cash conversion cycle",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "How many days your cash is stuck in stock and customer dues.",
+   "m": [
+    "Activity ratios measure how efficiently a company uses its working assets. The key three are days of sales outstanding (how long customers take to pay), days of inventory on hand (how long stock sits) and days of payables (how long the company takes to pay suppliers).",
+    "DSO = receivables ÷ revenue × 365. DOH = inventory ÷ cost of goods sold × 365. DPO = payables ÷ cost of goods sold × 365. Cash conversion cycle = DSO + DOH − DPO: the number of days cash is tied up in operations.",
+    "Example: revenue ₹730 crore, receivables ₹60 crore gives DSO 30 days. COGS ₹438 crore, inventory ₹72 crore gives DOH 60 days. Payables ₹36 crore gives DPO 30 days. Cash conversion cycle = 30 + 60 − 30 = 60 days.",
+    "Nuance: shorter is usually better, but not always. Very low inventory can mean lost sales, and a very long DPO may mean the firm is struggling to pay suppliers, not negotiating well. Compare with peers in the same industry.",
+    "Takeaway: the shorter the cash cycle, the less working capital a business must fund."
+   ],
+   "long": 1,
+   "art": "wave",
+   "b": 7
+  },
+  {
+   "id": "fin-051",
+   "d": "2026-12-03",
+   "t": "finance",
+   "h": "Profit margins: gross, operating, net",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "Three layers that show where each rupee of sales goes.",
+   "m": [
+    "Profit margins express profit as a percentage of revenue at different stages of the income statement. Gross margin shows pricing power over direct costs, operating margin shows how well the whole business is run, and net margin shows what finally reaches shareholders.",
+    "Gross margin = (revenue − COGS) ÷ revenue. Operating margin = operating profit (EBIT) ÷ revenue. Net margin = net income ÷ revenue. Moving down the statement, each margin strips out another layer: overheads, then interest and tax.",
+    "Example: revenue ₹1,000 crore, COGS ₹600 crore gives gross profit ₹400 crore (40%). Operating expenses ₹250 crore leave EBIT ₹150 crore (15%). Interest ₹30 crore leaves ₹120 crore; 25% tax leaves net income ₹90 crore (9%).",
+    "Nuance: compare margins within an industry, not across. A software firm's 25% net margin and a supermarket's 3% can both be healthy. Also strip out one-off gains or losses, which can flatter or hurt net margin in a single year.",
+    "Takeaway: if gross margin holds but net margin falls, look at overheads and interest."
+   ],
+   "long": 1,
+   "art": "steps",
+   "b": 7
+  },
+  {
+   "id": "fin-052",
+   "d": "2026-12-03",
+   "t": "finance",
+   "h": "Common-size statements: compare a giant with a minnow",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "Turn every number into a percentage so different-sized firms line up.",
+   "m": [
+    "A common-size statement restates every line as a percentage of a base. On the income statement the base is revenue; on the balance sheet it is total assets. This is called vertical analysis. Horizontal analysis instead compares each line with the same line in a base year.",
+    "Once everything is a percentage, size disappears. You can see the mix of costs, assets and funding, and spot shifts over time, such as debt rising from 20% to 40% of assets.",
+    "Example: Company A has sales ₹200 crore and spends ₹30 crore on marketing, which is 15% of sales. Company B has sales ₹5,000 crore and spends ₹400 crore, only 8%. B spends more rupees, but A is far more marketing-heavy.",
+    "Nuance: percentages hide scale. A 2% net margin on ₹50,000 crore of sales is still ₹1,000 crore of profit. Use common-size figures alongside, not instead of, the absolute numbers.",
+    "Takeaway: percentages let you compare structure; rupees tell you size."
+   ],
+   "long": 1,
+   "art": "keys",
+   "b": 7
+  },
+  {
+   "id": "fin-053",
+   "d": "2026-12-03",
+   "t": "finance",
+   "h": "Deferred tax: when the books and the taxman disagree",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "Accounting profit and taxable profit can differ, and the gap is stored on the balance sheet.",
+   "m": [
+    "Companies keep two sets of rules: accounting standards for the financial statements and tax law for the tax return. When an asset or liability has a different value under each (its carrying amount vs its tax base), a deferred tax asset or liability is created for the tax that will be paid or saved later.",
+    "If the tax rules let you deduct more now (for example, faster tax depreciation), you pay less tax today and more later, so you record a deferred tax liability. Income tax expense = tax payable now + increase in deferred tax liability (− increase in deferred tax asset).",
+    "Example: a ₹90 lakh machine is depreciated ₹30 lakh a year in the books but ₹45 lakh in year 1 for tax. After year 1, book value is ₹60 lakh and tax base ₹45 lakh. The ₹15 lakh gap × 25% tax = deferred tax liability of ₹3.75 lakh.",
+    "Nuance: a deferred tax asset from past losses is only recognised if future taxable profit is probable. And if a growing company keeps buying assets, its deferred tax liability may never reverse, so analysts sometimes treat it more like equity than debt.",
+    "Takeaway: deferred tax is timing, not extra tax; ask whether and when it reverses."
+   ],
+   "long": 1,
+   "art": "scroll",
+   "b": 7
+  },
+  {
+   "id": "fin-054",
+   "d": "2026-12-03",
+   "t": "finance",
+   "h": "Leases: why rent now sits on the balance sheet",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "Under Ind AS 116, a long lease looks a lot like borrowing to buy an asset.",
+   "m": [
+    "Under Ind AS 116 (based on IFRS 16), a lessee records almost every lease on its balance sheet: a right-of-use asset and a matching lease liability equal to the present value of future lease payments. Before this, many leases were simply rent expenses.",
+    "Each year the right-of-use asset is depreciated and interest is charged on the lease liability. Lease payments reduce the liability. So rent expense is replaced by depreciation plus interest.",
+    "Example: a store lease of ₹10 lakh a year for 5 years, paid at year end, at a 10% rate. Lease liability = PV of payments = ₹37.91 lakh. Year 1 interest = ₹3.79 lakh, depreciation = 37.91 ÷ 5 = ₹7.58 lakh. Total expense ₹11.37 lakh, higher than the ₹10 lakh cash rent.",
+    "Nuance: EBITDA jumps because rent disappears from operating costs, while debt ratios worsen because a new liability appears. Expense is front-loaded: higher in early years, lower later. Short leases (12 months or less) and low-value assets can be exempt.",
+    "Takeaway: when comparing retailers or airlines, check how leases changed EBITDA and debt."
+   ],
+   "long": 1,
+   "art": "book",
+   "b": 7
+  },
+  {
+   "id": "fin-055",
+   "d": "2026-12-03",
+   "t": "finance",
+   "h": "Capitalise or expense? How it changes profit",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "The same spending can look very different depending on where it is recorded.",
+   "m": [
+    "When a company spends money, it either expenses it immediately on the income statement or capitalises it as an asset on the balance sheet and spreads the cost over its useful life through depreciation or amortisation.",
+    "Capitalising raises profit in the year of spending and lowers it in later years. It also moves the cash outflow from operating cash flow into investing cash flow, so cash from operations looks stronger.",
+    "Example: a firm spends ₹100 crore on a new system with a 5-year life. If expensed, year 1 profit falls by ₹100 crore. If capitalised, year 1 expense is only ₹20 crore, so pre-tax profit is ₹80 crore higher, and the ₹100 crore appears under investing, not operating, cash flow.",
+    "Nuance: total expense over the 5 years is the same ₹100 crore either way; only the timing changes. Under Ind AS, research costs are always expensed, while development costs can be capitalised once strict conditions are met, which leaves room for judgement.",
+    "Takeaway: when comparing two firms, check whether one capitalises what the other expenses."
+   ],
+   "long": 1,
+   "art": "bow",
+   "b": 7
+  },
+  {
+   "id": "fin-056",
+   "d": "2026-12-03",
+   "t": "finance",
+   "h": "Goodwill: paying more than the assets are worth",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "What happens on the balance sheet when one company buys another.",
+   "m": [
+    "Goodwill arises when a company buys another business for more than the fair value of its identifiable net assets (assets minus liabilities). The extra is paid for things that cannot be separately listed, such as reputation, synergies or an assembled workforce.",
+    "Goodwill = purchase price − fair value of identifiable net assets. Under Ind AS and IFRS it is not amortised. Instead, it is tested for impairment at least once a year, and written down if the business it belongs to is worth less than its carrying value.",
+    "Example: a company pays ₹500 crore for a rival whose identifiable net assets are worth ₹380 crore. Goodwill = ₹120 crore. Two years later the acquired unit underperforms and ₹40 crore is impaired, leaving goodwill of ₹80 crore and a ₹40 crore hit to profit.",
+    "Nuance: goodwill a company builds internally is never recorded; only purchased goodwill appears. Many analysts remove goodwill when computing asset-based ratios, and a large impairment is often a sign that management overpaid.",
+    "Takeaway: big goodwill means past acquisitions; watch for impairments as the scorecard."
+   ],
+   "long": 1,
+   "art": "cup",
+   "b": 7
+  },
+  {
+   "id": "fin-057",
+   "d": "2026-12-03",
+   "t": "finance",
+   "h": "Financial reporting quality: spotting red flags",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "Clues that reported profit may be better than the real business.",
+   "m": [
+    "High-quality financial reports are both faithful (they follow the rules honestly) and decision-useful, with earnings that are sustainable. Low-quality reports may be legal but aggressive, or in the worst case fraudulent. Analysts look for warning signs rather than proof.",
+    "Common red flags: receivables growing much faster than revenue, profit consistently far above cash from operations, frequent 'one-time' charges, changes in depreciation or revenue policies, and heavy reliance on non-standard (adjusted) profit figures.",
+    "Example: revenue grows 10%, from ₹1,000 crore to ₹1,100 crore, but receivables jump from ₹100 crore to ₹180 crore. Days of sales outstanding rise from 36.5 to about 60 days. Sales may be booked early or customers may not be paying.",
+    "Nuance: one red flag is not proof of manipulation. A company may extend credit to win a big customer. The aim is to ask sharper questions, read the notes and the auditor's report, and compare with peers.",
+    "Takeaway: when profit and cash tell different stories, believe the cash until explained."
+   ],
+   "long": 1,
+   "art": "bulb",
+   "b": 7
+  },
+  {
+   "id": "fin-058",
+   "d": "2026-12-03",
+   "t": "finance",
+   "h": "Corporate governance: who watches the managers?",
+   "by": "CFA Level 1 · Corporate issuers",
+   "l": "The rules that stop insiders from running a company for themselves.",
+   "m": [
+    "Corporate governance is the system of rules and practices that ensures a company is run in the interest of its shareholders and other stakeholders (lenders, employees, customers, government). It exists because of the principal–agent problem: owners hire managers whose interests may differ.",
+    "Key tools are an independent board, audit and remuneration committees, shareholder voting, disclosure rules, and approval of related-party transactions. In India, SEBI's listing rules require at least one-third independent directors, rising to half when the chairperson is an executive or linked to the promoter.",
+    "Example: managers spend ₹50 crore of company money on a luxury jet for personal use. With 10 crore shares outstanding, that drains ₹5 per share. A small investor holding 1,000 shares effectively loses ₹5,000.",
+    "Nuance: in many Indian companies the main conflict is not managers vs owners but promoters vs minority shareholders, for example through related-party deals that move value to a promoter's other businesses.",
+    "Takeaway: strong governance protects minority investors; check the board and related-party notes."
+   ],
+   "long": 1,
+   "art": "web",
+   "b": 7
+  },
+  {
+   "id": "fin-059",
+   "d": "2026-12-03",
+   "t": "finance",
+   "h": "Operating and financial leverage",
+   "by": "CFA Level 1 · Corporate issuers",
+   "l": "Why a small rise in sales can make profits leap, or crash.",
+   "m": [
+    "Leverage means fixed costs magnify changes in profit. Operating leverage comes from fixed operating costs such as rent and salaries; financial leverage comes from fixed interest on debt. Together they amplify how much earnings per share swing when sales change.",
+    "Degree of operating leverage (DOL) = % change in EBIT ÷ % change in sales = contribution ÷ EBIT. Degree of financial leverage (DFL) = EBIT ÷ (EBIT − interest). Degree of total leverage = DOL × DFL.",
+    "Example: sales ₹100 crore, variable costs ₹60 crore, fixed costs ₹20 crore, so EBIT ₹20 crore and DOL = 40 ÷ 20 = 2. Interest ₹10 crore gives DFL = 20 ÷ 10 = 2, total leverage 4. If sales rise 10%, EBIT rises 20% (to ₹24 crore) and pre-tax profit rises 40% (₹10 crore to ₹14 crore).",
+    "Nuance: leverage works both ways. A 10% fall in sales would cut pre-tax profit by 40% here. Leverage figures also change with the sales level, so they hold only near the starting point.",
+    "Takeaway: high fixed costs plus high debt make profits exciting in booms and painful in slumps."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
+  },
+  {
+   "id": "fin-060",
+   "d": "2026-12-03",
+   "t": "finance",
+   "h": "Capital structure: the Modigliani–Miller idea",
+   "by": "CFA Level 1 · Corporate issuers",
+   "l": "Does mixing debt and equity change what a company is worth?",
+   "m": [
+    "Modigliani and Miller (MM) showed that in a perfect world (no taxes, no bankruptcy costs, equal information) a firm's value does not depend on how it is financed. Cheap debt is offset by shareholders demanding more return as risk rises.",
+    "Without taxes: cost of equity = r0 + (r0 − rd) × D/E, where r0 is the cost of capital for an all-equity firm and rd the cost of debt, so WACC stays at r0. With corporate taxes, interest is tax-deductible: value of levered firm = value of unlevered firm + tax rate × debt.",
+    "Example: r0 = 12%, rd = 8%, D/E = 1. Cost of equity = 12% + 4% × 1 = 16%. WACC = 50% × 16% + 50% × 8% = 12%, unchanged. With 25% tax, an unlevered firm worth ₹1,000 crore that borrows ₹400 crore is worth 1,000 + 0.25 × 400 = ₹1,100 crore.",
+    "Nuance: if debt always added value, firms would be 100% debt. In reality, financial distress and bankruptcy costs rise with debt. The static trade-off theory says the best capital structure balances the tax shield against these costs.",
+    "Takeaway: debt helps through the tax shield, until the risk of distress outweighs it."
+   ],
+   "long": 1,
+   "art": "well",
+   "b": 7
   }
  ]
 }
