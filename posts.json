@@ -4190,6 +4190,222 @@
    "b": 8,
    "id": "2026-12-03-10",
    "d": "2026-12-03"
+  },
+  {
+   "id": "fin-061",
+   "d": "2026-12-04",
+   "t": "finance",
+   "h": "Cost of equity: the bond yield plus a premium",
+   "by": "CFA Level 1 · Corporate issuers",
+   "l": "A quick way to estimate what shareholders expect.",
+   "m": [
+    "The cost of equity is the return shareholders demand for owning a company's shares. Unlike interest on debt, nobody writes it down, so analysts have to estimate it.",
+    "One simple method is the bond yield plus risk premium approach: take the yield on the company's own long-term bonds and add an extra premium (often 3% to 5%) because shares are riskier than the same company's bonds.",
+    "Example: a company's bonds yield 8.5% and you add a 4% premium. Cost of equity ≈ 8.5% + 4% = 12.5%. Compare its cost of debt: with a 25% tax rate, after-tax cost of debt = 8.5% × (1 − 0.25) = 6.375%. Equity is clearly the more expensive source.",
+    "Nuance: the premium is a judgement call, so this is a rough check, not a precise answer. Analysts usually compare it with CAPM and the dividend discount model and look for results that roughly agree.",
+    "Takeaway: shareholders always want more than lenders, because they are paid last."
+   ],
+   "long": 1,
+   "art": "bow",
+   "b": 7
+  },
+  {
+   "id": "fin-062",
+   "d": "2026-12-04",
+   "t": "finance",
+   "h": "Payback period: how fast do we get our money back?",
+   "by": "CFA Level 1 · Corporate issuers",
+   "l": "Simple, popular, and blind to everything after the break-even year.",
+   "m": [
+    "The payback period is the time a project takes to return its initial cost from its cash flows. The discounted payback period does the same with cash flows first discounted to today's value.",
+    "Add up cash flows year by year until the total equals the investment. If it happens partway through a year, assume the cash arrives evenly through that year and take the fraction.",
+    "Example: cost ₹10 lakh, cash flows ₹3, 4, 5 and 2 lakh. After two years you have ₹7 lakh, and need ₹3 lakh of year 3's ₹5 lakh, so payback = 2.6 years. Discounted at 10%, the flows are worth about ₹2.73, 3.31, 3.76 and 1.37 lakh, so discounted payback ≈ 3.15 years.",
+    "Mistake: payback ignores everything after the break-even point. A project that pays back slowly but earns huge cash later can be rejected, while a quick-payback project with no future may be accepted. Use it as a liquidity check, never instead of NPV.",
+    "Takeaway: payback tells you how fast, not how much."
+   ],
+   "long": 1,
+   "art": "steps",
+   "b": 7
+  },
+  {
+   "id": "fin-063",
+   "d": "2026-12-04",
+   "t": "finance",
+   "h": "Profitability index: picking projects when cash is short",
+   "by": "CFA Level 1 · Corporate issuers",
+   "l": "Value created per rupee invested.",
+   "m": [
+    "The profitability index (PI) divides the present value of a project's future cash flows by its upfront cost. PI above 1 means positive NPV; below 1 means the project destroys value.",
+    "PI = PV of future cash flows ÷ initial investment, which is the same as 1 + NPV ÷ initial investment. It becomes useful when a company has a fixed budget and must choose a combination of projects (capital rationing).",
+    "Example: budget ₹50 lakh. Project A costs ₹50 lakh with NPV ₹15 lakh (PI 1.30). Projects B and C cost ₹25 lakh each with NPVs of ₹10 lakh (PI 1.40) and ₹9 lakh (PI 1.36). A alone adds ₹15 lakh; B + C together add ₹19 lakh. The higher-PI pair wins.",
+    "Nuance: when there is no budget limit, take every project with positive NPV. For mutually exclusive projects of different sizes, PI can favour the small project, so let total NPV decide.",
+    "Takeaway: when rupees are scarce, get the most NPV from each one."
+   ],
+   "long": 1,
+   "art": "keys",
+   "b": 7
+  },
+  {
+   "id": "fin-064",
+   "d": "2026-12-04",
+   "t": "finance",
+   "h": "Trade credit: the real cost of skipping a discount",
+   "by": "CFA Level 1 · Corporate issuers",
+   "l": "\"2/10, net 30\" is worth far more than it looks.",
+   "m": [
+    "Suppliers often offer early-payment discounts. \"2/10, net 30\" means: take 2% off if you pay within 10 days, otherwise pay the full amount by day 30. Managing these terms is part of working capital management.",
+    "Skipping the discount is like borrowing from the supplier for 20 extra days. Annual cost = (1 + discount ÷ (1 − discount))^(365 ÷ extra days) − 1.",
+    "Example: a ₹1,00,000 invoice. Pay ₹98,000 by day 10, or ₹1,00,000 by day 30. You pay ₹2,000 to keep ₹98,000 for 20 days. Annual cost = (1 + 2/98)^(365/20) − 1 ≈ 44.6%. Even a 12% bank overdraft is much cheaper.",
+    "Nuance: once you've missed the discount, pay on day 30, not day 15; paying early without a discount just loses you free days. Paying beyond day 30 might look cheap but damages your credit and supplier relationship.",
+    "Takeaway: if you can borrow below about 45%, take the 2/10 discount."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
+  },
+  {
+   "id": "fin-065",
+   "d": "2026-12-04",
+   "t": "finance",
+   "h": "Dividends vs buybacks: two ways to return cash",
+   "by": "CFA Level 1 · Corporate issuers",
+   "l": "Same rupees out the door, different side effects.",
+   "m": [
+    "A company with spare cash can pay a dividend to all shareholders or buy back its own shares. In a perfect market, both leave shareholders equally well off: the cash simply moves from the company to its owners.",
+    "After a dividend, the share price drops by about the dividend amount. After a buyback, fewer shares remain, so earnings per share (EPS) can change. EPS rises if the company's earnings yield (EPS ÷ price) is higher than the after-tax cost of the money used.",
+    "Example: earnings ₹100 crore, 10 crore shares, EPS ₹10, price ₹200 (earnings yield 5%). It borrows ₹200 crore at 4% after tax to buy back 1 crore shares. Earnings fall by ₹8 crore interest to ₹92 crore over 9 crore shares: EPS ≈ ₹10.22. At 6% after tax, EPS falls to about ₹9.78.",
+    "Nuance: a higher EPS doesn't automatically mean more value; the company also took on more debt and risk. Taxes on dividends vs buybacks differ for Indian investors and matter in practice.",
+    "Takeaway: buybacks lift EPS only when the money is cheaper than the earnings yield."
+   ],
+   "long": 1,
+   "art": "cup",
+   "b": 7
+  },
+  {
+   "id": "fin-066",
+   "d": "2026-12-04",
+   "t": "finance",
+   "h": "Shareholders vs lenders: why they want different things",
+   "by": "CFA Level 1 · Corporate issuers",
+   "l": "Equity loves risk, debt hates it.",
+   "m": [
+    "Shareholders and bondholders both fund the company but get paid differently. Lenders get fixed interest and their money back at best. Shareholders keep everything left over, with unlimited upside and a floor of zero.",
+    "That makes shareholders, especially in a heavily indebted firm, prefer risky bets: if the bet wins they keep the gains, if it loses the lenders bear much of the loss. Lenders protect themselves with covenants, limits on extra debt, dividends or asset sales written into loan agreements.",
+    "Example: a firm owes ₹80 crore. A safe project makes it worth ₹95 crore; a risky one gives 50/50 ₹150 crore or ₹30 crore (average ₹90 crore). Safe: equity ₹15 crore, debt ₹80 crore. Risky: equity averages 0.5 × ₹70 = ₹35 crore; debt averages 0.5 × ₹80 + 0.5 × ₹30 = ₹55 crore. Shareholders prefer the risky project even though total value is lower.",
+    "Nuance: this is an agency conflict between owners and creditors, separate from the manager–shareholder conflict. Customers, employees, suppliers and regulators are stakeholders too, each with their own interests.",
+    "Takeaway: who gets paid first shapes who wants to gamble."
+   ],
+   "long": 1,
+   "art": "web",
+   "b": 7
+  },
+  {
+   "id": "fin-067",
+   "d": "2026-12-04",
+   "t": "finance",
+   "h": "Market efficiency: can you beat the market?",
+   "by": "CFA Level 1 · Equity investments",
+   "l": "Weak, semi-strong and strong: how fast prices absorb news.",
+   "m": [
+    "An efficient market is one where prices quickly reflect available information, so it's hard to earn returns above what the risk deserves. The efficient market hypothesis comes in three forms.",
+    "Weak form: prices already reflect past prices and volumes, so chart patterns shouldn't work. Semi-strong form: prices reflect all public information, so reading results after they're out shouldn't help. Strong form: prices reflect even private information, which insider trading laws suggest isn't true.",
+    "Example: a stock at ₹500 announces strong results and jumps to ₹540 within minutes. Buying at ₹540 after reading the news gives no edge. Meanwhile, an active fund charging 1.5% a year costs ₹15,000 on ₹10 lakh, vs ₹2,000 for a 0.2% Nifty index fund, a ₹13,000 hurdle to beat every year.",
+    "Nuance: efficiency is a spectrum. Large, widely tracked stocks tend to be more efficient than small, thinly traded ones. Anomalies (like momentum) exist but often fade once found or disappear after costs.",
+    "Takeaway: the more efficient the market, the stronger the case for low-cost index funds."
+   ],
+   "long": 1,
+   "art": "wave",
+   "b": 7
+  },
+  {
+   "id": "fin-068",
+   "d": "2026-12-04",
+   "t": "finance",
+   "h": "Index weighting: why Nifty isn't a simple average",
+   "by": "CFA Level 1 · Equity investments",
+   "l": "Price-weighted, equal-weighted and market-cap weighted indices.",
+   "m": [
+    "A stock index tracks a basket of shares. How each stock is weighted changes what the index measures. Price-weighted gives more weight to high-priced shares; equal-weighted treats all alike; market-cap weighted gives more weight to bigger companies.",
+    "Nifty 50 and Sensex use free-float market-cap weighting: each company's weight depends on the value of shares actually available to trade, excluding promoter holdings.",
+    "Example: A (₹1,000 × 1 crore shares = ₹10,000 crore), B (₹100 × 50 crore = ₹5,000 crore), C (₹500 × 10 crore = ₹5,000 crore). Price-weighted index = (1,000 + 100 + 500) ÷ 3 = 533.33. If A rises 10%, the price-weighted index gains 6.25% and the cap-weighted one 5%. If B rises 10%, the price-weighted index moves just 0.625% while cap-weighted moves 2.5%.",
+    "Mistake: assuming the index reflects 'the average stock'. In a cap-weighted index a few giants can drive most of the move. An equal-weighted index leans towards smaller companies and needs frequent rebalancing.",
+    "Takeaway: know the weighting before you read too much into an index move."
+   ],
+   "long": 1,
+   "art": "scroll",
+   "b": 7
+  },
+  {
+   "id": "fin-069",
+   "d": "2026-12-04",
+   "t": "finance",
+   "h": "Buying on margin: leverage in the stock market",
+   "by": "CFA Level 1 · Equity investments",
+   "l": "Borrowed money doubles the thrill both ways.",
+   "m": [
+    "Buying on margin means paying part of a share purchase yourself and borrowing the rest from your broker. In India, SEBI-regulated brokers offer this through the Margin Trading Facility (MTF).",
+    "Initial margin is your share of the purchase; maintenance margin is the minimum equity you must keep. If the price falls and your equity drops below it, you get a margin call. The price that triggers it = purchase price × (1 − initial margin) ÷ (1 − maintenance margin).",
+    "Example: buy 100 shares at ₹1,000 (₹1,00,000) with 50% margin: your ₹50,000, broker's ₹50,000. Leverage ratio = 2. A rise to ₹1,200 earns ₹20,000, a 40% return on your money (before interest). With 25% maintenance margin, a margin call comes at 1,000 × 0.5 ÷ 0.75 ≈ ₹666.67.",
+    "Nuance: interest on the loan is charged whether the trade works or not, which reduces gains and deepens losses. If you can't add money after a margin call, the broker can sell your shares at the worst time.",
+    "Takeaway: leverage multiplies returns by the leverage ratio, losses included."
+   ],
+   "long": 1,
+   "art": "bulb",
+   "b": 7
+  },
+  {
+   "id": "fin-070",
+   "d": "2026-12-04",
+   "t": "finance",
+   "h": "Market, limit and stop orders",
+   "by": "CFA Level 1 · Equity investments",
+   "l": "How you place a trade matters as much as what you buy.",
+   "m": [
+    "A market order buys or sells immediately at the best available price. A limit order sets the worst price you'll accept and may never fill. A stop order (stop-loss) becomes active only once the price hits a trigger level.",
+    "Market orders guarantee execution but not price. Limit orders guarantee price but not execution. Stop-loss orders help cap losses, but in a fast fall the actual sale price can be below the trigger.",
+    "Example: you place a market order for 1,000 shares of a thinly traded stock. Sellers offer 300 at ₹500, 400 at ₹502 and 300 at ₹505. Your average price = (300 × 500 + 400 × 502 + 300 × 505) ÷ 1,000 = ₹502.30, not ₹500. A limit buy at ₹500 would have got only 300 shares.",
+    "Mistake: using market orders for illiquid stocks or before the market opens, where the price you see may be far from the price you get. Also consider how long the order is valid (day order vs good-till-cancelled).",
+    "Takeaway: market orders trade certainty of price for certainty of a fill."
+   ],
+   "long": 1,
+   "art": "steps",
+   "b": 7
+  },
+  {
+   "id": "fin-071",
+   "d": "2026-12-04",
+   "t": "finance",
+   "h": "Dividend discount model: valuing a steady grower",
+   "by": "CFA Level 1 · Equity investments",
+   "l": "A share is worth its future dividends in today's rupees.",
+   "m": [
+    "The dividend discount model values a share as the present value of all future dividends. The Gordon growth model is the simple version for a company whose dividends grow at a steady rate forever.",
+    "Value = D1 ÷ (r − g), where D1 is next year's dividend, r is the required return and g the constant growth rate. It only works when r is greater than g.",
+    "Example: a company just paid ₹10, dividends grow 6% a year, and you need 12%. D1 = 10 × 1.06 = ₹10.60. Value = 10.60 ÷ (0.12 − 0.06) ≈ ₹176.67. If growth is 7% instead, value = 10.70 ÷ 0.05 = ₹214, a 21% jump from a one-point change.",
+    "Mistake: dividing today's dividend (D0) instead of next year's (D1). Also, the model is very sensitive to g and r, and suits mature, steady payers like utilities better than young firms that pay little or nothing.",
+    "Takeaway: small changes in growth assumptions can swing a valuation wildly."
+   ],
+   "long": 1,
+   "art": "book",
+   "b": 7
+  },
+  {
+   "id": "fin-072",
+   "d": "2026-12-04",
+   "t": "finance",
+   "h": "P/B and EV/EBITDA: two more pricing yardsticks",
+   "by": "CFA Level 1 · Equity investments",
+   "l": "When P/E doesn't fit, try these.",
+   "m": [
+    "Price-to-book (P/B) compares market value with the book value of equity (assets minus liabilities). EV/EBITDA compares enterprise value, the value of the whole business, with earnings before interest, tax, depreciation and amortisation.",
+    "Enterprise value = market cap + debt − cash. Because EV includes debt and EBITDA comes before interest, EV/EBITDA lets you compare companies with very different borrowing levels. P/B is popular for banks and NBFCs, whose assets are mostly loans and securities at close to fair value.",
+    "Example: market cap ₹8,000 crore, debt ₹2,500 crore, cash ₹500 crore. EV = 8,000 + 2,500 − 500 = ₹10,000 crore. EBITDA ₹1,250 crore gives EV/EBITDA = 8×. Book equity of ₹4,000 crore gives P/B = 2×.",
+    "Nuance: P/B is less useful for tech or service firms whose key assets (brands, people, software) barely appear on the balance sheet. EBITDA ignores capital spending, so heavy-investment businesses can look cheaper than they are.",
+    "Takeaway: pick the multiple that fits how the business makes money."
+   ],
+   "long": 1,
+   "art": "keys",
+   "b": 7
   }
  ]
 }
