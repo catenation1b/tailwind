@@ -4585,6 +4585,222 @@
    "b": 8,
    "id": "2026-12-04-10",
    "d": "2026-12-04"
+  },
+  {
+   "id": "fin-073",
+   "d": "2026-12-05",
+   "t": "finance",
+   "h": "Equity vs preference shares: who gets paid first",
+   "by": "CFA Level 1 · Equity investments",
+   "l": "Same company, very different deal.",
+   "m": [
+    "Equity shares give you ownership: a vote, a share of whatever profit is left, and no promised payout. Preference shares sit in between bonds and equity: a fixed dividend, usually no vote, and a place ahead of equity holders in the queue.",
+    "Preference dividends must be paid before any equity dividend. If the shares are cumulative, any skipped preference dividend piles up and must be cleared first. In a liquidation, preference holders are repaid before equity holders but after lenders.",
+    "Example: a ₹100 preference share paying 8% gives ₹8 a year. If investors want a 10% return, it is worth 8 ÷ 0.10 = ₹80. If the company skips two years on a cumulative issue, it owes ₹16 of arrears plus this year's ₹8, so ₹24 per share before equity holders get a rupee.",
+    "Nuance: a fixed dividend means preference shares behave like bonds when rates move, but without a bond's legal right to sue for missed payments. Higher safety than equity also means no share in the upside.",
+    "Takeaway: equity buys the upside; preference buys a place earlier in the queue."
+   ],
+   "long": 1,
+   "art": "bow",
+   "b": 7
+  },
+  {
+   "id": "fin-074",
+   "d": "2026-12-05",
+   "t": "finance",
+   "h": "Industry analysis: the five forces",
+   "by": "CFA Level 1 · Equity investments",
+   "l": "Why some industries print money and others struggle.",
+   "m": [
+    "Before valuing a company, look at its industry. A popular framework says five forces decide how much profit an industry can keep: rivalry among existing firms, threat of new entrants, threat of substitutes, bargaining power of buyers, and bargaining power of suppliers.",
+    "Each strong force eats into margins. Easy entry invites copycats, powerful buyers push prices down, powerful suppliers push costs up, and close substitutes cap what you can charge. Industries with weak forces tend to earn high returns for longer.",
+    "Example: a firm in a crowded industry where fuel suppliers and price-hungry customers hold the power might earn ₹3 a year on every ₹100 of capital. A firm with a trusted brand, high entry barriers and few substitutes might earn ₹20 on the same ₹100. Same rupees invested, very different results.",
+    "Nuance: forces change. Regulation, new technology or a shift in customer habits can turn a protected industry into a crowded one. Also look at where the industry is in its life cycle: young and growing, mature, or declining.",
+    "Takeaway: judge the playing field before you judge the player."
+   ],
+   "long": 1,
+   "art": "web",
+   "b": 7
+  },
+  {
+   "id": "fin-075",
+   "d": "2026-12-05",
+   "t": "finance",
+   "h": "Market anomalies: cracks in efficiency?",
+   "by": "CFA Level 1 · Equity investments",
+   "l": "Patterns that seem to beat the market, until costs bite.",
+   "m": [
+    "An anomaly is a return pattern that an efficient market shouldn't allow, such as momentum (recent winners keep winning for a while), the size effect (small companies beating large ones) or calendar effects (certain months doing better).",
+    "Researchers find these by testing past data. Some reflect real risk the model missed, some fade once publicised as traders pile in, and some appear only because many patterns were tested and a few look good by chance (data mining).",
+    "Example: a strategy shows an extra 2% a year in backtests. Buying and selling often costs 1.5% a year in brokerage, impact cost and taxes. On a ₹10 lakh portfolio, the ₹20,000 edge shrinks to ₹5,000, and could vanish entirely with a slightly higher cost.",
+    "Nuance: an anomaly isn't proof the market is inefficient. Behavioural finance offers explanations like overconfidence and herding, but a pattern you can't profit from after costs doesn't break efficiency in practice.",
+    "Takeaway: a backtest is a story; costs and luck decide if it's real."
+   ],
+   "long": 1,
+   "art": "scroll",
+   "b": 7
+  },
+  {
+   "id": "fin-076",
+   "d": "2026-12-05",
+   "t": "finance",
+   "h": "Bond features: coupon, maturity and covenants",
+   "by": "CFA Level 1 · Fixed income",
+   "l": "What you actually agree to when you buy a bond.",
+   "m": [
+    "A bond is a loan in tradable form. Its key features are the issuer, face value (the amount repaid at maturity), coupon rate (the interest it pays), maturity date, and the bond's legal contract, called the indenture or trust deed.",
+    "Coupons are a fixed percentage of face value, often paid twice a year. The contract also contains covenants: affirmative ones (things the issuer must do, like keep insurance) and negative ones (things it must not do, like take on more debt beyond a limit).",
+    "Example: a ₹1,000 bond with a 7.5% coupon paid half-yearly for 5 years pays ₹37.50 every six months. That's 10 payments totalling ₹375, plus ₹1,000 back at the end, so ₹1,375 in all.",
+    "Nuance: the coupon rate is fixed, but the bond's yield is not. A bond can trade above or below ₹1,000 as market rates and credit quality change. Secured bonds are backed by specific assets; unsecured ones rely on the issuer's general ability to pay.",
+    "Takeaway: the coupon is the promise; the covenants protect it."
+   ],
+   "long": 1,
+   "art": "book",
+   "b": 7
+  },
+  {
+   "id": "fin-077",
+   "d": "2026-12-05",
+   "t": "finance",
+   "h": "Current yield vs yield to maturity",
+   "by": "CFA Level 1 · Fixed income",
+   "l": "Two yields, two very different answers.",
+   "m": [
+    "Current yield is the annual coupon divided by today's price. Yield to maturity (YTM) is the single discount rate that makes the present value of all remaining coupons and the face value equal today's price.",
+    "Current yield ignores the gain or loss you'll make as the price moves to face value at maturity. YTM includes it, and assumes you hold to maturity, get every payment, and reinvest coupons at the same yield.",
+    "Example: a 3-year ₹1,000 bond with an 8% annual coupon trades at ₹950. Current yield = 80 ÷ 950 = 8.42%. But you also gain ₹50 as the price rises to ₹1,000, so the YTM works out to about 10.0%.",
+    "Nuance: for a bond bought below face value, YTM is above current yield, which is above the coupon rate. For a premium bond the order flips. YTM is a promised yield; the realised return can differ if coupons are reinvested at lower rates.",
+    "Takeaway: current yield is a snapshot; YTM is the whole journey."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
+  },
+  {
+   "id": "fin-078",
+   "d": "2026-12-05",
+   "t": "finance",
+   "h": "Spot rates: price each cash flow on its own",
+   "by": "CFA Level 1 · Fixed income",
+   "l": "A different rate for every year.",
+   "m": [
+    "A spot rate is the yield on a zero-coupon bond for one specific maturity. Instead of discounting every cash flow at one YTM, you discount each payment at the spot rate for its own date.",
+    "The set of spot rates across maturities is the spot curve. Pricing with spot rates is the no-arbitrage approach: if a bond's price differed from this value, traders could strip it into zero-coupon pieces and profit.",
+    "Example: a 2-year ₹1,000 bond with a 6% annual coupon. The 1-year spot rate is 5% and the 2-year is 6.5%. Price = 60 ÷ 1.05 + 1,060 ÷ 1.065² = 57.14 + 934.56 = ₹991.70.",
+    "Nuance: the bond's YTM will land between the two spot rates, closer to 6.5% because most of the cash comes at year 2. YTM is effectively a weighted blend of the spot rates.",
+    "Takeaway: every rupee has its own date, so it gets its own rate."
+   ],
+   "long": 1,
+   "art": "steps",
+   "b": 7
+  },
+  {
+   "id": "fin-079",
+   "d": "2026-12-05",
+   "t": "finance",
+   "h": "Duration: how sensitive is a bond to rates?",
+   "by": "CFA Level 1 · Fixed income",
+   "l": "One number for interest-rate risk.",
+   "m": [
+    "Macaulay duration is the weighted-average time until you receive a bond's cash flows, weighted by the present value of each payment. Modified duration turns it into a sensitivity: the approximate percentage price change for a 1 percentage point change in yield.",
+    "Modified duration = Macaulay duration ÷ (1 + yield per period). Price change ≈ −modified duration × change in yield. Longer maturity, lower coupons and lower yields all mean higher duration and more rate risk.",
+    "Example: a 2-year ₹1,000 bond with a 10% annual coupon at a 10% yield. Macaulay = (1 × 90.91 + 2 × 909.09) ÷ 1,000 = 1.91 years. Modified = 1.91 ÷ 1.10 = 1.74. If yields rise to 11%, the price should fall about 1.74%, roughly ₹17. The exact new price is ₹982.87, a ₹17.13 fall.",
+    "Nuance: duration is a straight-line estimate of a curved relationship, so it works well for small yield changes and less well for big ones. That gap is what convexity measures.",
+    "Takeaway: duration tells you how hard a rate move will hit your bond."
+   ],
+   "long": 1,
+   "art": "well",
+   "b": 7
+  },
+  {
+   "id": "fin-080",
+   "d": "2026-12-05",
+   "t": "finance",
+   "h": "Convexity: the curve duration misses",
+   "by": "CFA Level 1 · Fixed income",
+   "l": "Why bond prices rise more than they fall.",
+   "m": [
+    "The link between bond prices and yields is curved, not straight. Convexity measures that curvature, and adds a correction on top of the duration estimate.",
+    "Price change ≈ (−modified duration × Δyield) + (½ × convexity × Δyield²). Because Δyield² is always positive, the convexity term always helps the bondholder: it makes price rises bigger and price falls smaller than duration alone predicts.",
+    "Example: the 2-year 10% coupon bond at a 10% yield has modified duration 1.74 and convexity about 4.66. For +1%: −1.7355% + 0.5 × 4.66 × 0.0001 ≈ −1.712%, a ₹17.12 fall (actual ₹17.13). For −1%: about +1.759%, a ₹17.59 gain (actual ₹17.59). Same move, bigger gain than loss.",
+    "Nuance: for normal bonds convexity is positive. Callable bonds can show negative convexity when rates fall, because the issuer is likely to repay early and caps your price gain.",
+    "Takeaway: with positive convexity, the curve quietly works in your favour."
+   ],
+   "long": 1,
+   "art": "wave",
+   "b": 7
+  },
+  {
+   "id": "fin-081",
+   "d": "2026-12-05",
+   "t": "finance",
+   "h": "Credit risk: expected loss in one line",
+   "by": "CFA Level 1 · Fixed income",
+   "l": "How likely is default, and how much do you lose?",
+   "m": [
+    "Credit risk is the chance the borrower doesn't pay in full and on time. It has two parts: the probability of default (PD) and the loss given default (LGD), which is the share you lose after recovering what you can.",
+    "Expected loss = PD × LGD × amount at risk. LGD = 1 − recovery rate. Rating agencies like CRISIL, ICRA and CARE grade issuers from AAA down; anything below BBB− is called non-investment grade or high yield.",
+    "Example: you hold ₹10 lakh of a company's bonds. It has a 2% chance of default this year, and if it defaults you'd recover 40%. LGD = 60%. Expected loss = 0.02 × 0.60 × ₹10,00,000 = ₹12,000, or 1.2% of the holding.",
+    "Nuance: ratings change slowly and can lag the news; a downgrade can hurt prices even without default. Secured, senior debt usually recovers more than unsecured or subordinated debt from the same company.",
+    "Takeaway: risk of default times size of the hit is what the extra yield must cover."
+   ],
+   "long": 1,
+   "art": "bulb",
+   "b": 7
+  },
+  {
+   "id": "fin-082",
+   "d": "2026-12-05",
+   "t": "finance",
+   "h": "Yield spreads: what the extra yield pays for",
+   "by": "CFA Level 1 · Fixed income",
+   "l": "Corporate bond vs G-sec, side by side.",
+   "m": [
+    "A yield spread is the extra yield a bond offers over a benchmark, usually a government security (G-sec) of similar maturity. It compensates for credit risk, lower liquidity and sometimes taxes or special features.",
+    "Spreads are quoted in basis points (1 bp = 0.01%). When the economy weakens or investors get nervous, spreads widen and corporate bond prices fall even if G-sec yields stay put. A bond's price sensitivity to its spread works roughly like duration.",
+    "Example: a 5-year AA corporate bond yields 8.4% and a 5-year G-sec yields 7.0%, so the spread is 140 bp. If the spread widens by 50 bp and the bond's modified duration is 4, its price falls about 4 × 0.5% = 2%, or ₹20,000 on a ₹10 lakh holding.",
+    "Nuance: a wide spread isn't automatically a bargain. It may be fair pay for real risk, or a sign the market sees trouble the rating hasn't caught. Compare with similar-rated bonds, not just the G-sec.",
+    "Takeaway: the spread is the price of trusting a borrower other than the government."
+   ],
+   "long": 1,
+   "art": "keys",
+   "b": 7
+  },
+  {
+   "id": "fin-083",
+   "d": "2026-12-05",
+   "t": "finance",
+   "h": "Securitisation: turning loans into bonds",
+   "by": "CFA Level 1 · Fixed income",
+   "l": "How a pile of car loans becomes an investment.",
+   "m": [
+    "Securitisation means pooling many loans (home loans, car loans, credit card dues) and selling securities backed by the cash those loans pay. The lender gets cash upfront and can lend again; investors get bond-like payments.",
+    "The loans are moved to a separate legal entity, a special purpose vehicle, so investors are protected if the original lender fails. The securities are usually split into tranches: senior gets paid first and takes losses last, junior takes losses first in exchange for higher yield.",
+    "Example: a ₹50 crore pool of car loans is split into ₹40 crore senior, ₹7 crore mezzanine and ₹3 crore equity tranches. If borrowers default and the pool loses ₹4 crore, the equity tranche is wiped out (₹3 crore), mezzanine loses ₹1 crore, and senior holders lose nothing.",
+    "Nuance: senior tranches are only as safe as the assumptions about defaults. Prepayments also matter: if borrowers repay early, investors get cash back sooner than planned, often when rates have fallen.",
+    "Takeaway: securitisation reshapes risk; it doesn't remove it."
+   ],
+   "long": 1,
+   "art": "cup",
+   "b": 7
+  },
+  {
+   "id": "fin-084",
+   "d": "2026-12-05",
+   "t": "finance",
+   "h": "Repo agreements: borrowing against bonds",
+   "by": "CFA Level 1 · Fixed income",
+   "l": "Sell today, buy back tomorrow, pay a little interest.",
+   "m": [
+    "A repurchase agreement (repo) is a short-term secured loan dressed as a sale. One party sells securities and agrees to buy them back at a slightly higher price on a set date. The difference is the interest, expressed as the repo rate.",
+    "The buyer (the lender of cash) holds the securities as collateral. To protect itself, it lends a bit less than the collateral's value; that gap is the haircut. Riskier or less liquid collateral and longer terms mean bigger haircuts and higher repo rates.",
+    "Example: a dealer borrows ₹1 crore for 7 days at a 6.5% repo rate, pledging G-secs worth ₹1.02 crore. Interest = ₹1,00,00,000 × 6.5% × 7 ÷ 365 ≈ ₹12,466. The ₹2 lakh cushion is a haircut of about 2% of the collateral value.",
+    "Nuance: the RBI's policy repo rate is this same idea applied to banks borrowing from the central bank. In a reverse repo, you are the one lending cash and receiving the securities.",
+    "Takeaway: a repo is a loan that comes with its own security deposit."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
   }
  ]
 }
