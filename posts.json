@@ -4980,6 +4980,222 @@
    "b": 8,
    "id": "2026-12-05-10",
    "d": "2026-12-05"
+  },
+  {
+   "id": "fin-085",
+   "d": "2026-12-06",
+   "t": "finance",
+   "h": "Forward rates: what spot rates imply about next year",
+   "by": "CFA Level 1 · Fixed income",
+   "l": "Two spot rates quietly contain a third rate.",
+   "m": [
+    "A forward rate is an interest rate for a loan that starts in the future, agreed today. The 1y1y forward is the one-year rate that begins one year from now. It is not a forecast pulled from thin air: it is locked inside today's spot rates.",
+    "The logic is no-arbitrage. Investing for two years at the 2-year spot rate must give the same result as investing for one year at the 1-year spot rate and then rolling over at the forward rate: (1 + S2)² = (1 + S1) × (1 + f).",
+    "Example: the 1-year spot rate is 6% and the 2-year spot rate is 7%. Then 1 + f = 1.07² ÷ 1.06 = 1.1449 ÷ 1.06 = 1.0801, so the 1y1y forward is about 8.01%. ₹1 lakh grows to ₹1,14,490 either way.",
+    "Nuance: when the spot curve slopes upward, forward rates sit above spot rates; when it slopes down, they sit below. A bond's price can be found by discounting with the chain of forward rates and you get the same answer as with spot rates.",
+    "Takeaway: spot rates tell you today's price of time; forwards tell you the price of time later, implied by today."
+   ],
+   "long": 1,
+   "art": "wave",
+   "b": 7
+  },
+  {
+   "id": "fin-086",
+   "d": "2026-12-06",
+   "t": "finance",
+   "h": "Yield curve shapes and what explains them",
+   "by": "CFA Level 1 · Fixed income",
+   "l": "Upward, flat or inverted: the curve has a story.",
+   "m": [
+    "The yield curve plots yields against maturity for bonds of the same credit quality, usually government securities. It is normally upward sloping, can be flat, and occasionally inverts, with short-term yields above long-term ones.",
+    "Three theories explain the shape. Pure expectations: long yields are just the average of expected future short rates. Liquidity preference: investors demand an extra premium for tying money up longer. Segmented markets: different buyers (banks at the short end, insurers and pension funds at the long end) set each segment's yield separately.",
+    "Example: the 1-year G-sec yields 6% and investors expect next year's 1-year rate to be 7%. Pure expectations gives a 2-year yield of √(1.06 × 1.07) − 1 ≈ 6.50%. Add a 0.3% liquidity premium and the 2-year yield is roughly 6.8%.",
+    "Nuance: under liquidity preference, an upward curve doesn't prove rates will rise, because part of the slope is just the premium. An inverted curve often signals that markets expect the central bank to cut rates as growth slows.",
+    "Takeaway: the slope of the curve mixes rate expectations with the price of waiting."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
+  },
+  {
+   "id": "fin-087",
+   "d": "2026-12-06",
+   "t": "finance",
+   "h": "Callable and putable bonds: options hidden inside",
+   "by": "CFA Level 1 · Fixed income",
+   "l": "Some bonds come with a right attached for one side.",
+   "m": [
+    "A callable bond lets the issuer repay early at a set call price. A putable bond lets the investor sell it back to the issuer early at a set put price. Both are ordinary bonds with an option embedded inside.",
+    "The call belongs to the issuer, so the investor is giving something away and demands a higher yield. The put belongs to the investor, so they accept a lower yield. In value terms: callable bond = straight bond − call option; putable bond = straight bond + put option.",
+    "Example: a 10-year ₹1,000 bond pays an 8% coupon and is callable at ₹1,020 after 3 years. If rates fall to 6%, the issuer calls it. You get ₹1,020 back, but reinvesting at 6% earns only about ₹61 a year instead of ₹80.",
+    "Nuance: a callable bond's price is capped near the call price when rates fall, so it gains less than a plain bond (negative convexity). A putable bond's price has a floor near the put price when rates rise, which protects the investor.",
+    "Takeaway: whoever owns the option gets the better deal, and the yield shows who is paying for it."
+   ],
+   "long": 1,
+   "art": "keys",
+   "b": 7
+  },
+  {
+   "id": "fin-088",
+   "d": "2026-12-06",
+   "t": "finance",
+   "h": "Floating-rate notes: coupons that reset",
+   "by": "CFA Level 1 · Fixed income",
+   "l": "The coupon follows a benchmark, so the price barely moves.",
+   "m": [
+    "A floating-rate note (FRN) pays a coupon that resets periodically: coupon = reference rate + quoted margin. The reference might be a T-bill yield, MIBOR or another market rate. The Government of India's floating rate bonds, for example, are linked to the 182-day T-bill.",
+    "Because the coupon catches up with market rates at each reset, an FRN's price stays close to par whenever the issuer's credit quality is unchanged. That makes it far less rate-sensitive than a fixed-coupon bond of the same maturity.",
+    "Example: ₹10 lakh FRN, semi-annual coupons, reference 6.6% plus a 1.2% margin = 7.8% a year. This coupon = ₹10,00,000 × 7.8% ÷ 2 = ₹39,000. If the reference drops to 6.2% at the next reset, the rate becomes 7.4% and the coupon ₹37,000.",
+    "Nuance: the quoted margin is fixed at issue, but the margin the market demands (the discount margin) can change. If the issuer's credit worsens and investors want more than 1.2% over the reference, the FRN trades below par.",
+    "Takeaway: FRNs shield you from interest rate risk, not from credit risk."
+   ],
+   "long": 1,
+   "art": "steps",
+   "b": 7
+  },
+  {
+   "id": "fin-089",
+   "d": "2026-12-06",
+   "t": "finance",
+   "h": "Money market yields: discount vs add-on",
+   "by": "CFA Level 1 · Fixed income",
+   "l": "Same T-bill, two different-looking yields.",
+   "m": [
+    "Money market instruments mature within a year and are quoted in two ways. On a discount basis, like T-bills, you pay less than face value and get the full face value back. On an add-on basis, like certificates of deposit or repos, interest is added on top of the amount invested.",
+    "Discount rate = (days in year ÷ days to maturity) × (face − price) ÷ face. Add-on rate = (days in year ÷ days to maturity) × (face − price) ÷ price. The only difference is the denominator.",
+    "Example: a 91-day T-bill with face value ₹100 sells for ₹98.50. Using a 365-day year, the discount rate = 365/91 × 1.50/100 ≈ 6.02%. The add-on rate = 365/91 × 1.50/98.50 ≈ 6.11%.",
+    "Nuance: the discount rate understates your real return because it divides the gain by face value, not by what you actually paid. Watch the day count too: some markets use a 360-day year, so convert before comparing.",
+    "Takeaway: put money market yields on the same basis before you compare them."
+   ],
+   "long": 1,
+   "art": "scroll",
+   "b": 7
+  },
+  {
+   "id": "fin-090",
+   "d": "2026-12-06",
+   "t": "finance",
+   "h": "Credit analysis: the four Cs",
+   "by": "CFA Level 1 · Fixed income",
+   "l": "How lenders size up a borrower before rating agencies do.",
+   "m": [
+    "Before buying a corporate bond, analysts judge the issuer on the four Cs: capacity (can cash flows cover the debt?), collateral (what assets back the loan?), covenants (what rules bind the borrower?) and character (how trustworthy and competent is management?).",
+    "Capacity is measured with ratios such as interest coverage (EBITDA ÷ interest) and leverage (debt ÷ EBITDA). Higher coverage and lower leverage usually mean a better rating from agencies like CRISIL, ICRA or CARE.",
+    "Example: a company has EBITDA of ₹200 crore, annual interest of ₹40 crore and debt of ₹600 crore. Interest coverage = 200 ÷ 40 = 5×, and debt/EBITDA = 600 ÷ 200 = 3×. Lenders would see room to pay, but not much room to borrow more.",
+    "Nuance: a company has an issuer rating, but each bond can be rated higher or lower depending on where it ranks. Secured senior debt can be rated above the issuer; subordinated debt is often notched below it.",
+    "Takeaway: ratios show if a borrower can pay; covenants, collateral and character show if they will."
+   ],
+   "long": 1,
+   "art": "book",
+   "b": 7
+  },
+  {
+   "id": "fin-091",
+   "d": "2026-12-06",
+   "t": "finance",
+   "h": "Pricing a forward: the cost of carry",
+   "by": "CFA Level 1 · Derivatives",
+   "l": "A forward price is the spot price plus the cost of waiting.",
+   "m": [
+    "A forward price isn't a guess about the future. It is set so that nobody can make a risk-free profit, by comparing two routes: buy the asset today and hold it, or agree today to buy it later.",
+    "If you buy today you pay interest on the money (the carry cost), so the forward price is F = S × (1 + r)^T. Income the asset pays, like dividends, lowers the forward price; costs like storage raise it.",
+    "Example: gold trades at ₹70,000 per 10 grams and the risk-free rate is 7% a year. Ignoring storage, a 6-month forward should be 70,000 × 1.07^0.5 ≈ ₹72,409. If the forward traded at ₹74,000, you could borrow, buy gold now, sell forward and lock in about ₹1,591.",
+    "Nuance: at the start a forward has zero value to both sides. Its value changes later as the spot price moves; the forward price is the agreed delivery price, not the contract's value.",
+    "Takeaway: forward price = spot plus carrying costs minus carrying benefits."
+   ],
+   "long": 1,
+   "art": "bow",
+   "b": 7
+  },
+  {
+   "id": "fin-092",
+   "d": "2026-12-06",
+   "t": "finance",
+   "h": "Option value: intrinsic value plus time value",
+   "by": "CFA Level 1 · Derivatives",
+   "l": "Why an option is usually worth more than its exercise payoff.",
+   "m": [
+    "An option's premium has two parts. Intrinsic value is what you'd get by exercising right now: for a call, spot minus strike; for a put, strike minus spot (never below zero). Time value is everything above that: the price of the chance that things get even better before expiry.",
+    "Moneyness describes where the option sits. A call is in the money when spot is above strike, at the money when they are equal, and out of the money when spot is below strike. For puts it's the reverse.",
+    "Example: the Nifty is at 24,300. A 24,000 call costs ₹450: intrinsic value is 300, so time value is 150. A 24,000 put costs ₹120: it is out of the money, so all ₹120 is time value.",
+    "Nuance: time value shrinks as expiry approaches (time decay), and faster in the last few weeks. At expiry it is zero, and the option is worth only its intrinsic value.",
+    "Takeaway: an out-of-the-money option is pure time value, which melts every day."
+   ],
+   "long": 1,
+   "art": "cup",
+   "b": 7
+  },
+  {
+   "id": "fin-093",
+   "d": "2026-12-06",
+   "t": "finance",
+   "h": "Buying a put: payoff, profit and breakeven",
+   "by": "CFA Level 1 · Derivatives",
+   "l": "Insurance for a share you own, or a bet on a fall.",
+   "m": [
+    "A long put gives the right to sell at the strike. Its payoff at expiry is the strike minus the share price, if positive; otherwise zero. Profit is that payoff minus the premium paid.",
+    "The breakeven price for a put buyer is strike minus premium. Below that, the put makes money; above it, the loss is capped at the premium. The maximum profit is reached if the share falls to zero.",
+    "Example: you buy a put with strike ₹500 for ₹20. Breakeven = ₹480. If the share ends at ₹450, payoff = ₹50 and profit = ₹30. If it ends at ₹520, the put expires worthless and you lose ₹20. Best case (share at zero): profit = ₹480.",
+    "Nuance: owning the share plus a put is a protective put. It sets a floor on your losses (here ₹500 minus the ₹20 premium), like an insurance policy with a ₹20 cost.",
+    "Takeaway: a put caps your downside at the cost of the premium."
+   ],
+   "long": 1,
+   "art": "web",
+   "b": 7
+  },
+  {
+   "id": "fin-094",
+   "d": "2026-12-06",
+   "t": "finance",
+   "h": "Put-call parity: calls and puts are linked",
+   "by": "CFA Level 1 · Derivatives",
+   "l": "A share plus a put equals a call plus cash.",
+   "m": [
+    "Put-call parity ties the prices of a European call and put with the same strike and expiry. A protective put (share + put) pays exactly the same at expiry as a fiduciary call (call + a risk-free bond paying the strike). Same payoff, so same price.",
+    "The formula: S + P = C + K ÷ (1 + r)^T, where S is the share price, P the put, C the call, K the strike and r the risk-free rate. Know any three prices and the rate, and you can find the fourth.",
+    "Example: a share is ₹100, the strike is ₹100, expiry is in 1 year and r = 6%. The call costs ₹10. PV of strike = 100 ÷ 1.06 = ₹94.34. Put = 10 + 94.34 − 100 = ₹4.34.",
+    "Nuance: if market prices break parity, traders buy the cheap side and sell the expensive side for a risk-free profit, which pushes prices back in line. The relation holds exactly only for European options without dividends in this simple form.",
+    "Takeaway: you can build a put from a call, the share and borrowing, so their prices can't drift apart."
+   ],
+   "long": 1,
+   "art": "well",
+   "b": 7
+  },
+  {
+   "id": "fin-095",
+   "d": "2026-12-06",
+   "t": "finance",
+   "h": "Interest rate swaps: trading fixed for floating",
+   "by": "CFA Level 1 · Derivatives",
+   "l": "Two parties swap interest payments, not the loan itself.",
+   "m": [
+    "In a plain interest rate swap, one side pays a fixed rate and the other pays a floating rate on the same notional amount. Only the net difference changes hands each period; the notional itself is never exchanged.",
+    "Companies use swaps to change their exposure. A firm with a floating-rate loan that fears rising rates can pay fixed and receive floating, effectively fixing its cost. In India, many swaps are overnight indexed swaps tied to MIBOR.",
+    "Example: on ₹100 crore notional, a company pays 7.5% fixed and receives a floating rate. If floating is 6.8% this year, it pays a net (7.5% − 6.8%) × ₹100 crore = ₹70 lakh. If floating rises to 8%, it receives a net ₹50 lakh.",
+    "Nuance: a swap is worth zero at the start, since the fixed rate is set to make it fair. It can be seen as a series of forward rate agreements; its value later depends on where rates have moved.",
+    "Takeaway: a swap turns a floating rate into a fixed one, or the other way round, without touching the loan."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
+  },
+  {
+   "id": "fin-096",
+   "d": "2026-12-06",
+   "t": "finance",
+   "h": "The one-period binomial model for options",
+   "by": "CFA Level 1 · Derivatives",
+   "l": "Two possible prices are enough to value an option.",
+   "m": [
+    "The binomial model assumes a share can move to just one of two prices by the next date: up or down. Because an option's payoff can be copied with a mix of the share and borrowing, the option must cost the same as that mix.",
+    "The shortcut uses risk-neutral probabilities: p = (1 + r − d) ÷ (u − d), where u and d are the up and down factors. The option value is the probability-weighted payoff, discounted at the risk-free rate.",
+    "Example: a share at ₹100 can go to ₹120 (u = 1.2) or ₹90 (d = 0.9); r = 5%. A call with strike ₹100 pays ₹20 or ₹0. p = (1.05 − 0.9) ÷ (1.2 − 0.9) = 0.5. Call value = 0.5 × 20 ÷ 1.05 ≈ ₹9.52.",
+    "Nuance: risk-neutral probabilities are not real-world odds; investors' actual expectations don't enter the price. The hedge ratio here is (20 − 0) ÷ (120 − 90) = 0.67 shares per call, which is what makes the copy riskless.",
+    "Takeaway: if you can copy an option's payoff, you know its price."
+   ],
+   "long": 1,
+   "art": "steps",
+   "b": 7
   }
  ]
 }
