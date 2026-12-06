@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "posts": [
   {
    "t": "founders",
@@ -2351,83 +2351,6 @@
    "l": "Short pain, long pride.",
    "q": 1,
    "art": "bulb",
-   "b": 7
-  },
-  {
-   "id": "spark-069",
-   "d": "2026-11-28",
-   "t": "football",
-   "h": "Success is no accident. It is hard work, perseverance, learning, sacrifice and love of what you are doing.",
-   "by": "Pelé",
-   "l": "The full recipe.",
-   "q": 1,
-   "art": "pitch",
-   "b": 7
-  },
-  {
-   "id": "spark-070",
-   "d": "2026-11-28",
-   "t": "football",
-   "h": "Everything is practice.",
-   "by": "Pelé",
-   "l": "Every moment is a rep.",
-   "q": 1,
-   "art": "pitch",
-   "b": 7
-  },
-  {
-   "id": "spark-071",
-   "d": "2026-11-28",
-   "t": "football",
-   "h": "Talent without working hard is nothing.",
-   "by": "Cristiano Ronaldo",
-   "l": "Talent is the starting line.",
-   "q": 1,
-   "art": "pitch",
-   "b": 7
-  },
-  {
-   "id": "spark-072",
-   "d": "2026-11-28",
-   "t": "football",
-   "h": "You have to fight to reach your dream. You have to sacrifice and work hard for it.",
-   "by": "Lionel Messi",
-   "l": "No shortcuts, even for the best.",
-   "q": 1,
-   "art": "pitch",
-   "b": 7
-  },
-  {
-   "id": "spark-073",
-   "d": "2026-11-28",
-   "t": "football",
-   "h": "Football is simple, but the hardest thing is to play simple.",
-   "by": "Johan Cruyff",
-   "l": "Simplicity takes mastery.",
-   "q": 1,
-   "art": "pitch",
-   "b": 7
-  },
-  {
-   "id": "spark-074",
-   "d": "2026-11-28",
-   "t": "football",
-   "h": "Every disadvantage has its advantage.",
-   "by": "Johan Cruyff",
-   "l": "Turn the weakness around.",
-   "q": 1,
-   "art": "pitch",
-   "b": 7
-  },
-  {
-   "id": "spark-075",
-   "d": "2026-11-28",
-   "t": "football",
-   "h": "Some people believe football is a matter of life and death. It is much more important than that.",
-   "by": "Bill Shankly",
-   "l": "Liverpool's legendary manager, half joking.",
-   "q": 1,
-   "art": "pitch",
    "b": 7
   },
   {
@@ -5196,6 +5119,164 @@
    "long": 1,
    "art": "steps",
    "b": 7
+  },
+  {
+   "t": "football",
+   "art": "pitch",
+   "h": "Written off for leaking goals, Chelsea shut out Liverpool 3-0",
+   "by": "Premier League · Sat 5 Dec · Chelsea 3-0 Liverpool · Stamford Bridge",
+   "l": "A team criticised for a soft defence kept another clean sheet — and a striker made it four games in a row with a goal.",
+   "long": 1,
+   "m": [
+    "Not long ago, the talk around Chelsea was all about how easily they conceded. On Saturday lunchtime at Stamford Bridge they answered that in the best way possible: a 3-0 win over Liverpool, who arrived higher in the table, and not a single goal let in.",
+    "Liverpool started brightly. Florian Wirtz tested Emiliano Martínez inside the first minute, and for a moment it looked like a long afternoon for the home side. But Chelsea settled, pressed together in organised groups and slowly pushed Liverpool back into their own half.",
+    "The breakthrough came from a set piece. In the 17th minute Pedro Neto swung in a corner and Moisés Caicedo rose to head it in. Chelsea kept their shape for the next hour, and on the hour mark Liverpool's task got harder when Bradley Barcola was sent off for a second yellow card.",
+    "Chelsea kept pushing. Cole Palmer hit the post in the 82nd minute and Emmanuel Emegha was there to tap in the rebound — his fourth goal in four games. Five minutes later the young Brazilian Estêvão finished at the near post to make it 3-0.",
+    "The report noted that Chelsea have now kept as many clean sheets in their last eight matches as they had in their previous 30. It was called the best performance yet under Xabi Alonso, and it lifts them to 22 points, three behind third-placed Liverpool.",
+    "The lesson: criticism is information, not a verdict. Chelsea didn't argue with it — they worked on it, one organised press and one clean sheet at a time, until the results said something different."
+   ],
+   "u": "https://www.espn.com/soccer/report/_/gameId/401879213",
+   "b": 7,
+   "id": "2026-12-06-01",
+   "d": "2026-12-06"
+  },
+  {
+   "t": "philosophy",
+   "art": "steps",
+   "h": "Milo carried a calf every day — until the calf was a bull",
+   "by": "Milo of Croton · Ancient Greece · legend",
+   "l": "A Greek legend about the strongest man of his age, and the quiet power of adding a little more each day.",
+   "long": 1,
+   "m": [
+    "Milo of Croton was a real wrestler from a Greek city in southern Italy, and one of the most famous athletes of the ancient world. He is said to have won the boys' wrestling at Olympia around 540 BCE, and then the men's title at five more Olympic Games, along with many wins at the other great Greek festivals.",
+    "Around such a champion, stories grew. The best known is a legend, not a recorded fact: as a young man, Milo is said to have picked up a newborn calf and carried it on his shoulders. The next day he did it again. And the next.",
+    "The calf grew a little every day. Milo carried it every day. Neither change was big enough to notice from one morning to the next — the animal was only slightly heavier, and Milo only slightly stronger.",
+    "Then, the story says, after about four years, Milo was striding about with a full-grown bull on his shoulders. No single day had been heroic. The heroic thing was that he never skipped one.",
+    "Coaches today use the legend to explain 'progressive overload': start with a weight that feels almost too easy, show up consistently, and increase the load in tiny steps. The writer James Clear draws three lessons from it — start lighter than you think, don't miss sessions, and grow in very small increments.",
+    "The takeaway for any skill: the calf you can lift today is the right place to begin. You don't need to be ready for the bull. You need to be ready for tomorrow's slightly heavier calf."
+   ],
+   "u": "https://jamesclear.com/milo",
+   "b": 8,
+   "id": "2026-12-06-02",
+   "d": "2026-12-06"
+  },
+  {
+   "t": "india",
+   "art": "wave",
+   "h": "A cyclone wrecked the Pamban bridge — E. Sreedharan was given months and rebuilt it in 46 days",
+   "by": "E. Sreedharan · 'Metro Man' · Pamban, Konkan, Delhi",
+   "l": "The young railway engineer who beat an impossible deadline went on, after the age when most people retire, to build India's metros.",
+   "long": 1,
+   "m": [
+    "Elattuvalapil Sreedharan was born on 12 June 1932 in Thrissur district, Kerala. He studied civil engineering in Kakinada, joined the government's engineering service and went to work on the railways — steady, unglamorous work on tracks and bridges.",
+    "In 1964 a cyclone tore through the coast of Tamil Nadu. It destroyed the town of Dhanushkodi, killed more than 2,000 people and wrecked the Pamban bridge, the rail link across the sea to Rameswaram island. Restoring it was planned to take about three months.",
+    "Sreedharan was put in charge of the job. He and his team worked against the sea and the clock — and the bridge was running again in just 46 days. People started to notice the quiet engineer who finished early.",
+    "He went on to the Calcutta Metro, India's first. In 1990 he turned 60, the age when most officers retire — and instead was asked to build the Konkan Railway along India's rugged west coast: about 760 km of track, more than 2,000 bridges and 93 tunnels through hills and rock.",
+    "Then came the biggest test. As head of the Delhi Metro Rail Corporation from 1995, he built a network across one of the world's most crowded cities. He chose the consultants he believed were best, arranged long-term funding, and when a court case held up one line, his team pre-built a steel station so it could open the moment the case was settled. He delivered on schedule and within budget. He stayed 16 years, earning the nickname 'Metro Man', the Padma Vibhushan in 2008 and France's Légion d'honneur.",
+    "The lesson: a reputation is built from deadlines you keep. Sreedharan's career was one promise after another — and each one he kept made people trust him with the next, bigger one."
+   ],
+   "u": "https://www.thenewsminute.com/article/pamban-kolkata-and-delhi-trail-metroman-e-sreedharans-success-26714",
+   "b": 9,
+   "id": "2026-12-06-03",
+   "d": "2026-12-06"
+  },
+  {
+   "t": "ancient",
+   "q": 1,
+   "art": "scroll",
+   "h": "On this path no effort is ever wasted. Even a little of it protects you from great fear.",
+   "orig": "नेहाभिक्रमनाशोऽस्ति प्रत्यवायो न विद्यते । स्वल्पमप्यस्य धर्मस्य त्रायते महतो भयात् ॥ (nehābhikrama-nāśo 'sti pratyavāyo na vidyate / svalpam apy asya dharmasya trāyate mahato bhayāt) — Bhagavad Gita 2.40",
+   "by": "Bhagavad Gita · chapter 2, verse 40 (own rendering)",
+   "l": "Krishna's promise to Arjuna: a start is never lost. Do a little today — it counts.",
+   "u": "https://bhagavadgita.io/chapter/2/verse/40",
+   "b": 9,
+   "id": "2026-12-06-04",
+   "d": "2026-12-06"
+  },
+  {
+   "t": "onthisday",
+   "art": "mic",
+   "h": "6 December 1877: Edison shouts a nursery rhyme into a machine — and it talks back",
+   "by": "On this day · Menlo Park, New Jersey · Thomas Edison",
+   "l": "For the first time, a person heard their own voice played back. It began with 'Mary Had a Little Lamb'.",
+   "long": 1,
+   "m": [
+    "On 6 December 1877, Thomas Edison spoke into a new machine in his laboratory and recorded the words of the nursery rhyme 'Mary Had a Little Lamb'. Then he played it back — one of the first times a human voice had ever been captured and heard again.",
+    "Before that day, sound simply vanished the moment it was made. There were ways to draw pictures of sound waves, but no machine that could both record a voice and play it back. Edison's phonograph did both, which is what made it special.",
+    "His lab was a busy workshop of experiments, many of which failed. Even the name took time: a lab logbook lists odd suggestions such as 'omphlegraph' and 'antiphone' before 'phonograph' — Greek for 'sound writer' — stuck.",
+    "The original recording no longer survives; Edison is said to have begun with a 'hello' and ended with a laugh. And his team didn't yet know exactly what the machine would be used for — dictation, talking books, music?",
+    "The answer turned out to be: all of them and more. From that crackly first rhyme came records, radio recordings, film sound, and eventually every song in your pocket today.",
+    "The lesson: you don't need to know every use of an idea before you build it. Make the first version, let it talk back, and let the world show you what it's for."
+   ],
+   "u": "https://www.theparisreview.org/blog/2012/12/06/and-everywhere-that-mary-went/",
+   "b": 8,
+   "id": "2026-12-06-05",
+   "d": "2026-12-06"
+  },
+  {
+   "t": "founders",
+   "art": "keys",
+   "h": "LEGO's founder lost his workshop to fire, his wife, and his savings — and still kept making toys",
+   "by": "Ole Kirk Christiansen · LEGO · Billund, Denmark",
+   "l": "A village carpenter hit by one disaster after another turned to cheap wooden toys — and named his company 'play well'.",
+   "long": 1,
+   "m": [
+    "Ole Kirk Christiansen was a carpenter in the small Danish village of Billund. In 1916 he opened his own woodworking shop, making practical things like ladders, stools and ironing boards for local farmers and families.",
+    "In 1924, his young sons accidentally set fire to a pile of wood shavings. The blaze destroyed both the workshop and the family home. He rebuilt.",
+    "Then the 1929 crash brought the Great Depression. Farmers stopped buying, and Ole Kirk had to let most of his staff go. In 1932 his wife died, leaving him to raise four sons through hard times.",
+    "Instead of giving up, he changed what he made. He started producing cheaper goods, including simple wooden toys — things families could still afford. He named the business LEGO, from the Danish 'leg godt', meaning 'play well'.",
+    "Disaster came again in 1942, when his factory burned down during the German occupation. Once more, he rebuilt. In 1946 he bought Denmark's first plastic injection-moulding machine, and by 1949 the company was selling interlocking plastic bricks. His son Godtfred later turned them into a whole 'system of play'.",
+    "Today LEGO is one of the world's biggest toy companies, and Billund is a place children dream of visiting. The lesson: setbacks can't decide your story unless you stop writing it. Ole Kirk rebuilt three times — and each time, the thing he built was a little better."
+   ],
+   "u": "https://www.history.com/articles/the-disastrous-backstory-behind-the-invention-of-lego-bricks",
+   "b": 9,
+   "id": "2026-12-06-06",
+   "d": "2026-12-06"
+  },
+  {
+   "t": "stories",
+   "art": "javelin",
+   "h": "Doctors said burned Glenn Cunningham would never walk again — he became the world's fastest miler",
+   "by": "Glenn Cunningham · Kansas · 'The Kansas Ironman'",
+   "l": "A boy badly burned in a schoolhouse fire learned to walk, then run — and set a world record for the mile.",
+   "long": 1,
+   "m": [
+    "Glenn Cunningham grew up on the plains of Kansas. When he was seven, a gasoline explosion tore through his country schoolhouse. He was badly burned, and his older brother Floyd died from his injuries.",
+    "Doctors told the family that Glenn would never walk again. His legs were scarred and weak, and for a long time even standing was a struggle.",
+    "He refused to accept that ending. Slowly, painfully, he worked his legs until he could walk again. Then he started to run — and found that running was what he loved most.",
+    "By college at the University of Kansas he was one of the best middle-distance runners in America, winning conference titles three years in a row. He ran for the United States at the 1932 and 1936 Olympic Games, and people called him the 'Kansas Ironman'.",
+    "On 3 March 1938, at Dartmouth College, he ran the fastest mile anyone had ever run. Along the way he also earned a PhD, served in the Navy running physical training programmes during the Second World War, and later, with his wife, opened a youth ranch that took in many foster children.",
+    "The lesson: a prediction is not a sentence. The doctors described what they saw that day; Glenn decided what happened next — first a step, then a walk, then a world record."
+   ],
+   "u": "https://www.kansashistory.gov/kansapedia/glenn-cunningham/12027",
+   "b": 10,
+   "id": "2026-12-06-07",
+   "d": "2026-12-06"
+  },
+  {
+   "t": "proverbs",
+   "art": "steps",
+   "q": 1,
+   "h": "Little by little, one goes far.",
+   "orig": "Poco a poco se va lejos.",
+   "by": "Spanish proverb",
+   "l": "Small steps feel like nothing. Add them up and they take you somewhere new.",
+   "m": [],
+   "b": 8,
+   "id": "2026-12-06-08",
+   "d": "2026-12-06"
+  },
+  {
+   "t": "quotes",
+   "art": "bulb",
+   "q": 1,
+   "h": "There is no substitute for hard work.",
+   "by": "Attributed to Thomas Edison",
+   "l": "On this day in 1877, his phonograph spoke its first rhyme — after many failed experiments.",
+   "m": [],
+   "b": 8,
+   "id": "2026-12-06-09",
+   "d": "2026-12-06"
   }
  ]
 }
