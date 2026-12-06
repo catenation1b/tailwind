@@ -5277,6 +5277,222 @@
    "b": 8,
    "id": "2026-12-06-09",
    "d": "2026-12-06"
+  },
+  {
+   "id": "fin-097",
+   "d": "2026-12-07",
+   "t": "finance",
+   "h": "Futures margin: settled every single day",
+   "by": "CFA Level 1 · Derivatives",
+   "l": "A futures loss can't hide until expiry; it's paid in cash daily.",
+   "m": [
+    "Futures trade on an exchange, and the clearing house stands between buyer and seller. To make sure nobody walks away from a losing trade, both sides post margin, a cash deposit, before they start.",
+    "Every evening the contract is marked to market: the day's gain or loss moves into or out of your margin account. If the balance falls below the maintenance margin, you get a margin call and must top it back up to the initial margin, not just to the maintenance level.",
+    "Example: you buy a stock future of 500 shares at ₹200 (₹1,00,000 exposure). Initial margin ₹15,000, maintenance ₹10,000. Day 1 it closes at ₹195: loss ₹2,500, balance ₹12,500. Day 2 it closes at ₹188: loss ₹3,500, balance ₹9,000. That's below ₹10,000, so you must deposit ₹6,000 to get back to ₹15,000.",
+    "Nuance: this daily settlement is the big difference from a forward, which is a private contract settled only at the end. Forwards carry counterparty risk; futures swap most of that for daily cash-flow (liquidity) risk.",
+    "Takeaway: futures keep score every day, so you need spare cash, not just a good view."
+   ],
+   "long": 1,
+   "art": "steps",
+   "b": 7
+  },
+  {
+   "id": "fin-098",
+   "d": "2026-12-07",
+   "t": "finance",
+   "h": "Writing a call: the seller's side of an option",
+   "by": "CFA Level 1 · Derivatives",
+   "l": "The call seller earns a small fee and takes on a big risk.",
+   "m": [
+    "When you write (sell) a call, you receive the premium up front and promise to sell the share at the strike price if the buyer asks. Your payoff is the exact mirror image of the buyer's.",
+    "At expiry the short call's payoff is −max(0, S − X), where S is the share price and X the strike. Profit adds back the premium you received. Breakeven is X + premium.",
+    "Example: you sell a call with strike ₹500 for ₹20. If the share ends at ₹480, the call expires worthless and you keep ₹20. If it ends at ₹540, you pay out ₹40, so your profit is 20 − 40 = −₹20. Breakeven is ₹520.",
+    "Nuance: the maximum gain is capped at the premium (₹20), but the loss has no ceiling because a share price has no upper limit. That's why brokers ask naked call writers for large margins.",
+    "Takeaway: option buyers pay for a lottery ticket; writers collect the fee and carry the tail risk."
+   ],
+   "long": 1,
+   "art": "bow",
+   "b": 7
+  },
+  {
+   "id": "fin-099",
+   "d": "2026-12-07",
+   "t": "finance",
+   "h": "Covered calls and protective puts",
+   "by": "CFA Level 1 · Derivatives",
+   "l": "Pair an option with the share you own to reshape your risk.",
+   "m": [
+    "A covered call means you own a share and sell a call on it. A protective put means you own a share and buy a put on it. Both are common ways to change the payoff of a stock you already hold.",
+    "Covered call: you earn the premium, but give up gains above the strike. Max profit = strike − purchase price + premium. Protective put: you pay a premium, but losses stop at the strike. Max loss = purchase price − strike + premium.",
+    "Example: you own a share bought at ₹1,000. Selling a ₹1,100 call for ₹30 gives max profit 1,100 − 1,000 + 30 = ₹130, breakeven ₹970. Buying a ₹950 put for ₹25 instead gives max loss 1,000 − 950 + 25 = ₹75, breakeven ₹1,025.",
+    "Nuance: the covered call lowers your breakeven but caps the upside; the protective put works like insurance, so it costs you something every time, even when the price never falls.",
+    "Takeaway: a covered call sells away your upside for income; a protective put buys a floor for a fee."
+   ],
+   "long": 1,
+   "art": "keys",
+   "b": 7
+  },
+  {
+   "id": "fin-100",
+   "d": "2026-12-07",
+   "t": "finance",
+   "h": "Valuing a forward partway through its life",
+   "by": "CFA Level 1 · Derivatives",
+   "l": "A forward starts at zero value, then drifts as prices move.",
+   "m": [
+    "When a forward is agreed, the price is set so the contract is worth nothing to either side. As the spot price moves, the contract becomes an asset to one side and a liability to the other.",
+    "For an asset with no income, the value to the long side at time t is: Vt = St − F0 ÷ (1 + r)^(T − t). It's today's spot price minus the present value of the price you've promised to pay.",
+    "Example: you agreed a 1-year forward to buy at ₹105. Six months later, spot is ₹110 and r = 5%. Value = 110 − 105 ÷ 1.05^0.5 = 110 − 102.47 ≈ ₹7.53 in your favour. The short side is down ₹7.53.",
+    "Nuance: don't just take the spot price minus the forward price (110 − 105 = 5). The promised ₹105 is paid later, so it must be discounted to today.",
+    "Takeaway: a forward's value is what you'd get now minus what you've promised later, in today's money."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
+  },
+  {
+   "id": "fin-101",
+   "d": "2026-12-07",
+   "t": "finance",
+   "h": "Alternative investments: what makes them different",
+   "by": "CFA Level 1 · Alternative investments",
+   "l": "Hedge funds, private equity, property: less liquid, harder to value, costlier.",
+   "m": [
+    "Alternative investments are anything beyond plain listed shares, bonds and cash: hedge funds, private equity, private credit, real estate, commodities and infrastructure. In India many reach investors through SEBI-registered AIFs, which need a minimum of ₹1 crore.",
+    "They usually share a few traits: low liquidity, specialised managers, little transparency, valuations based on models or appraisals, and higher fees. Investors accept these for diversification and the hope of returns that plain markets don't give.",
+    "Example: ₹10 lakh grows at 12% a year before fees for 10 years. With a 0.2% fee (net 11.8%) you end with about ₹30.5 lakh; with a 2% fee (net 10%) about ₹25.9 lakh. That ₹4.6 lakh gap is the price of the manager, so the strategy must earn it back.",
+    "Nuance: reported performance flatters alternatives. Survivorship bias (dead funds drop out of databases) and backfill bias (funds add their good early history when they join) push average returns up.",
+    "Takeaway: alternatives can diversify a portfolio, but judge them after fees, illiquidity and biased data."
+   ],
+   "long": 1,
+   "art": "web",
+   "b": 7
+  },
+  {
+   "id": "fin-102",
+   "d": "2026-12-07",
+   "t": "finance",
+   "h": "Hedge fund fees: 2 and 20, hurdle and high-water mark",
+   "by": "CFA Level 1 · Alternative investments",
+   "l": "How a manager's cut is worked out, step by step.",
+   "m": [
+    "Hedge funds typically charge a management fee on assets (often around 2%) plus an incentive fee on profits (often around 20%). Two common protections for investors: a hurdle rate the fund must beat first, and a high-water mark.",
+    "A high-water mark means the incentive fee is only paid on gains above the fund's highest previous value. A hard hurdle means the incentive applies only to the return above the hurdle.",
+    "Example: a ₹100 crore fund grows to ₹120 crore before fees. Management fee = 2% × 100 = ₹2 crore. Incentive = 20% × (120 − 100 − 2) = ₹3.6 crore. Investors keep ₹114.4 crore, a 14.4% return. With a 5% hard hurdle, incentive = 20% × (18 − 5) = ₹2.6 crore.",
+    "Nuance: whether the incentive is calculated before or after the management fee changes the result, so always read the fund terms. Without a high-water mark, a fund that falls and recovers would charge twice on the same ground.",
+    "Takeaway: 20% of profits sounds small, but fees can eat a big slice of a good year."
+   ],
+   "long": 1,
+   "art": "scroll",
+   "b": 7
+  },
+  {
+   "id": "fin-103",
+   "d": "2026-12-07",
+   "t": "finance",
+   "h": "Private equity: leveraged buyouts and the J-curve",
+   "by": "CFA Level 1 · Alternative investments",
+   "l": "Buy with borrowed money, improve, sell: the PE playbook.",
+   "m": [
+    "Private equity funds buy stakes in unlisted companies (or take listed ones private), improve them, and sell after a few years. A leveraged buyout (LBO) funds much of the purchase with debt that the company itself must repay.",
+    "Returns come from three levers: growing profits, paying down debt (so more of the value belongs to equity), and selling at a higher multiple. Results are measured by multiple of invested capital (MOIC) and IRR.",
+    "Example: a fund buys a company for ₹500 crore using ₹200 crore equity and ₹300 crore debt. Five years later it sells for ₹800 crore and debt is down to ₹150 crore, leaving ₹650 crore for equity. MOIC = 650 ÷ 200 = 3.25x; IRR = 3.25^(1/5) − 1 ≈ 26.6% a year.",
+    "Nuance: PE returns follow a J-curve. Early years show negative returns because fees and costs come first and investments are carried near cost; gains show up only when companies are sold.",
+    "Takeaway: in buyouts, debt magnifies equity returns both ways, and patience is part of the price."
+   ],
+   "long": 1,
+   "art": "wave",
+   "b": 7
+  },
+  {
+   "id": "fin-104",
+   "d": "2026-12-07",
+   "t": "finance",
+   "h": "Real estate value: the cap rate",
+   "by": "CFA Level 1 · Alternative investments",
+   "l": "Value a rent-paying property by dividing income by a rate.",
+   "m": [
+    "The direct capitalisation method values income property from one year's net operating income (NOI): rent minus operating costs such as maintenance, property tax and vacancy, but before interest and income tax.",
+    "Value = NOI ÷ cap rate. The cap rate is the yield buyers currently accept for similar properties; it reflects interest rates, risk and expected rent growth.",
+    "Example: an office earns ₹12 lakh a year in rent with ₹2 lakh of operating costs, so NOI = ₹10 lakh. At an 8% cap rate it's worth 10 ÷ 0.08 = ₹1.25 crore. If buyers accept 7% instead, it's worth about ₹1.43 crore.",
+    "Nuance: a small change in the cap rate moves value a lot; that's why property prices fall when interest rates rise. Also, don't subtract loan interest from NOI; financing is a separate decision.",
+    "Takeaway: property value = income ÷ cap rate, so lower cap rates mean higher prices."
+   ],
+   "long": 1,
+   "art": "bulb",
+   "b": 7
+  },
+  {
+   "id": "fin-105",
+   "d": "2026-12-07",
+   "t": "finance",
+   "h": "REITs and InvITs: property and roads on the stock exchange",
+   "by": "CFA Level 1 · Alternative investments",
+   "l": "Own a slice of offices or highways for the price of a unit.",
+   "m": [
+    "A REIT (real estate investment trust) owns income-producing property such as offices and malls; an InvIT owns infrastructure such as roads, power lines and pipelines. In India both are regulated by SEBI and their units trade on NSE and BSE.",
+    "SEBI rules require them to pass most of their cash flow to unitholders (at least 90% of net distributable cash flows) and to keep most of their assets in completed, income-generating projects. That makes them income products, a bit like a listed version of owning rented property.",
+    "Example: you buy 100 REIT units at ₹350 each, investing ₹35,000. If the REIT distributes ₹24 per unit over a year, you receive ₹2,400, a distribution yield of 24 ÷ 350 ≈ 6.9%.",
+    "Nuance: distributions can be a mix of dividend, interest and repayment of capital, each taxed differently, so the headline yield isn't the after-tax yield. Unit prices also fall when interest rates rise, much like bonds.",
+    "Takeaway: REITs and InvITs turn illiquid assets into liquid, income-paying units, with market risk attached."
+   ],
+   "long": 1,
+   "art": "cup",
+   "b": 7
+  },
+  {
+   "id": "fin-106",
+   "d": "2026-12-07",
+   "t": "finance",
+   "h": "Commodity futures: contango, backwardation and roll yield",
+   "by": "CFA Level 1 · Alternative investments",
+   "l": "Why a commodity fund can lose money even when prices stay flat.",
+   "m": [
+    "Most investors get commodity exposure through futures, not barrels or bars. As each contract nears expiry, it must be sold and replaced with a later one, called rolling. The total return comes from spot price change, roll yield, and the interest earned on the cash collateral.",
+    "In contango, later futures cost more than nearer ones; in backwardation, they cost less. Since a futures price drifts towards the spot price at expiry, contango tends to create negative roll yield and backwardation positive roll yield.",
+    "Example: crude oil spot is ₹6,000 a barrel and the next contract trades at ₹6,120 (contango). If spot is still ₹6,000 at expiry, your future converges down to ₹6,000: a loss of ₹120, or about −2.0%, even though the oil price didn't move.",
+    "Nuance: contango usually reflects storage and financing costs; backwardation often means a near-term shortage, where holding the physical good has extra value (the convenience yield).",
+    "Takeaway: in commodities, the shape of the futures curve can matter as much as the price itself."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
+  },
+  {
+   "id": "fin-107",
+   "d": "2026-12-07",
+   "t": "finance",
+   "h": "PE waterfalls: deal-by-deal vs whole-fund carry",
+   "by": "CFA Level 1 · Alternative investments",
+   "l": "When does the manager get its 20%? It depends on the waterfall.",
+   "m": [
+    "A distribution waterfall sets the order in which a private equity fund's cash goes to investors (limited partners) and the manager (general partner), including when the manager's carried interest is paid.",
+    "In a whole-fund (European) waterfall, investors get back all their capital, and usually a preferred return, before the manager earns carry. In a deal-by-deal (American) waterfall, the manager earns carry on each profitable deal as it exits, which pays the manager sooner.",
+    "Example: a ₹100 crore fund makes ₹30 crore profit on deal 1, then loses ₹20 crore on deal 2. Deal-by-deal, the manager takes 20% × 30 = ₹6 crore after deal 1. But the whole fund made only ₹10 crore, so fair carry is 20% × 10 = ₹2 crore. A clawback clause makes the manager return ₹4 crore.",
+    "Nuance: a clawback is only as good as the manager's ability to pay it back, which is why some funds hold part of the carry in escrow.",
+    "Takeaway: whole-fund waterfalls protect investors; deal-by-deal ones favour the manager unless a clawback evens it out."
+   ],
+   "long": 1,
+   "art": "steps",
+   "b": 7
+  },
+  {
+   "id": "fin-108",
+   "d": "2026-12-07",
+   "t": "finance",
+   "h": "Smoothed returns: why private assets look calmer than they are",
+   "by": "CFA Level 1 · Alternative investments",
+   "l": "Appraisals lag the market, which hides real risk.",
+   "m": [
+    "Private equity, property and private credit aren't priced every second like listed shares. Their values come from periodic appraisals or models, and appraisers tend to move slowly from the last valuation.",
+    "This smoothing spreads big moves over several periods, so reported returns look steadier than the true ones. Measured volatility and correlation with markets come out too low, and risk-adjusted ratios like the Sharpe ratio look too good.",
+    "Example: an asset's true quarterly returns swing between +8% and −6% (standard deviation about 7.5%). If each reported return is half the true return plus half the last reported one, reports swing only between about +3.4% and −1.3%, with a standard deviation near 2.6%, roughly a third of the real risk.",
+    "Nuance: comparing a private fund's smooth record with the Nifty's bumpy one is unfair to the Nifty. Analysts unsmooth the data or look at listed proxies such as REITs to see the real volatility.",
+    "Takeaway: a calm-looking return series may be a measurement quirk, not low risk."
+   ],
+   "long": 1,
+   "art": "well",
+   "b": 7
   }
  ]
 }
