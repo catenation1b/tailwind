@@ -5632,6 +5632,222 @@
    "b": 8,
    "id": "2026-12-07-11",
    "d": "2026-12-07"
+  },
+  {
+   "id": "fin-109",
+   "d": "2026-12-08",
+   "t": "finance",
+   "h": "Private debt: lending where banks don't",
+   "by": "CFA Level 1 · Alternative investments",
+   "l": "Funds that lend directly to companies earn extra yield for extra risk.",
+   "m": [
+    "Private debt is money lent to companies outside the bond market and outside banks. It includes direct lending to mid-sized firms, mezzanine loans that rank below senior debt, venture debt for start-ups and distressed debt bought from struggling borrowers.",
+    "A private credit fund negotiates the loan terms itself, usually with a floating rate, tight covenants and security over assets. Investors are paid for three things: credit risk, illiquidity (the loan can't be sold easily) and the work of sourcing and monitoring borrowers.",
+    "Example: a fund lends ₹10 crore at 13% while a government bond pays 8%. The extra 5% is ₹50 lakh a year. If the yearly default chance is 3% and half the money is lost on default, expected loss is 1.5%, or ₹15 lakh. The premium left after expected losses is ₹35 lakh, or 3.5%.",
+    "Nuance: the high headline yield isn't free money. Mezzanine and distressed debt sit lower in the repayment queue, and in a downturn losses can arrive together across many borrowers.",
+    "Takeaway: private debt trades liquidity and seniority for extra yield; judge it on yield after expected losses."
+   ],
+   "long": 1,
+   "art": "scroll",
+   "b": 7
+  },
+  {
+   "id": "fin-110",
+   "d": "2026-12-08",
+   "t": "finance",
+   "h": "Digital assets: crypto through an investor's lens",
+   "by": "CFA Level 1 · Alternative investments",
+   "l": "No cash flows, high volatility and its own tax rules in India.",
+   "m": [
+    "Digital assets are records of ownership kept on a blockchain, a shared ledger copied across many computers. They include cryptocurrencies like Bitcoin, stablecoins pegged to a currency, and tokens that represent real assets such as property or bonds.",
+    "New entries on the ledger are confirmed by the network rather than by a bank, so there is no central record keeper. Most cryptocurrencies pay no interest or dividends, so their price rests only on what the next buyer will pay.",
+    "Example: under rules India introduced in 2022, gains on virtual digital assets are taxed at a flat 30% plus cess. Buy ₹1,00,000 of a coin and sell it for ₹1,50,000: the ₹50,000 gain owes ₹15,000 before cess. A 1% TDS of ₹1,500 is cut on the sale and can be adjusted against that tax.",
+    "Nuance: losses on one coin can't be set off against gains on another under these rules, and prices can swing 50% or more in a year. Since there are no cash flows, the valuation tools used for shares and bonds don't apply.",
+    "Takeaway: treat digital assets as a small, high-risk bet, and know the tax rules before you trade."
+   ],
+   "long": 1,
+   "art": "web",
+   "b": 7
+  },
+  {
+   "id": "fin-111",
+   "d": "2026-12-08",
+   "t": "finance",
+   "h": "The investment policy statement: a plan before picking funds",
+   "by": "CFA Level 1 · Portfolio management",
+   "l": "Objectives and constraints written down first.",
+   "m": [
+    "An investment policy statement (IPS) is a written plan agreed between an investor and an adviser. It sets out what the money is for, how much risk is acceptable and what limits apply, before a single fund is chosen.",
+    "It has two parts. Objectives cover return and risk, and risk tolerance splits into ability (income, wealth, time) and willingness (temperament). Constraints are often remembered as liquidity, time horizon, taxes, legal rules and unique circumstances.",
+    "Example: Priya, 30, has ₹20 lakh. She needs ₹5 lakh next year for her wedding, so that part goes into an FD or liquid fund. She wants the other ₹15 lakh to reach ₹1 crore in 20 years, which needs about 9.95% a year, so that part leans towards equity.",
+    "Nuance: when ability and willingness disagree, the adviser usually follows the lower of the two. A wealthy client who panics in every dip should not be given an aggressive portfolio.",
+    "Takeaway: write down goals and limits first; the portfolio follows the IPS, not the other way round."
+   ],
+   "long": 1,
+   "art": "book",
+   "b": 7
+  },
+  {
+   "id": "fin-112",
+   "d": "2026-12-08",
+   "t": "finance",
+   "h": "Risk aversion and utility: scoring a fund for you",
+   "by": "CFA Level 1 · Portfolio management",
+   "l": "One formula trades off return against risk.",
+   "m": [
+    "Investors don't just want high returns; they dislike uncertainty. Utility theory gives each choice a score that adds return and subtracts a penalty for risk, scaled by how risk-averse the person is.",
+    "A common form is U = E(r) − ½ × A × σ², with return and standard deviation as decimals. A is the risk-aversion coefficient: a higher A means risk hurts more. The investor picks the option with the highest U.",
+    "Example: an equity fund offers 12% with σ of 20%; a bank FD gives 7% with no risk. With A = 4, the fund scores 0.12 − ½ × 4 × 0.04 = 0.04, below the FD's 0.07, so the FD wins. With A = 1, the fund scores 0.10 and beats the FD.",
+    "Nuance: a risk-free asset's utility is just its return, whatever A is. Also remember to square σ in decimals (0.20² = 0.04), not as 20² = 400.",
+    "Takeaway: the best investment depends on who holds it; the same fund can be right for one person and wrong for another."
+   ],
+   "long": 1,
+   "art": "bow",
+   "b": 7
+  },
+  {
+   "id": "fin-113",
+   "d": "2026-12-08",
+   "t": "finance",
+   "h": "Two-asset portfolio risk: the formula behind diversification",
+   "by": "CFA Level 1 · Portfolio management",
+   "l": "Mixed risk is lower than the average risk.",
+   "m": [
+    "A portfolio's return is simply the weighted average of its assets' returns. Its risk isn't, because the assets don't always move together. The formula captures how much their swings cancel out.",
+    "Variance = w₁²σ₁² + w₂²σ₂² + 2w₁w₂ρσ₁σ₂, where w is weight, σ is standard deviation and ρ is the correlation. Whenever ρ is below +1, portfolio risk is less than the weighted average of the two risks.",
+    "Example: put 60% in a Nifty fund (σ 20%) and 40% in a bond fund (σ 8%), with ρ = 0.2. Variance = 0.0144 + 0.001024 + 0.001536 = 0.01696, so σ is about 13.0%. The simple weighted average would have been 15.2%.",
+    "Nuance: correlations aren't fixed. In a crisis, many risky assets fall together and correlations jump, so the benefit shrinks just when it's needed most.",
+    "Takeaway: adding a low-correlation asset cuts risk by more than its weight suggests."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
+  },
+  {
+   "id": "fin-114",
+   "d": "2026-12-08",
+   "t": "finance",
+   "h": "The capital allocation line and the Sharpe ratio",
+   "by": "CFA Level 1 · Portfolio management",
+   "l": "Mix a risky portfolio with a risk-free asset in a straight line.",
+   "m": [
+    "If you combine a risky portfolio with a risk-free asset like a treasury bill, every possible mix lies on a straight line called the capital allocation line (CAL). Its slope is the Sharpe ratio: extra return per unit of risk.",
+    "Sharpe ratio = (portfolio return − risk-free rate) ÷ standard deviation. The best risky portfolio is the one giving the steepest CAL; each investor then chooses how far along that line to go based on risk appetite.",
+    "Example: T-bills pay 7% and a risky portfolio offers 13% with σ of 18%. Sharpe = 6 ÷ 18 = 0.33. Put half in each and you expect 10% with σ of 9%, and the Sharpe ratio stays 0.33, because you are just sliding along the same line.",
+    "Nuance: borrowing to go beyond 100% in the risky portfolio usually costs more than the T-bill rate, so the line bends flatter past that point.",
+    "Takeaway: choose the risky portfolio with the best Sharpe ratio, then set your risk level with the risk-free mix."
+   ],
+   "long": 1,
+   "art": "steps",
+   "b": 7
+  },
+  {
+   "id": "fin-115",
+   "d": "2026-12-08",
+   "t": "finance",
+   "h": "Systematic vs unsystematic risk: only one gets paid",
+   "by": "CFA Level 1 · Portfolio management",
+   "l": "Diversifiable risk earns no reward.",
+   "m": [
+    "Total risk has two parts. Systematic risk comes from the whole market: interest rates, recessions, elections. Unsystematic risk is specific to one company: a factory fire, a lost contract, a bad CEO.",
+    "Unsystematic risk can be diversified away cheaply by holding many stocks, so markets don't reward you for carrying it. Systematic risk can't be diversified, so it earns a premium. Beta measures how much systematic risk a stock carries.",
+    "Example: a stock has σ of 30% and beta of 1.2, and the market's σ is 18%. Systematic σ = 1.2 × 18% = 21.6%, a variance of 0.0467. Total variance is 0.09, leaving 0.0433 as company-specific, a σ of about 20.8%. Only around 52% of the variance is market-driven.",
+    "Nuance: the parts add up in variances, not in standard deviations. 21.6% plus 20.8% doesn't equal 30%.",
+    "Takeaway: a concentrated portfolio takes risk that nobody pays you for."
+   ],
+   "long": 1,
+   "art": "wave",
+   "b": 7
+  },
+  {
+   "id": "fin-116",
+   "d": "2026-12-08",
+   "t": "finance",
+   "h": "CAPM and the security market line",
+   "by": "CFA Level 1 · Portfolio management",
+   "l": "Required return rises in a straight line with beta.",
+   "m": [
+    "The capital asset pricing model (CAPM) says the return investors should demand from an asset depends only on its systematic risk, measured by beta. Plotting required return against beta gives the security market line (SML).",
+    "Required return = risk-free rate + beta × (market return − risk-free rate). The bracket is the market risk premium. A stock with beta 1 should earn the market return; beta above 1 should earn more.",
+    "Example: the risk-free rate is 7%, the market is expected to return 12%, and a stock's beta is 1.3. Required return = 7% + 1.3 × 5% = 13.5%. If your own forecast for the stock is 15%, it plots above the SML and looks undervalued.",
+    "Nuance: the SML uses beta, while the capital market line uses total standard deviation. The SML works for single stocks; the CML only for efficient portfolios.",
+    "Takeaway: CAPM sets the hurdle; an asset is worth buying if its expected return clears the line."
+   ],
+   "long": 1,
+   "art": "keys",
+   "b": 7
+  },
+  {
+   "id": "fin-117",
+   "d": "2026-12-08",
+   "t": "finance",
+   "h": "Treynor, Jensen's alpha and M²: grading a fund manager",
+   "by": "CFA Level 1 · Portfolio management",
+   "l": "Three ways to ask whether returns beat the risk taken.",
+   "m": [
+    "Raw returns don't show skill, because a manager can earn more just by taking more risk. Risk-adjusted measures fix that. The Sharpe ratio uses total risk; Treynor, Jensen's alpha and M² add other angles.",
+    "Treynor = excess return ÷ beta. Jensen's alpha = actual return − CAPM required return. M² rescales the fund to the market's risk: risk-free rate + Sharpe ratio × market σ, and compares that with the market's return.",
+    "Example: a fund returns 15% with σ 20% and beta 1.1; the market returns 12% with σ 16%; risk-free is 7%. Treynor = 8 ÷ 1.1 = 7.27% vs the market's 5%. Alpha = 15% − (7% + 1.1 × 5%) = 2.5%. Sharpe is 0.40, so M² = 7% + 0.40 × 16% = 13.4%, beating the market by 1.4%.",
+    "Nuance: Treynor and alpha only count market risk, so they suit a fund that is one part of a diversified portfolio. For someone's only fund, Sharpe and M² are fairer because they count total risk.",
+    "Takeaway: judge a manager by return per unit of risk, not by the headline return."
+   ],
+   "long": 1,
+   "art": "cup",
+   "b": 7
+  },
+  {
+   "id": "fin-118",
+   "d": "2026-12-08",
+   "t": "finance",
+   "h": "Behavioural biases: why smart investors make poor choices",
+   "by": "CFA Level 1 · Portfolio management",
+   "l": "Cognitive slips can be corrected; emotional ones must be managed.",
+   "m": [
+    "Behavioural finance studies how real people depart from rational choices. Biases fall into two groups: cognitive errors, which are faulty reasoning, and emotional biases, which come from feelings and impulses.",
+    "Cognitive errors include anchoring, confirmation bias and mental accounting, and better information can often fix them. Emotional biases include loss aversion, overconfidence, status quo bias and the endowment effect. These are hard to fix, so advisers often adapt the plan around them.",
+    "Example: you own two stocks, each now worth ₹1,00,000. One is up ₹20,000 and the other down ₹20,000. Needing cash, you sell the winner to lock in a gain and keep the loser to avoid admitting the loss. This disposition effect means you pay tax on the gain and keep the weaker stock.",
+    "Nuance: knowing about a bias doesn't make you immune. Written rules, such as automatic SIPs and yearly rebalancing, work better than willpower.",
+    "Takeaway: build habits that take the emotional decision out of your hands."
+   ],
+   "long": 1,
+   "art": "bulb",
+   "b": 7
+  },
+  {
+   "id": "fin-119",
+   "d": "2026-12-08",
+   "t": "finance",
+   "h": "Value at Risk: how bad can a normal bad day get?",
+   "by": "CFA Level 1 · Portfolio management",
+   "l": "One number for the loss you shouldn't exceed most days.",
+   "m": [
+    "Value at Risk (VaR) is a risk management measure that states a loss amount, a probability and a time period. A 5% one-day VaR of ₹2 lakh means on 95% of days the loss should be less than ₹2 lakh.",
+    "Under the parametric method, assuming normal returns with an average near zero, VaR = z-score × daily standard deviation × portfolio value. For 5% in one tail, z is 1.645; for 1%, it's 2.33.",
+    "Example: a ₹1 crore portfolio has a daily σ of 1.2%. 5% one-day VaR = 1.645 × 1.2% = 1.974%, or about ₹1,97,400. On roughly 1 day in 20, the loss should be bigger than that.",
+    "Nuance: VaR says nothing about how big losses get beyond the cutoff, and real returns have fatter tails than the normal curve. Conditional VaR, the average loss on those worst days, fills that gap.",
+    "Takeaway: VaR is a threshold, not a worst case; check the tail too."
+   ],
+   "long": 1,
+   "art": "well",
+   "b": 7
+  },
+  {
+   "id": "fin-120",
+   "d": "2026-12-08",
+   "t": "finance",
+   "h": "Technical analysis: reading moving averages",
+   "by": "CFA Level 1 · Portfolio management",
+   "l": "Charts of past prices used to judge trends.",
+   "m": [
+    "Technical analysis studies price and volume charts rather than earnings or balance sheets. Its idea is that crowd psychology repeats, so trends and patterns in prices can hint at what comes next.",
+    "A simple moving average (SMA) is the average closing price over the last N days, rolled forward each day. A price above its moving average suggests an uptrend. A short average crossing above a long one, like 50-day over 200-day, is called a golden cross.",
+    "Example: a stock closes at ₹100, ₹102, ₹104, ₹103 and ₹106. Its 5-day SMA is ₹103. Next day it closes at ₹108; the ₹100 drops out and the new SMA is ₹104.6, so the average is rising with the price.",
+    "Nuance: moving averages lag because they're built from past prices, so signals come late. If markets are even weak-form efficient, past prices alone shouldn't give a lasting edge.",
+    "Takeaway: moving averages describe a trend clearly but predict it poorly; use them as a tool, not a crystal ball."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
   }
  ]
 }
