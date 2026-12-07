@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "posts": [
   {
    "t": "founders",
@@ -688,44 +688,6 @@
    "vlen": "1 hr",
    "vsrc": "YouTube",
    "long": 1
-  },
-  {
-   "t": "football",
-   "h": "Matchweek 12 so far: Brentford hit four at Old Trafford",
-   "by": "Premier League · 27–28 Nov",
-   "l": "Forest 3-2 Chelsea · Leeds 3-0 Coventry · Man United 0-4 Brentford · Ipswich 2-2 Aston Villa.",
-   "m": [
-    "Morgan Gibbs-White scored twice, one a penalty, as Forest edged Chelsea on Friday night.",
-    "Brentford spoiled Mauricio Pochettino's first home game in charge of United.",
-    "Still to come today: Everton v Liverpool, Brighton v Newcastle, Palace v Hull, Sunderland v Spurs, Fulham v Bournemouth, then Arsenal v City."
-   ],
-   "u": "https://www.nbcsports.com/soccer/news/premier-league-schedule-for-2026-27-season-released",
-   "b": 8,
-   "d": "2026-11-29",
-   "id": "2026-11-29-041"
-  },
-  {
-   "t": "football",
-   "h": "Leeds win at Stamford Bridge for the first time since 1999",
-   "by": "Premier League · Matchweek 11",
-   "l": "Leeds thrashed Chelsea 4-1 — their first away win against the Blues since December 1999, and their first four-goal haul there since 1970.",
-   "m": [
-    "Elsewhere in Matchweek 11: Hull scored twice in stoppage time to beat Brighton 2-0, Liverpool beat Manchester United 4-0, and Bournemouth made it five league wins in a row."
-   ],
-   "u": "https://gulfnews.com/sport/by-the-numbers-the-best-stats-from-match-week-11-in-the-epl-1.500757892",
-   "b": 8,
-   "d": "2026-11-29",
-   "id": "2026-11-29-042"
-  },
-  {
-   "t": "football",
-   "h": "An 18-year-old stars on his first Premier League start",
-   "by": "Premier League · Matchweek 11",
-   "l": "Luca Williams-Barnett shone for Tottenham in a 2-0 win over Ipswich, on the same weekend Brentford beat Everton 4-0 to climb to sixth.",
-   "u": "https://www.hospitalitycentre.co.uk/premier-league-2026-27-gw11-review/",
-   "b": 6,
-   "d": "2026-11-29",
-   "id": "2026-11-29-043"
   },
   {
    "t": "philosophy",
@@ -5493,6 +5455,183 @@
    "long": 1,
    "art": "well",
    "b": 7
+  },
+  {
+   "t": "football",
+   "art": "pitch",
+   "h": "Calvert-Lewin heads a stoppage-time winner as Leeds climb to fifth",
+   "by": "Premier League · Leeds 2–1 Ipswich · 5 Dec 2026",
+   "l": "Two misses from close range, then the header that mattered: Dominic Calvert-Lewin scored early and late at Elland Road.",
+   "m": [
+    "Leeds started fast on Saturday. In the fourth minute Ethan Ampadu launched a long throw, Nico Elvedi flicked it on, and Dominic Calvert-Lewin met it first time with his left foot. It looked like the start of a comfortable afternoon.",
+    "It wasn't. Leeds kept creating chances but never put the game away, and Calvert-Lewin himself fired over from close range twice, in the 53rd and 76th minutes. Ipswich hung in, and in the 68th minute Jack Clarke skipped past his marker on the left and cut the ball back for Florentino to equalise.",
+    "This was Leeds' third match in seven days, and legs were heavy. A draw would have been a fair excuse. Instead they kept pushing.",
+    "In the first minute of stoppage time, Lukas Nmecha swung a cross to the far post and Calvert-Lewin rose above everyone to head it in. Elland Road erupted.",
+    "The win lifted Leeds to fifth and stretched their unbeaten Premier League run at home to 11 games. Manager Daniel Farke said his side's only problem was not burying the game sooner, and called the winner outstanding and deserved.",
+    "The lesson: missing a chance is not the end of the story. The striker who misses twice and still attacks the next ball is the one who decides the game."
+   ],
+   "u": "https://www.skysports.com/football/leeds-united-vs-ipswich-town/report/559579",
+   "long": 1,
+   "b": 7,
+   "id": "2026-12-07-01",
+   "d": "2026-12-07"
+  },
+  {
+   "t": "comeback",
+   "art": "steps",
+   "h": "3–0 down at half-time, Aston Villa scored three in the last 11 minutes",
+   "by": "Premier League · Aston Villa 3–3 Crystal Palace · 5 Dec 2026",
+   "l": "Palace led 3–0 at the break. Villa never stopped attacking — and the equaliser came in the sixth minute of stoppage time.",
+   "m": [
+    "Crystal Palace were ruthless in the first half at Villa Park. Jean-Philippe Mateta scored in the 13th minute, Yéremy Pino added a second, and Mateta headed in Pino's cross just before the break. Villa even had a goal ruled out for offside. At half-time it was 3–0.",
+    "Most teams would have settled for limiting the damage. Villa dominated the second half instead. They kept knocking: shots from João Gomes and John McGinn, headers saved by the Palace goalkeeper. For a long time, nothing went in.",
+    "The turning point came late. Alysson scored in the 79th minute. Five minutes later Brian Madjo headed in Ibrahim Mbaye's cross. Suddenly 36,000 people believed.",
+    "Deep into stoppage time Mbaye curled in the equaliser. Three goals in about 16 minutes of football had turned a heavy defeat into a point.",
+    "The draw stretched Villa's unbeaten Premier League run to ten matches. Unbeaten runs are not only built on wins; they are built on refusing to lose games that look lost.",
+    "The lesson: the scoreboard at half-time is information, not a verdict. Keep doing the right things long enough and the goals often arrive all at once."
+   ],
+   "u": "https://www.espn.com/soccer/report/_/gameId/401879215",
+   "long": 1,
+   "b": 9,
+   "id": "2026-12-07-02",
+   "d": "2026-12-07"
+  },
+  {
+   "t": "onthisday",
+   "art": "circle",
+   "h": "7 December 1972: five hours after launch, Apollo 17 photographs the whole Earth",
+   "by": "On this day · Apollo 17 · 'The Blue Marble'",
+   "l": "About 18,000 miles out, the crew looked back and caught the entire planet lit by the Sun. It became NASA's most requested image.",
+   "m": [
+    "On 7 December 1972, Apollo 17 lifted off at night from Florida on what would be the last crewed mission to the Moon. On board were Eugene Cernan, Ronald Evans and Harrison Schmitt.",
+    "About five hours into the flight, roughly 18,000 miles from home, the crew looked back. Because they had launched at night, Africa was in full daylight below them, and with the December solstice near, Antarctica was lit too. For once, astronauts could see the whole round Earth illuminated.",
+    "Someone grabbed a 70 mm Hasselblad camera with an 80 mm lens and took the picture. NASA credits the whole crew; Schmitt believes he was the one holding the camera. NASA has also noted that it was the first time an Apollo path made it possible to photograph the south polar ice cap.",
+    "NASA released the image on 23 December 1972, and it ran on front pages over Christmas. It quickly became a symbol for the young environmental movement, and NASA calls it its most requested photo.",
+    "It was one frame among thousands taken on the mission, snapped on the way to somewhere else. That is part of its magic.",
+    "The lesson: sometimes the most important thing you see on a big journey is where you started. Look back once in a while — it shows you what you are working for."
+   ],
+   "u": "https://www.fox5ny.com/news/nasa-most-requested-photo-blue-marble-turns-50",
+   "long": 1,
+   "b": 8,
+   "id": "2026-12-07-03",
+   "d": "2026-12-07"
+  },
+  {
+   "t": "philosophy",
+   "art": "wave",
+   "h": "Demosthenes, the weak-voiced boy who trained himself into Greece's great orator",
+   "by": "Ancient Athens · Demosthenes (384–322 BC) · history and tradition",
+   "l": "Mocked for his speech, he practised underground for months. Tradition adds pebbles in his mouth and speeches shouted at the waves.",
+   "m": [
+    "Demosthenes grew up in Athens in the 4th century BC, a city where speaking well in the assembly and the courts was power. He was not a natural. Plutarch, writing centuries later, describes his early speaking as unclear and short of breath, and a rival mocked him with a nickname that may have meant 'stutterer'.",
+    "Historians still argue about what exactly his difficulty was. What is not in doubt is what he did about it. As a young man of about 20 he argued his own case in court to recover his family's inheritance, and he kept at it.",
+    "According to Plutarch, he built an underground study and practised his voice and gestures there for months at a time. He is said to have shaved half his head so he would be too embarrassed to go out, and so would stay and practise.",
+    "Then come the famous traditions: speaking with pebbles in his mouth to force clear pronunciation, and reciting while running along the seashore, raising his voice over the crashing waves. These are told as 'it is said' stories, so treat them as legend — but they capture the spirit of the man.",
+    "The outcome is history. Demosthenes became the most celebrated orator of ancient Greece; later masters of rhetoric such as Cicero and Quintilian held him up as a model.",
+    "The lesson: the skill you are worst at today can become your signature, if you build a place to practise and refuse to let embarrassment win."
+   ],
+   "u": "https://ubwp.buffalo.edu/history-of-cds/?p=413",
+   "long": 1,
+   "b": 9,
+   "id": "2026-12-07-04",
+   "d": "2026-12-07"
+  },
+  {
+   "t": "india",
+   "art": "keys",
+   "h": "Satyajit Ray pawned his wife's gold to finish his first film — it won at Cannes",
+   "by": "India · Satyajit Ray · Pather Panchali (1955)",
+   "l": "An advertising man with no film experience, shooting on weekends with borrowed money, made the film that put Indian cinema on the world map.",
+   "m": [
+    "In the early 1950s Satyajit Ray had a steady job as a designer at the advertising firm D. J. Keymer in Kolkata. He loved cinema, and he had one dream: to film Bibhutibhushan Bandyopadhyay's novel Pather Panchali, about a poor village family.",
+    "No producer would back an untested first-timer with a story about poverty, no stars and no songs. So Ray began in 1952 anyway, with his own money. He sold valuable books from his collection and pawned his wife Bijoya's gold to keep the camera running.",
+    "Money ran out again and again, and the shoot stretched on for years. The turning point came when the West Bengal government under Chief Minister Bidhan Chandra Roy stepped in with funds. In the final stretch Ray worked around 18 hours a day to finish.",
+    "Released in 1955, the film opened to a lukewarm response. Then word of mouth spread, and theatres across Kolkata and Bengal filled up. Prime Minister Nehru saw it and it went to Cannes, where it won an award as the 'Best Human Document'.",
+    "Ray went on to make dozens of films and became one of the most admired directors in the world. His son Sandip has called Pather Panchali the first truly modern Indian film.",
+    "The lesson: you don't need permission to start. Ray kept his day job, shot what he could afford, and let the finished work open the doors no one would open for him."
+   ],
+   "u": "https://www.theweek.in/theweek/cover/2022/05/15/the-story-behind-the-making-of-pather-panchali.html",
+   "long": 1,
+   "b": 9,
+   "id": "2026-12-07-05",
+   "d": "2026-12-07"
+  },
+  {
+   "t": "ancient",
+   "q": 1,
+   "art": "scroll",
+   "h": "Whatever you set out to achieve, you will achieve just as you planned — if you hold firm in the doing.",
+   "orig": "எண்ணிய எண்ணியாங்கு எய்துப எண்ணியார் திண்ணியர் ஆகப் பெறின் (eṇṇiya eṇṇiyāṅku eytupa eṇṇiyār / tiṇṇiyar ākap peṟiṉ) — Thirukkural 666",
+   "by": "Thirukkural 666 · chapter 'Firmness in Action' (own rendering)",
+   "l": "Valluvar's point: planning is the easy part. Steadiness while doing the work is what turns a plan into a result.",
+   "u": "https://agaram-thirukkural.blogspot.com/2009/04/0666.html",
+   "b": 9,
+   "id": "2026-12-07-06",
+   "d": "2026-12-07"
+  },
+  {
+   "t": "founders",
+   "art": "chat",
+   "h": "Stewart Butterfield's game failed twice — both times the side project became the company",
+   "by": "Founders · Stewart Butterfield · Flickr and Slack",
+   "l": "Glitch raised over $15 million and shut down. The chat tool his team built for themselves became Slack.",
+   "m": [
+    "Stewart Butterfield first tried to build an online game called Game Neverending. It didn't work, but a photo-sharing feature inside it did. That feature became Flickr, which Yahoo bought in 2005.",
+    "In 2009 he tried games again. With three co-founders he started Tiny Speck in Vancouver and built Glitch, a gentle, non-combat browser game. Investors believed: the company raised more than $15 million and hired over 40 people. Glitch opened to the public in September 2011.",
+    "It struggled. The game was complex, slow and tied to Flash, with no real path to phones. About 18 months after its last big funding round, Butterfield confirmed in November 2012 that Glitch would close.",
+    "How he handled the failure matters. There was money left for proper severance for the remaining staff, and he offered to return the leftover cash to investors — unless they wanted to back his next idea.",
+    "The next idea was already in the building. While making Glitch, the engineers had built an internal messaging tool to talk to each other. Between late 2012 and early 2013 they turned it into a product, and Slack launched publicly at the end of 2013. In under two years it had 60,000 daily users, and it later grew to millions.",
+    "The lesson: when a big bet fails, look at the tools you built to get the work done. Sometimes the thing you made for yourselves is the thing the world needs."
+   ],
+   "u": "https://techcrunch.com/2019/05/30/the-slack-origin-story",
+   "long": 1,
+   "b": 8,
+   "id": "2026-12-07-07",
+   "d": "2026-12-07"
+  },
+  {
+   "t": "stories",
+   "art": "book",
+   "h": "Blinded at three, Louis Braille gave the blind a way to read — at 15",
+   "by": "Stories · Louis Braille (1809–1852)",
+   "l": "An accident in his father's workshop took his sight. A soldier's code for night messages gave him an idea he spent three years perfecting.",
+   "m": [
+    "Louis Braille was born in 1809 in Coupvray, a village near Paris, where his father made harnesses. At three, playing in the workshop, he hurt his eye with a sharp awl. Infection spread to the other eye, and he lost his sight completely.",
+    "In 1819, aged 10, he became the youngest student at the Royal Institute for Blind Youth in Paris. Books for blind students there were huge and slow, with raised letters you traced one by one.",
+    "In 1821 a retired army captain, Charles Barbier, visited with a system of raised dots called 'night writing', designed so soldiers could read silently in the dark. It was clever but clumsy: too big, and based on sounds rather than letters.",
+    "Braille, still a boy, saw what it could become. For about three years he worked on it, cutting the grid down to six dots so a single fingertip could feel each letter at once. In the autumn of 1824, at 15, he presented his system.",
+    "The world was slow to catch up. The school's headmaster taught it and urged national adoption, but it was not adopted outside the Institute during Braille's life; he died of tuberculosis at 43. Long after, a uniform braille code was agreed across the English-speaking world, and his six dots are now used everywhere.",
+    "The lesson: you don't have to invent from nothing. Braille took someone else's rough idea, saw what his own experience made obvious, and kept refining until it worked."
+   ],
+   "u": "https://www.history.com/articles/louis-braille-reading-writing-system-blind",
+   "long": 1,
+   "b": 10,
+   "id": "2026-12-07-08",
+   "d": "2026-12-07"
+  },
+  {
+   "t": "quotes",
+   "q": 1,
+   "art": "mountain",
+   "h": "What stands in the way of the work becomes the way.",
+   "by": "Marcus Aurelius · Meditations 5.20 (own rendering)",
+   "l": "The obstacle isn't a detour from the path — very often it is the path.",
+   "m": [],
+   "b": 9,
+   "id": "2026-12-07-10",
+   "d": "2026-12-07"
+  },
+  {
+   "t": "proverbs",
+   "q": 1,
+   "art": "mountain",
+   "h": "Even dust, piled up, becomes a mountain.",
+   "by": "Japanese proverb · 塵も積もれば山となる",
+   "l": "Small, daily, unglamorous effort adds up to something you can stand on.",
+   "m": [],
+   "b": 8,
+   "id": "2026-12-07-11",
+   "d": "2026-12-07"
   }
  ]
 }
