@@ -6020,6 +6020,222 @@
    "b": 9,
    "id": "2026-12-08-11",
    "d": "2026-12-08"
+  },
+  {
+   "id": "fin-121",
+   "d": "2026-12-09",
+   "t": "finance",
+   "h": "DB vs DC pensions: who carries the risk?",
+   "by": "CFA Level 1 · Portfolio management",
+   "l": "Two retirement promises, two very different risk owners.",
+   "m": [
+    "Pension plans come in two shapes. In a defined benefit (DB) plan the employer promises a set income in retirement. In a defined contribution (DC) plan only the contributions are fixed; what you get depends on how the money grows.",
+    "In a DB plan the employer must invest enough to keep its promise, so it carries the investment risk. In a DC plan, like India's NPS, the employee chooses the investments and lives with the result.",
+    "Example: a DB formula pays 1.5% × 30 years × final salary of ₹1,00,000 a month, which is ₹45,000 a month for life. In a DC plan, putting in ₹5,000 a month for 30 years at 8% a year builds a pot of about ₹74.5 lakh, but a weaker 6% would leave far less.",
+    "Nuance: DB plans also face longevity risk, because retirees living longer means paying out for longer. DC members face that risk personally: the pot can run out.",
+    "Takeaway: in DB the employer worries about returns; in DC, you do."
+   ],
+   "long": 1,
+   "art": "steps",
+   "b": 7
+  },
+  {
+   "id": "fin-122",
+   "d": "2026-12-09",
+   "t": "finance",
+   "h": "Mutual funds and ETFs: NAV and the cost of fees",
+   "by": "CFA Level 1 · Portfolio management",
+   "l": "How pooled funds are priced, and why a small fee grows large.",
+   "m": [
+    "A mutual fund pools money from many investors and buys a portfolio for them. Each unit's value is its net asset value (NAV): assets minus liabilities, divided by units outstanding. An ETF is a similar basket that trades on the stock exchange all day.",
+    "Mutual fund units are bought and sold at the day's closing NAV. ETF units trade at market prices close to NAV. Both charge an annual expense ratio, taken quietly out of the fund's assets.",
+    "Example: a fund holds ₹105 crore of assets, owes ₹5 crore and has 10 crore units, so NAV is ₹10. Now invest ₹10 lakh for 20 years at 12% before costs. At a 1.5% expense ratio it grows to about ₹73.7 lakh; at 0.2% it reaches about ₹93.1 lakh, roughly ₹19 lakh more.",
+    "Nuance: NAV going up or down doesn't make a fund cheap or expensive. A ₹10 NAV fund isn't a bargain compared with a ₹500 NAV fund; only returns and costs matter.",
+    "Takeaway: judge funds by what they hold and what they charge, not by the NAV number."
+   ],
+   "long": 1,
+   "art": "cup",
+   "b": 7
+  },
+  {
+   "id": "fin-123",
+   "d": "2026-12-09",
+   "t": "finance",
+   "h": "Ability vs willingness to take risk",
+   "by": "CFA Level 1 · Portfolio management",
+   "l": "What you can afford to lose isn't the same as what you'd stomach.",
+   "m": [
+    "Risk tolerance has two parts. Ability to take risk is about facts: income, savings, time horizon and needs. Willingness to take risk is about attitude: how calm you stay when the portfolio falls.",
+    "An adviser looks at both. If they agree, the answer is easy. If they clash, the usual rule is to lean towards the lower of the two, and to talk the client through why.",
+    "Example: a 28-year-old earning ₹1.2 lakh a month with ₹10 lakh saved and no loans has a high ability to take risk. But if a ₹1 lakh fall in her portfolio would keep her awake and push her to sell, her willingness is low, and a 90% equity plan would likely fail in practice.",
+    "Nuance: willingness can be changed by education, ability usually can't. A retiree who loves risk but needs the money next year still has low ability.",
+    "Takeaway: the right risk level is one the client can afford and can live with."
+   ],
+   "long": 1,
+   "art": "bow",
+   "b": 7
+  },
+  {
+   "id": "fin-124",
+   "d": "2026-12-09",
+   "t": "finance",
+   "h": "Rebalancing: bringing your mix back to target",
+   "by": "CFA Level 1 · Portfolio management",
+   "l": "Markets drift your portfolio; rebalancing steers it back.",
+   "m": [
+    "Strategic asset allocation is the long-term mix you choose, such as 60% equity and 40% debt. As markets move, the actual mix drifts away from that target.",
+    "Rebalancing means selling some of what has grown and buying what has lagged, to return to the target. Many investors do it on a calendar, or when a weight moves outside a band like ±5%.",
+    "Example: you start with ₹6 lakh in equity and ₹4 lakh in debt. Equity rises 30% to ₹7.8 lakh and debt 5% to ₹4.2 lakh. The total is ₹12 lakh and equity is now 65%. To get back to 60%, sell ₹60,000 of equity and buy ₹60,000 of debt.",
+    "Nuance: rebalancing has costs, such as taxes and exit loads, so very frequent rebalancing can hurt. Tactical asset allocation is different: it's a deliberate short-term tilt away from target, not a reset.",
+    "Takeaway: rebalancing keeps your risk where you chose it, and quietly makes you sell high and buy low."
+   ],
+   "long": 1,
+   "art": "web",
+   "b": 7
+  },
+  {
+   "id": "fin-125",
+   "d": "2026-12-09",
+   "t": "finance",
+   "h": "Tracking error: how far a fund strays from its index",
+   "by": "CFA Level 1 · Portfolio management",
+   "l": "Measuring how differently an active fund behaves.",
+   "m": [
+    "Active return is the fund's return minus its benchmark's return. Tracking error is the standard deviation of those active returns. It shows how far, and how unevenly, a fund departs from its index.",
+    "An index fund aims for tracking error near zero. An active fund needs some tracking error, since it can only beat the index by holding something different. Dividing average active return by tracking error gives the information ratio: reward per unit of straying.",
+    "Example: over four years a fund beats the Nifty by +2%, -1%, +3% and -2%. Average active return is 0.5%. The sample standard deviation is about 2.38%, so tracking error is 2.38% and the information ratio is about 0.21.",
+    "Nuance: high tracking error isn't bad on its own; it's just risk. What matters is whether the extra return justifies it. A 'closet indexer' charges active fees with tiny tracking error.",
+    "Takeaway: tracking error measures how active a manager really is; the information ratio says whether it paid off."
+   ],
+   "long": 1,
+   "art": "wave",
+   "b": 7
+  },
+  {
+   "id": "fin-126",
+   "d": "2026-12-09",
+   "t": "finance",
+   "h": "Expected shortfall and stress tests: beyond VaR",
+   "by": "CFA Level 1 · Portfolio management",
+   "l": "VaR gives the line; these tell you what's past it.",
+   "m": [
+    "Value at Risk says how much you might lose on a bad day at a set confidence level, but says nothing about how bad the worst days get. Expected shortfall (also called conditional VaR) is the average loss on the days worse than VaR.",
+    "Stress tests and scenario analysis go further. They ask what would happen to the portfolio in a specific shock, real or imagined, such as a 2008-style crash or a sudden 2% jump in interest rates.",
+    "Example: in 100 days of history, the five worst daily losses on a ₹10 lakh portfolio were 4%, 3.5%, 3%, 2.8% and 2.7%. The 5% VaR is about 2.7%, or ₹27,000. The expected shortfall is the average of those five, 3.2%, or ₹32,000.",
+    "Nuance: both rely on the past or on chosen scenarios, so they can miss shocks nobody imagined. Risk managers use several measures together rather than trusting one number.",
+    "Takeaway: VaR tells you where bad days start; expected shortfall tells you how bad they tend to be."
+   ],
+   "long": 1,
+   "art": "well",
+   "b": 7
+  },
+  {
+   "id": "fin-127",
+   "d": "2026-12-09",
+   "t": "finance",
+   "h": "Fintech in investing: robo-advisers and big data",
+   "by": "CFA Level 1 · Portfolio management",
+   "l": "Software now does some of what advisers and analysts did.",
+   "m": [
+    "Fintech means technology that changes how financial services work. In investing it includes robo-advisers, algorithmic trading, and analysis of big data such as satellite images, card spends or social media.",
+    "A robo-adviser asks questions about your goals and risk, then builds and rebalances a low-cost portfolio automatically. Algorithmic trading uses rules in software to split and place orders quickly. Big data and machine learning look for patterns too large for humans to sift.",
+    "Example: ₹10 lakh grows at 10% a year before fees for 20 years. With a 1% annual advisory fee it ends near ₹56.0 lakh; with a 0.3% robo fee it ends near ₹63.7 lakh, about ₹7.7 lakh more.",
+    "Nuance: robo advice is only as good as the questions it asks, and it can't talk a panicking client out of selling the way a person might. Machine learning models can also find patterns that are pure noise.",
+    "Takeaway: fintech cuts costs and widens access, but judgement still matters."
+   ],
+   "long": 1,
+   "art": "bulb",
+   "b": 7
+  },
+  {
+   "id": "fin-128",
+   "d": "2026-12-09",
+   "t": "finance",
+   "h": "RSI: is a stock overbought or oversold?",
+   "by": "CFA Level 1 · Portfolio management",
+   "l": "A momentum gauge that runs from 0 to 100.",
+   "m": [
+    "The relative strength index (RSI) is a technical indicator that compares the size of recent gains with recent losses. It's usually calculated over 14 days and ranges from 0 to 100.",
+    "First find RS, the average gain on up days divided by the average loss on down days. Then RSI = 100 − 100 ÷ (1 + RS). Readings above 70 are often called overbought; below 30, oversold.",
+    "Example: over the last 14 days a stock's average gain on up days was ₹3 and its average loss on down days was ₹1. RS is 3, so RSI = 100 − 100 ÷ 4 = 75. Many chartists would say the stock has run up fast and may cool off.",
+    "Nuance: in a strong trend a stock can stay above 70 for weeks, so 'overbought' isn't a sell signal by itself. Like all technical tools, RSI looks only at past prices.",
+    "Takeaway: RSI measures how hard a stock has been pushed, not where it must go next."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
+  },
+  {
+   "id": "fin-129",
+   "d": "2026-12-09",
+   "t": "finance",
+   "h": "Gifts and independence: when a thank-you becomes a bribe",
+   "by": "CFA Level 1 · Ethical and professional standards",
+   "l": "Who offers the gift matters as much as its size.",
+   "m": [
+    "Standard I(B), Independence and Objectivity, says members must not offer, solicit or accept any gift or benefit that could reasonably be expected to compromise their own or someone else's judgement.",
+    "The test is who gives it and why. A gift from a client for past good work is generally fine if you disclose it to your employer. A gift from a company you research or a broker seeking business is riskier, because it can sway future advice. Modest, customary items like a working lunch are usually acceptable.",
+    "Example: a client sends a ₹20,000 hamper after a strong year; you tell your firm and keep it. A listed company you cover offers a ₹1.5 lakh all-paid trip to Goa for its 'analyst meet'. You should decline, or attend with your firm paying the travel.",
+    "Nuance: pressure counts too. Changing a rating because the company's managers or your own sales team are unhappy breaks the same standard.",
+    "Takeaway: if a benefit could tilt your opinion, it's too big; disclose or decline."
+   ],
+   "long": 1,
+   "art": "keys",
+   "b": 7
+  },
+  {
+   "id": "fin-130",
+   "d": "2026-12-09",
+   "t": "finance",
+   "h": "Misrepresentation: no false promises, no borrowed work",
+   "by": "CFA Level 1 · Ethical and professional standards",
+   "l": "Say only what's true, and credit what isn't yours.",
+   "m": [
+    "Standard I(C), Misrepresentation, bars knowingly making false or misleading statements about investments, performance, services or your qualifications. It also covers plagiarism: using others' work as your own.",
+    "Common breaches include guaranteeing returns on risky assets, leaving out facts that would change the picture, and copying research or charts without credit. Quoting widely recognised data, like RBI or NSE figures, is fine when the source is named.",
+    "Example: an adviser tells a client an equity fund 'guarantees 15% a year', so ₹1 lakh will be ₹1.15 lakh. The fund falls and it's worth ₹88,000. That's a misrepresentation. Saying a bank FD pays a fixed 7% is fine, because the rate really is contracted.",
+    "Nuance: misrepresentation can be silent. Showing only your three best years, or a past return without saying it was a back-test, can mislead as much as a false claim.",
+    "Takeaway: be accurate, complete and credit your sources."
+   ],
+   "long": 1,
+   "art": "scroll",
+   "b": 7
+  },
+  {
+   "id": "fin-131",
+   "d": "2026-12-09",
+   "t": "finance",
+   "h": "Market manipulation: pump and dump",
+   "by": "CFA Level 1 · Ethical and professional standards",
+   "l": "Moving prices with tricks or false talk is off-limits.",
+   "m": [
+    "Standard II(B), Market Manipulation, forbids practices that distort prices or inflate trading volume to mislead other market participants.",
+    "There are two main kinds. Information-based manipulation spreads false or misleading news or rumours. Transaction-based manipulation uses trades to create a false picture, such as buying and selling between related accounts to fake volume, or cornering a stock's supply.",
+    "Example: a group buys 1 lakh shares of a tiny company at ₹20, then floods Telegram and YouTube with 'multibagger' tips. Followers pile in, the price hits ₹35 and the group sells, pocketing ₹15 lakh while latecomers are left holding the loss. SEBI has taken action against schemes like this.",
+    "Nuance: legitimate trading that moves prices isn't manipulation. Intent to mislead is what crosses the line.",
+    "Takeaway: buying and selling is fine; doing it to trick others is not."
+   ],
+   "long": 1,
+   "art": "bow",
+   "b": 7
+  },
+  {
+   "id": "fin-132",
+   "d": "2026-12-09",
+   "t": "finance",
+   "h": "Fair dealing: every client gets a fair share",
+   "by": "CFA Level 1 · Ethical and professional standards",
+   "l": "No favourites when distributing advice or hot issues.",
+   "m": [
+    "Standard III(B), Fair Dealing, requires treating all clients fairly when giving investment advice, changing recommendations, or taking investment action.",
+    "Fair doesn't mean identical: firms can offer different service levels if all clients know about them and can choose. But no client may get early access to a new recommendation, and scarce allocations like oversubscribed IPOs should be shared pro rata, not handed to favourites or family.",
+    "Example: your firm receives 10,000 shares of a hot IPO, while suitable client orders total 40,000. Each client should get 25% of what they asked for, so a client who ordered 8,000 gets 2,000. Giving all 10,000 to your three biggest clients would break the standard.",
+    "Nuance: when a rating changes, all clients who hold that stock should be told at roughly the same time. Calling only top clients first gives them an unfair head start.",
+    "Takeaway: share news and opportunities so no client is quietly put ahead of another."
+   ],
+   "long": 1,
+   "art": "steps",
+   "b": 7
   }
  ]
 }
