@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "posts": [
   {
    "t": "founders",
@@ -1494,22 +1494,6 @@
    "id": "2026-11-29-n16",
    "d": "2026-11-29",
    "b": 8
-  },
-  {
-   "t": "football",
-   "art": "pitch",
-   "h": "Timber's late leveller keeps Arsenal six points clear",
-   "by": "Premier League · Sun 29 Nov · Arsenal 2-2 Man City",
-   "l": "City led twice at the Emirates, through Haaland and Enzo Fernández. Havertz headed Arsenal level, and Jurriën Timber bundled in a corner on 83 minutes to rescue a point.",
-   "m": [
-    "Timber's goal came after Donnarumma fumbled the corner, and it survived a long VAR check.",
-    "Arsenal stay top after 12 games on 29 points, six ahead of City, who move up to second.",
-    "Never out of it until the final whistle: twice behind, twice back."
-   ],
-   "u": "https://www.espn.com/soccer/report/_/gameId/401878753",
-   "b": 8,
-   "id": "2026-11-30-00",
-   "d": "2026-11-30"
   },
   {
    "t": "philosophy",
@@ -5848,6 +5832,194 @@
    "long": 1,
    "art": "chart",
    "b": 7
+  },
+  {
+   "t": "football",
+   "art": "pitch",
+   "h": "Nine players missing, a nervy derby away — and Sunderland still won at Newcastle",
+   "by": "Premier League · Newcastle 0–1 Sunderland · 6 Dec 2026",
+   "l": "A first-half penalty from Trai Hume and a brave goalkeeper kept the run going: Newcastle have now gone 12 derbies without beating Sunderland.",
+   "u": "https://www.skysports.com/football/newcastle-united-vs-sunderland/report/559581",
+   "m": [
+    "Sunderland travelled to St James' Park on Sunday as the side with every reason to be nervous. They are near the bottom of the table, their squad is young, and manager Régis Le Bris had nine players unavailable.",
+    "Newcastle, in front of more than 52,000 fans, had history to put right too. They hadn't beaten Sunderland in eleven meetings, and a home derby looked like the moment to end that.",
+    "The first half was tight until stoppage time. Amar Dedic, who had only come on after Tino Livramento got injured, pulled Wilson Isidor to the ground. Referee Paul Tierney went to the pitchside screen and kept his decision: penalty. Trai Hume stepped up and scored, even though goalkeeper Lukas Horníček got a hand to it.",
+    "Then things got worse for Newcastle. About 13 seconds after the restart, Dedic fouled Chemsdine Talbi, picked up a second yellow card and was sent off.",
+    "After the break Newcastle threw everything forward and won 16 corners. Sunderland's keeper Robin Roefs turned away a cheeky back-heel from Joe Willock early in the half, and in stoppage time he pushed out a hard shot from Lewis Hall to save the win.",
+    "Le Bris called it an important win for a team that needs points. For Newcastle, the winless run against their neighbours now stretches to 12 games.",
+    "The lesson: you don't need a full squad to win a big day. Stay organised, be ready when your one chance comes, and defend it together."
+   ],
+   "long": 1,
+   "b": 8,
+   "id": "2026-12-08-01",
+   "d": "2026-12-08"
+  },
+  {
+   "t": "philosophy",
+   "art": "pot",
+   "h": "Pandora's jar: when every trouble flew out, hope stayed",
+   "by": "Greek mythology · Hesiod, Works and Days (c. 700 BC)",
+   "l": "In the old story, the last thing left in the jar was hope. The Greeks argued for centuries about what that meant — and so can you.",
+   "u": "https://www.worldhistory.org/Pandora/",
+   "m": [
+    "This is a legend from the Greek poet Hesiod, written down around 2,700 years ago. It begins with Prometheus, who stole fire from the gods and gave it to people.",
+    "Zeus wanted to answer that theft. He had the smith-god Hephaestus shape a woman out of earth and water — Pandora, the first woman in the story — and the other gods each gave her a gift: Athena taught her crafts, Aphrodite gave her grace, and Hermes, the trickster, gave her a cunning mind.",
+    "She was sent to Epimetheus, Prometheus's brother, who had been warned never to accept a gift from the gods. He forgot the warning. Pandora also carried a large storage jar she had been told never to open. (It became a 'box' only in much later retellings.)",
+    "Curiosity won. She lifted the lid, and out flew the troubles of human life: sickness, toil, conflict and hardship. She pushed the lid back down quickly, but only one thing was still inside, caught under the rim: hope.",
+    "Readers have argued about that ending ever since. Some see hope as the one comfort people were allowed to keep. Others note the Greek word can also mean 'expectation', good or bad. Either way, the story puts hope right beside hardship, not far away from it.",
+    "The takeaway: troubles may be part of the deal of being human, but so is the thing that gets us up the next morning. When the lid has come off and it all feels like too much, check the bottom of the jar."
+   ],
+   "long": 1,
+   "b": 8,
+   "id": "2026-12-08-02",
+   "d": "2026-12-08"
+  },
+  {
+   "t": "india",
+   "art": "bulb",
+   "h": "A war trapped Homi Bhabha in India — so he built a world-class lab at home, starting in his aunt's bungalow",
+   "by": "India builders · Homi J. Bhabha (1909–1966) · TIFR",
+   "l": "He came home for a holiday in 1939 and couldn't go back to Cambridge. Instead of waiting, he started the Tata Institute of Fundamental Research.",
+   "u": "https://foundingfuel.com/article/the-birth-of-a-model-scientific-institute/",
+   "m": [
+    "Homi Jehangir Bhabha was born in Bombay in 1909 into a well-off family. He went to Cambridge, earned a PhD in 1935 on cosmic rays and particles, and was doing research in physics at one of the best places in the world.",
+    "In 1939 he came back to India for what was meant to be a short holiday. While he was here, the Second World War broke out, and going back to Cambridge was no longer practical.",
+    "He could have treated those years as lost. Instead he took a job at the Indian Institute of Science in Bangalore, working near C. V. Raman. He quickly felt the science around him was behind the times — and decided the answer was to build something new.",
+    "In March 1944 he wrote to the Sir Dorabji Tata Trust arguing that India needed a strong school of research in fundamental physics, one that could match the best anywhere. It took hard negotiation, but the Trust agreed.",
+    "The Tata Institute of Fundamental Research began in 1945 with very little: it started at IISc and then moved into a bungalow on Peddar Road in Bombay that belonged to his aunt. Early students remember the whole institute as a few rooms.",
+    "Bhabha kept building. TIFR moved to the Old Yacht Club and later to its own campus by the sea, which Nehru opened in 1962. The institute also built India's early computer, the TIFR Automatic Calculator, and Bhabha went on to lead India's atomic energy programme.",
+    "The lesson: sometimes the plan you made gets cancelled by events far bigger than you. Bhabha didn't wait for the old path to reopen — he built a better one where he was standing."
+   ],
+   "long": 1,
+   "b": 9,
+   "id": "2026-12-08-03",
+   "d": "2026-12-08"
+  },
+  {
+   "t": "ancient",
+   "q": 1,
+   "art": "sunrope",
+   "h": "The one who keeps walking finds honey and sweet figs. Look at the sun — it never tires of moving. So keep going, keep going.",
+   "orig": "चरन् वै मधु विन्दति चरन् स्वादुमुदुम्बरम् । सूर्यस्य पश्य श्रेमाणं यो न तन्द्रयते चरन् ॥ चरैवेति चरैवेति (caran vai madhu vindati caran svādum udumbaram / sūryasya paśya śremāṇaṃ yo na tandrayate caran — caraiveti caraiveti)",
+   "by": "Aitareya Brahmana 7.15 · the 'Charaiveti' verses (own rendering)",
+   "l": "In the story, Indra says this to young Rohita each time he wants to turn back. The refrain 'charaiveti' simply means: keep moving.",
+   "u": "https://amitray.com/?p=29369",
+   "b": 9,
+   "id": "2026-12-08-04",
+   "d": "2026-12-08"
+  },
+  {
+   "t": "onthisday",
+   "art": "rocket",
+   "h": "8 December 2010: a private company sends a capsule to orbit — and gets it back",
+   "by": "On this day · SpaceX Dragon · COTS Demo Flight 1",
+   "l": "Dragon circled Earth twice and splashed down in the Pacific. No private company had ever recovered a spacecraft from orbit before.",
+   "u": "https://www.collectspace.com/news/news-120810a.html",
+   "m": [
+    "On the morning of 8 December 2010, a Falcon 9 rocket lifted off from Cape Canaveral in Florida. It was only the second flight of that rocket, and it carried SpaceX's first Dragon capsule.",
+    "Until then, bringing a spacecraft back from orbit was something only national governments had done. SpaceX was a young company, and many people doubted that a private firm could pull it off.",
+    "Dragon reached an orbit about 300 km up and went around the Earth twice. Then it fired its thrusters, came back through the atmosphere, opened its parachutes and splashed into the Pacific Ocean about 500 miles off the California coast, a little over three hours after launch.",
+    "Recovery boats picked it up. Inside were thousands of mission patches, employee badges and ballast — not much cargo, but plenty of proof.",
+    "It was the first demonstration flight for NASA's programme to buy cargo services from private companies. Elon Musk said it showed that progress could return to the pace of the Apollo era for a tiny fraction of the cost.",
+    "Within two years Dragon was flying supplies to the International Space Station, and a later version carried astronauts.",
+    "The lesson: a 'first' rarely looks dramatic from the inside. It is one test flight, done properly, that turns 'that can't be done' into 'that's normal now'."
+   ],
+   "long": 1,
+   "b": 8,
+   "id": "2026-12-08-05",
+   "d": "2026-12-08"
+  },
+  {
+   "t": "founders",
+   "art": "cup",
+   "h": "Nintendo sold playing cards for 70 years — then a failed taxi firm and instant rice nearly sank it",
+   "by": "Founders · Nintendo · from hanafuda cards (1889) to the NES",
+   "l": "Hiroshi Yamauchi took over at 22, tried business after business, watched the share price crash — and then noticed an engineer's toy.",
+   "u": "https://www.historyskills.com/classroom/modern-history/nintendo-history/",
+   "m": [
+    "Nintendo began in Kyoto in September 1889, when Fusajiro Yamauchi started making hanafuda — Japanese playing cards with 48 hand-painted designs, one suit for each month of the year.",
+    "For decades, cards were the whole business. In 1949, after his grandfather Sekiryo Yamauchi had a stroke, the company passed to Hiroshi Yamauchi, who became president at just 22.",
+    "Yamauchi knew cards alone had a ceiling, so he tried to grow in other directions. He started a taxi company, tried selling instant rice and put money into other ventures. They failed. By the mid-1960s Nintendo's share price had fallen from 900 yen to 60.",
+    "The turning point came from an unlikely place. Around 1966 Yamauchi saw a maintenance engineer, Gunpei Yokoi, playing with an extending grabber arm he had built for fun. Instead of telling him to get back to work, Yamauchi told him to turn it into a product.",
+    "That toy, the Ultra Hand, sold more than a million units in Japan. Nintendo moved into toys and then electronic games. The Famicom launched in Japan in 1983, reached America as the NES in 1985, and sold over 60 million units by 1990.",
+    "The lesson: failed experiments are not the end of a company. Keep trying new things — and keep your eyes open, because the next big idea might be sitting on a colleague's desk."
+   ],
+   "long": 1,
+   "b": 8,
+   "id": "2026-12-08-06",
+   "d": "2026-12-08"
+  },
+  {
+   "t": "stories",
+   "art": "steps",
+   "h": "Added to the team at the last minute, Abebe Bikila ran the Rome marathon barefoot — and won",
+   "by": "Stories · Rome Olympics 1960 · Ethiopia's first Olympic gold",
+   "l": "No shoes in the team kit fitted him. So he ran the way he had trained, without them, and pulled away in the dark in the final 500 metres.",
+   "u": "https://olympics.com/en/news/barefooted-bikila-steps-in-for-heroic-marathon-triumph",
+   "m": [
+    "Abebe Bikila was the son of a shepherd in Ethiopia. He was working as a bodyguard for the royal family when people noticed how well he could run.",
+    "He wasn't even supposed to be in Rome. He was added to Ethiopia's team at the last minute after another runner, Wami Biratu, was injured playing football.",
+    "In Rome there was another problem: none of the shoes available fitted him. He tried a pair, didn't like them, and decided to race barefoot, the way he had trained back home.",
+    "The marathon started in the late afternoon and finished in darkness on the streets of Rome. Bikila ran stride for stride with Morocco's Rhadi Ben Abdesselam for most of the race, then pulled clear in the last 500 metres and won by 25 seconds, faster than the world's best time.",
+    "He became the first athlete from Black Africa to win Olympic gold. Four years later in Tokyo, having recovered from appendicitis, he won the marathon again.",
+    "The lesson: you won't always get the perfect start, the perfect kit or the planned spot on the team. Use what you trained with, and run your own race."
+   ],
+   "long": 1,
+   "b": 9,
+   "id": "2026-12-08-07",
+   "d": "2026-12-08"
+  },
+  {
+   "t": "books",
+   "art": "book",
+   "h": "Deep Work — Cal Newport",
+   "by": "Book · focus and productivity",
+   "l": "Why the ability to concentrate without distraction is becoming rare — and why that makes it so valuable.",
+   "m": [
+    "Deep vs shallow work. Deep work is hard, focused effort that stretches your skills and creates real value. Shallow work is email, small admin and quick replies: easy to do, easy to copy, and it fills the day.",
+    "Focus is a skill you train. If you keep switching to your phone at the first moment of boredom, your brain gets used to distraction. Getting comfortable with boredom makes long concentration possible.",
+    "Choose a schedule that fits your life. Some people go off the grid for long stretches, some split their week into deep and open days, and many simply protect the same block of time every day as a habit.",
+    "Be choosy about tools. Keep an app or a network only if its benefits clearly beat its cost to your attention, rather than because it might be a bit useful.",
+    "Plan the shallow stuff. Give every part of the day a job and cap the small tasks, so your best hours go to the work that matters."
+   ],
+   "buy": "https://www.amazon.in/s?k=Deep+Work+Cal+Newport",
+   "long": 1,
+   "b": 7,
+   "id": "2026-12-08-08",
+   "d": "2026-12-08"
+  },
+  {
+   "t": "quotes",
+   "q": 1,
+   "art": "steps",
+   "h": "Well begun is half done.",
+   "by": "Attributed to Aristotle",
+   "l": "The hardest part is often the first five minutes. Start today, even small, and half the job is already behind you.",
+   "b": 8,
+   "id": "2026-12-08-09",
+   "d": "2026-12-08"
+  },
+  {
+   "t": "quotes",
+   "q": 1,
+   "art": "wave",
+   "h": "Drops of water hollow out a stone.",
+   "by": "Ovid · Letters from the Black Sea 4.10 (own rendering)",
+   "l": "The stone doesn't give way because one drop is strong. It gives way because the drops never stop.",
+   "b": 8,
+   "id": "2026-12-08-10",
+   "d": "2026-12-08"
+  },
+  {
+   "t": "proverbs",
+   "q": 1,
+   "art": "well",
+   "h": "With practice, even a slow mind becomes wise — the rope going up and down leaves its mark on the stone of the well.",
+   "by": "Hindi proverb · from a doha of the poet Vrind · करत करत अभ्यास के जड़मति होत सुजान",
+   "l": "Nobody is too slow to learn. Repetition, done long enough, wears a groove that stays.",
+   "b": 9,
+   "id": "2026-12-08-11",
+   "d": "2026-12-08"
   }
  ]
 }
