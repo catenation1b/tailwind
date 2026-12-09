@@ -6411,6 +6411,222 @@
    "b": 8,
    "id": "2026-12-09-10",
    "d": "2026-12-09"
+  },
+  {
+   "id": "fin-133",
+   "d": "2026-12-10",
+   "t": "finance",
+   "h": "Know the law: follow the stricter rule",
+   "by": "CFA Level 1 · Ethical and professional standards",
+   "l": "When local law and the CFA Code disagree, the tougher one wins.",
+   "m": [
+    "Standard I(A), Knowledge of the Law, says members must understand and obey the laws, rules and regulations that apply to their work, and the CFA Code and Standards too.",
+    "If local law and the Code differ, you follow whichever is stricter. If you know others are breaking the law, you must not help, and you should dissociate from it: raise it with your supervisor or compliance, and step away from the activity if it continues.",
+    "Example: you hear about a takeover before it is announced. Buying 1,000 shares at ₹200 that will jump to ₹260 would make ₹60,000. Even if you worked somewhere with no insider-trading law, the Code still forbids the trade, so the stricter rule applies. In India, SEBI rules forbid it as well.",
+    "Nuance: you aren't expected to be a lawyer, but you are expected to know the rules of your own job. And quietly staying silent while a colleague breaks the law isn't neutral; you should report it internally and refuse to take part.",
+    "Takeaway: obey the law, and where the Code asks more, give more."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
+  },
+  {
+   "id": "fin-134",
+   "d": "2026-12-10",
+   "t": "finance",
+   "h": "Misconduct: honesty outside the office too",
+   "by": "CFA Level 1 · Ethical and professional standards",
+   "l": "Dishonesty anywhere can cost you the right to be trusted with money.",
+   "m": [
+    "Standard I(D), Misconduct, bars any professional conduct involving dishonesty, fraud or deceit, and any act that reflects badly on your professional reputation, integrity or competence.",
+    "The test is whether the behaviour casts doubt on your honesty as an investment professional. Lying, cheating and stealing count even if the sums are small. Purely personal matters with no dishonesty, like a parking fine, usually don't.",
+    "Example: you take a ₹1,800 taxi to a client meeting and claim ₹4,800 on your expense form. The extra ₹3,000 is tiny for the firm, but it is a deliberate false claim, which is fraud on your employer and a breach of the standard.",
+    "Nuance: the standard isn't meant to police private life or political views. It targets conduct that tells clients you can't be trusted, such as faking documents, padding bills or repeatedly showing up to work unfit to do it.",
+    "Takeaway: small lies still count; trust is the whole job."
+   ],
+   "long": 1,
+   "art": "steps",
+   "b": 7
+  },
+  {
+   "id": "fin-135",
+   "d": "2026-12-10",
+   "t": "finance",
+   "h": "Loyalty, prudence and care: the client's money, the client's benefit",
+   "by": "CFA Level 1 · Ethical and professional standards",
+   "l": "Act for the client like a careful owner would.",
+   "m": [
+    "Standard III(A) says members owe clients a duty of loyalty and must act with reasonable care and prudent judgment, putting clients' interests ahead of their firm's and their own.",
+    "Anything bought with client money belongs to the client. That includes brokerage commissions, which must buy the best overall execution for the client, and proxy votes, which should be cast in the client's interest. Research bought with client commissions (often called soft dollars) must actually help that client.",
+    "Example: a ₹50 lakh trade costs 0.02% (₹1,000) at the cheapest good broker, but a manager sends it to a broker charging 0.05% (₹2,500) because that broker gives the manager free tickets and research she uses only for herself. The client pays ₹1,500 extra for nothing, which breaks the duty.",
+    "Nuance: who the client is matters. For a pension fund, the duty runs to the members and beneficiaries, not to the company management that hired you.",
+    "Takeaway: every rupee and vote belonging to the client must be used for the client."
+   ],
+   "long": 1,
+   "art": "keys",
+   "b": 7
+  },
+  {
+   "id": "fin-136",
+   "d": "2026-12-10",
+   "t": "finance",
+   "h": "Performance presentation: no cherry-picking",
+   "by": "CFA Level 1 · Ethical and professional standards",
+   "l": "Show the whole record, not just your best account.",
+   "m": [
+    "Standard III(D), Performance Presentation, requires communications about investment performance to be fair, accurate and complete.",
+    "That means you can't advertise your single best account, leave out accounts that were closed or did badly, or quote a simulated track record as if it were real. Giving the basis of the numbers, such as which accounts are included and whether returns are before or after fees, keeps them honest.",
+    "Example: you run three accounts of ₹10 lakh, ₹2 lakh and ₹8 lakh that returned 12%, 18% and 6%. Advertising 18% is misleading. The simple average is 12%, and the money-weighted average is (10×12 + 2×18 + 8×6) ÷ 20 = 10.2%, because the bigger accounts did worse.",
+    "Nuance: you don't have to comply with GIPS to meet this standard, but GIPS is a strong way to show you do. A brief spoken figure is fine if you offer the full details on request.",
+    "Takeaway: the honest number is the one that includes the accounts you'd rather forget."
+   ],
+   "long": 1,
+   "art": "wave",
+   "b": 7
+  },
+  {
+   "id": "fin-137",
+   "d": "2026-12-10",
+   "t": "finance",
+   "h": "Confidentiality: what clients tell you stays with you",
+   "by": "CFA Level 1 · Ethical and professional standards",
+   "l": "Keep client secrets unless the law or the client says otherwise.",
+   "m": [
+    "Standard III(E), Preservation of Confidentiality, requires keeping information about current, former and prospective clients confidential.",
+    "There are three exceptions: the information concerns illegal activity by the client, the law requires you to disclose it, or the client allows it. Sharing information with the CFA Institute's Professional Conduct Program during an investigation is also allowed.",
+    "Example: a client holds ₹2 crore in shares and mentions an upcoming divorce. Telling a cousin over dinner is a breach. But if the same client keeps depositing large sums of cash in ways that look like money laundering, Indian anti-money-laundering rules may require your firm to report it, and the confidentiality duty doesn't protect illegal activity.",
+    "Nuance: confidentiality continues after the client leaves. And if you are unsure whether disclosure is required, ask your compliance team or a lawyer before speaking.",
+    "Takeaway: secret by default, shared only when law, illegality or the client opens the door."
+   ],
+   "long": 1,
+   "art": "web",
+   "b": 7
+  },
+  {
+   "id": "fin-138",
+   "d": "2026-12-10",
+   "t": "finance",
+   "h": "Loyalty to your employer: leaving the right way",
+   "by": "CFA Level 1 · Ethical and professional standards",
+   "l": "You can plan your exit; you can't take the client list with you.",
+   "m": [
+    "Standard IV(A), Loyalty, says members must act for the benefit of their employer and not deprive it of their skills, divulge its confidential information or otherwise harm it.",
+    "You may prepare to leave, for example by interviewing or setting up a new firm, as long as it doesn't breach your duties while you're still employed. What you can't do before leaving is solicit the firm's clients, take client lists or files, or misuse the firm's confidential information.",
+    "Example: before resigning, an adviser copies a list of 120 clients with ₹25 crore of assets. At a 1% annual fee, that book earns ₹25 lakh a year for her employer, so taking it is clear harm. After she leaves, she may contact former clients using public information or her own memory, unless a valid non-compete agreement says otherwise.",
+    "Nuance: the standard isn't blind obedience. Loyalty to the employer never requires breaking the law or harming clients, and whistleblowing to protect clients or markets can be justified.",
+    "Takeaway: you own your skills and experience, not your employer's client records."
+   ],
+   "long": 1,
+   "art": "bow",
+   "b": 7
+  },
+  {
+   "id": "fin-139",
+   "d": "2026-12-10",
+   "t": "finance",
+   "h": "Extra pay from clients: get written consent",
+   "by": "CFA Level 1 · Ethical and professional standards",
+   "l": "Side payments must be cleared by your employer first.",
+   "m": [
+    "Standard IV(B), Additional Compensation Arrangements, says members must not accept gifts, benefits or pay that compete with or could create a conflict with their employer's interest, unless they get written consent from everyone involved.",
+    "The written disclosure to your employer should spell out who is paying, what form the payment takes and how much it is, so the employer can judge whether it might change how you treat other clients.",
+    "Example: a wealthy client offers you a ₹40,000 bonus for every month his portfolio beats the Nifty, up to ₹4.8 lakh a year. This could tempt you to take more risk in his account or favour him over other clients, so you must describe it in writing to your employer and get its written consent before accepting.",
+    "Nuance: this differs from Standard I(B) on gifts. That one protects your independence; this one protects your employer from your incentives quietly changing. A performance-linked bonus can be fine once approved.",
+    "Takeaway: if a client wants to pay you extra, your employer must say yes in writing first."
+   ],
+   "long": 1,
+   "art": "book",
+   "b": 7
+  },
+  {
+   "id": "fin-140",
+   "d": "2026-12-10",
+   "t": "finance",
+   "h": "Supervisors: build systems, don't just scold",
+   "by": "CFA Level 1 · Ethical and professional standards",
+   "l": "If you manage people, you must try to prevent and catch violations.",
+   "m": [
+    "Standard IV(C), Responsibilities of Supervisors, requires anyone with supervisory responsibility to make reasonable efforts to make sure that the people they oversee comply with laws, rules and the Code.",
+    "That means having a proper compliance system, training staff on it and enforcing it. If the firm's procedures are weak, a supervisor should push for better ones in writing and may decline the supervisory role until they exist.",
+    "Example: your desk places 200 trades a day. A spot check of 5% means reviewing 10 trades daily, so most problems still slip through. If one review shows a trader buying for herself just before large client orders, a warning isn't enough: you should investigate promptly, limit her trading and take steps to stop it happening again.",
+    "Nuance: delegating the work doesn't remove responsibility. The standard is about reasonable effort, not perfection, so a supervisor with a sound system who acts on red flags is usually not at fault when someone still cheats.",
+    "Takeaway: a good supervisor relies on systems and follow-up, not trust alone."
+   ],
+   "long": 1,
+   "art": "scroll",
+   "b": 7
+  },
+  {
+   "id": "fin-141",
+   "d": "2026-12-10",
+   "t": "finance",
+   "h": "Diligence and reasonable basis: check before you recommend",
+   "by": "CFA Level 1 · Ethical and professional standards",
+   "l": "Every buy or sell call needs real homework behind it.",
+   "m": [
+    "Standard V(A), Diligence and Reasonable Basis, requires members to be diligent, independent and thorough when analysing investments, and to have a reasonable basis, backed by research, for every recommendation or action.",
+    "How much research is enough depends on the investment and the client, but you must understand the key assumptions. Relying on someone else's research is allowed if you check it is sound, and quantitative models must be understood and tested rather than trusted blindly.",
+    "Example: a third-party report values a stock at ₹900 using earnings per share of ₹60 and a P/E of 15. Checking the company's filings, you find the ₹60 includes a one-off land sale and recurring EPS is about ₹45. At the same P/E the value is ₹675, below the current price, so passing on a 'buy' without that check would fail the standard.",
+    "Nuance: group research is fine. If your team's report reflects a reasonable consensus you don't fully share, you may still put your name on it as long as it has a reasonable basis.",
+    "Takeaway: if you can't explain why a recommendation holds up, you haven't done enough work."
+   ],
+   "long": 1,
+   "art": "bulb",
+   "b": 7
+  },
+  {
+   "id": "fin-142",
+   "d": "2026-12-10",
+   "t": "finance",
+   "h": "Talking to clients: separate fact from opinion",
+   "by": "CFA Level 1 · Ethical and professional standards",
+   "l": "Tell clients how you invest, what could go wrong, and what's a guess.",
+   "m": [
+    "Standard V(B), Communication with Clients, requires members to explain the basic format and general principles of their investment process, disclose significant risks and limitations, and clearly separate fact from opinion.",
+    "Clients should also be told promptly about any material change to the process, such as a new lead manager or a switch in strategy. You can use your judgement about which factors matter most when summarising.",
+    "Example: telling a client 'this fund will turn your ₹1 lakh into ₹1.26 lakh in three years' states a guess as a fact. It is only an assumption of 8% a year compounded: ₹1,00,000 × 1.08³ ≈ ₹1,25,971. The honest version is 'if it earns about 8% a year, which isn't guaranteed, ₹1 lakh would grow to roughly ₹1.26 lakh.'",
+    "Nuance: disclosing risk doesn't mean listing every remote one. Focus on the risks that could really change the client's decision, like leverage, concentration or limited liquidity.",
+    "Takeaway: label your forecasts as forecasts, and say clearly how you invest and what could go wrong."
+   ],
+   "long": 1,
+   "art": "cup",
+   "b": 7
+  },
+  {
+   "id": "fin-143",
+   "d": "2026-12-10",
+   "t": "finance",
+   "h": "Record retention: keep the proof behind your advice",
+   "by": "CFA Level 1 · Ethical and professional standards",
+   "l": "If you can't show your work later, it may as well not exist.",
+   "m": [
+    "Standard V(C), Record Retention, requires members to develop and keep appropriate records that support their investment analysis, recommendations, actions and communications with clients.",
+    "Records can be paper or electronic: notes, spreadsheets, emails and the data used. They belong to the firm, not to you, so you can't take them when you leave. Where law or regulators set a retention period, follow it; where none applies, CFA Institute recommends at least seven years.",
+    "Example: you publish a 'buy' on a cement stock in December 2026, based on capacity numbers from three plant visits and a model. With no local rule, you should keep those notes and the model until at least December 2033 (2026 + 7), so that if a client complains or a regulator asks, you can show why you made the call.",
+    "Nuance: if you change firms, you can't use the old firm's records to recreate a report. You'd need to redo the research to have a reasonable basis at your new job.",
+    "Takeaway: keep the evidence for every recommendation, and remember it belongs to the firm."
+   ],
+   "long": 1,
+   "art": "well",
+   "b": 7
+  },
+  {
+   "id": "fin-144",
+   "d": "2026-12-10",
+   "t": "finance",
+   "h": "Priority of transactions: clients trade first",
+   "by": "CFA Level 1 · Ethical and professional standards",
+   "l": "Never get ahead of your clients' orders.",
+   "m": [
+    "Standard VI(B), Priority of Transactions, says client and employer trades must take priority over trades in which the member is a beneficial owner.",
+    "You may still invest personally, but not in a way that disadvantages clients. Common firm controls include blackout periods around recommendations, pre-clearance of personal trades, and limits on IPO and private placement participation.",
+    "Example: you know your firm will buy a large block for clients that should lift the price from ₹100 to ₹102. Buying 5,000 shares for yourself first would earn you about ₹10,000 at your clients' expense. This is front-running, and it breaks the standard.",
+    "Nuance: accounts of family members where you have a beneficial interest count as yours. But a family member who is a regular fee-paying client must be treated like any other client, not made to wait behind everyone else.",
+    "Takeaway: your own trades always go to the back of the queue."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
   }
  ]
 }
