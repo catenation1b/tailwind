@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "posts": [
   {
    "t": "founders",
@@ -6236,6 +6236,181 @@
    "long": 1,
    "art": "steps",
    "b": 7
+  },
+  {
+   "t": "football",
+   "art": "pitch",
+   "h": "Bottom-half Slavia Prague went to Munich and beat Bayern 5–3",
+   "by": "Champions League · Bayern 3–5 Slavia Prague · 8 Dec 2026",
+   "l": "Bayern scored in the fifth minute. Slavia, without a win all campaign, answered with five goals of their own.",
+   "u": "https://www.espn.com/soccer/report/_/gameId/401915284",
+   "m": [
+    "Few people gave Slavia Prague a chance on Tuesday night. They arrived at the Allianz Arena with just one point from five Champions League games and sat in the elimination places. Bayern Munich, coached by Vincent Kompany, were at home, where they almost never lose.",
+    "The start went exactly as expected. Hiroki Ito put Bayern ahead after only five minutes, and it looked like the beginning of a long evening for the Czech side.",
+    "Slavia didn't fold. David Jurásek equalised in the 19th minute, Oskar Kubiak put them in front just before half-time, and Jurásek scored again in first-half stoppage time. A team that had not won a game in the competition went into the dressing room 3–1 up in Munich.",
+    "Bayern came back at them. Lennart Karl made it 3–2 early in the second half, the kind of goal that usually breaks the underdog. Instead Kubiak scored his second on 64 minutes. When Michael Olise pulled one back on 76, Mubarak Suleiman answered just two minutes later to make it 5–3.",
+    "According to the match report, no visiting side had ever scored five against Bayern in a UEFA competition. It was also Slavia's first win of this season's league phase, and it leaves them with something to fight for in the last two games.",
+    "The lesson: a bad run says nothing about what you can do on one night. Slavia were behind early, pegged back twice, and kept answering every punch with one of their own."
+   ],
+   "long": 1,
+   "b": 9,
+   "id": "2026-12-09-01",
+   "d": "2026-12-09"
+  },
+  {
+   "t": "football",
+   "art": "pitch",
+   "h": "Without Lamine Yamal, Barcelona beat Man City as Raphinha strikes five minutes after the equaliser",
+   "by": "Champions League · Barcelona 2–1 Man City · 8 Dec 2026",
+   "l": "Haaland's header levelled it on 73 minutes. Barcelona didn't sag — Raphinha won it on 78 and sent them top of the table.",
+   "u": "https://www.espn.com/soccer/report/_/gameId/401915285",
+   "m": [
+    "Barcelona went into Tuesday's game at the Camp Nou without their teenage star Lamine Yamal, who was injured. Karim Adeyemi started in his place against a Manchester City side that has struggled for form this autumn.",
+    "Fermín López opened the scoring on 34 minutes, heading in at the back post after Gianluigi Donnarumma could only push Anthony Gordon's cross up into the air. Both sides had chances either side of half-time: Enzo Fernández hit the post for City, and Raphinha had two good openings early in the second half.",
+    "Then City struck. Erling Haaland headed in a deflected cross from substitute Antoine Semenyo on 73 minutes, and the momentum seemed to swing towards the visitors.",
+    "It lasted five minutes. Dani Olmo slipped a pass through, Raphinha ran onto it and scored on 78 minutes. Barcelona held on to win 2–1.",
+    "The result moved Barcelona provisionally to the top of the league-phase table with 15 points from six games — five wins and one defeat.",
+    "The takeaway: the moment after a setback is often the one that decides things. Barcelona didn't spend those minutes looking back at the goal they conceded; they went and got the next one."
+   ],
+   "long": 1,
+   "b": 8,
+   "id": "2026-12-09-02",
+   "d": "2026-12-09"
+  },
+  {
+   "t": "philosophy",
+   "art": "wave",
+   "h": "Bhagiratha's penance: the king who brought a river down from the sky",
+   "by": "Indian mythology · Valmiki Ramayana, Bala Kanda (sargas 42–44) · legend",
+   "l": "His effort was so stubborn that India still calls any enormous, patient struggle a 'Bhagirath prayas'.",
+   "u": "https://www.greenmesg.org/bharatavarsha/scriptures/itihasas/valmiki_ramayana/bala_kanda/penance_of_king_bhagiratha.php",
+   "m": [
+    "This is a legend from the Ramayana, told to the young Rama by the sage Vishwamitra as they stood on the banks of the Ganga. It is the story of how that river is said to have come to earth.",
+    "King Bhagiratha of the Ikshvaku line carried a heavy family burden. Sixty thousand of his ancestors, the sons of King Sagara, had been burned to ashes after offending a sage. Only the waters of the heavenly Ganga flowing over those ashes could set them free.",
+    "So Bhagiratha handed his kingdom to his ministers and went to do penance. The story says he sat among five fires and ate only once a month, for an almost unimaginable length of time. At last Brahma was pleased and granted that Ganga would descend — but warned that the earth could not bear the force of her fall. Only Shiva could.",
+    "Bhagiratha didn't stop. He began again, this time praying to Shiva for a year. Shiva agreed to take the river on his head. Ganga came crashing down, meaning to sweep him away, but Shiva held her in his matted hair — so tightly that she wandered there for years. Bhagiratha had to pray once more before she was released.",
+    "Even then the work wasn't done. The river followed his chariot across the land, flooded the sacrifice of the sage Jahnu, and was swallowed whole. Bhagiratha had to win Jahnu over too, and the river came out again from the sage's ear — which is why Ganga is also called Jahnavi. Finally she reached the ashes, and the ancestors were freed. The river took his name as well: Bhagirathi.",
+    "The lesson isn't just 'try hard'. Every time Bhagiratha solved one problem, a new one appeared — Brahma, then Shiva, then Jahnu. He treated each one as the next step, not as a reason to quit. Big goals usually work like that."
+   ],
+   "long": 1,
+   "b": 9,
+   "id": "2026-12-09-03",
+   "d": "2026-12-09"
+  },
+  {
+   "t": "india",
+   "art": "heart",
+   "h": "Crippled by arthritis and retired at 58, Dr. V started an 11-bed eye hospital — Aravind now does lakhs of surgeries a year",
+   "by": "India builders · Dr. Govindappa Venkataswamy (1918–2006) · Aravind Eye Hospitals, Madurai",
+   "l": "Most people stop at retirement. He began. Half his patients are treated free or nearly free, and the hospital still pays its own way.",
+   "u": "https://www.pbs.org/newshour/show/eye-hospital-in-india-restores-sight-with-free-surgeries",
+   "m": [
+    "Govindappa Venkataswamy was born in 1918 in Vadamalapuram, a village about 80 km from Madurai. He trained as a doctor in Madras and served in the Army Medical Corps after the Second World War.",
+    "Then his body turned against him. A severe form of arthritis left him bedridden for more than a year and twisted his fingers. He couldn't continue in obstetrics as planned, so he retrained in eye surgery — and learned to operate with those hands.",
+    "In 1976 he reached the government's mandatory retirement age of 58. Instead of resting, he and his siblings set up a trust and opened Aravind Eye Hospital in Madurai: 11 beds and four doctors, three of them from his own family. The aim was simple and huge — to end needless blindness from cataracts.",
+    "His big idea came from an unlikely place: American chains like McDonald's. If a burger could be made efficiently and cheaply at scale, why not a cataract operation? Aravind ran screening camps in villages, brought patients in by bus, and organised surgery so smoothly that each doctor could help far more people. Patients who could pay covered those who couldn't even afford the bus fare.",
+    "Today Aravind's own figures put it at more than 7.2 lakh surgeries and procedures a year, and more than 11.6 million surgeries since it began. Around half of its patients are treated free or at a steeply reduced price, yet the hospital funds itself.",
+    "The lesson: it is never too late to start the thing that matters, and limits can push you towards better ideas. Dr. V's own line, shared by the hospital, was that intelligence and ability are not enough without 'the joy of doing something beautiful'."
+   ],
+   "long": 1,
+   "b": 10,
+   "id": "2026-12-09-04",
+   "d": "2026-12-09"
+  },
+  {
+   "t": "ancient",
+   "q": 1,
+   "art": "wave",
+   "h": "Through effort, care, discipline and self-control, the wise build themselves an island that no flood can sweep over.",
+   "orig": "उट्ठानेनप्पमादेन संयमेन दमेन च । दीपं कयिराथ मेधावी यं ओघो नाभिकीरति ॥ (uṭṭhānen' appamādena saṃyamena damena ca / dīpaṃ kayirātha medhāvī yaṃ ogho nābhikīrati)",
+   "by": "Dhammapada · verse 25 · Appamāda Vagga, chapter on heedfulness (own rendering)",
+   "l": "Floods will come — troubles, distractions, bad days. Daily effort and discipline are the stones you use to build ground that stays dry.",
+   "u": "https://ancient-buddhist-texts.net/Texts-and-Translations/Dhammapada/02-Heedfulness.htm",
+   "b": 9,
+   "id": "2026-12-09-05",
+   "d": "2026-12-09"
+  },
+  {
+   "t": "onthisday",
+   "art": "keys",
+   "h": "9 December 1968: a man with a small wooden box shows the world the future of computers",
+   "by": "On this day · Douglas Engelbart · 'The Mother of All Demos', San Francisco",
+   "l": "In one live presentation he showed a mouse, clickable links, shared editing and video calls — decades before most people owned a computer.",
+   "u": "https://cybercultural.com/p/1968-the-mother-of-all-demos/",
+   "m": [
+    "In 1968, computers filled rooms. You fed them punched cards and waited for printouts. Almost nobody imagined sitting at a screen and moving things around with your hand.",
+    "Douglas Engelbart did. He had been a radar technician in the US Navy in the 1940s, and while stationed in the Philippines he read Vannevar Bush's essay 'As We May Think', about machines that could help people think. He spent the following decades chasing that idea, eventually leading a research lab at the Stanford Research Institute (SRI) devoted to 'augmenting human intellect'.",
+    "On Monday, 9 December 1968, at a computer conference in downtown San Francisco, he sat on stage in front of hundreds of people and showed what his team had built. Behind the scenes, his engineer Bill English ran the technical side, while colleagues Jeff Rulifson and Bill Paxton joined live from the lab in Menlo Park, about 30 miles away.",
+    "What the audience saw was startling: a little device he called a mouse, text you could edit on screen, links you could click to jump between documents, an outline you could fold and unfold, and two people in different places working on the same file while seeing each other on video.",
+    "Many in the room struggled to grasp it; to them it looked like magic. Not every part caught on — his one-handed chord keyboard never did. But the mouse, hypertext and real-time collaboration went on to shape personal computers, the web and the video calls we now take for granted. People still call it 'The Mother of All Demos'.",
+    "The lesson: Engelbart worked for years on an idea that others found strange. One day of showing it clearly changed how the world saw computers. Keep building the thing you believe in — and when it's ready, show it."
+   ],
+   "long": 1,
+   "b": 9,
+   "id": "2026-12-09-06",
+   "d": "2026-12-09"
+  },
+  {
+   "t": "founders",
+   "art": "chip",
+   "h": "Drew Houston forgot his USB drive on a bus — so he started writing Dropbox before he got off",
+   "by": "Founders · Drew Houston & Arash Ferdowsi · Dropbox",
+   "l": "Y Combinator had already turned down his first startup. He came back with a fix for his own daily frustration.",
+   "u": "https://businessinsider.in/i-had-no-idea-what-it-would-become-drew-houston-remembers-laying-the-groundwork-for-dropbox-on-a-bus/articleshow/59131757.cms",
+   "m": [
+    "Drew Houston studied at MIT and was always losing USB drives — the little sticks people then used to carry their files around. When he didn't lose them, he was emailing files to himself just to have them on another computer.",
+    "Before Dropbox he had tried something else: an SAT-prep company he had started back in high school. He applied to the startup programme Y Combinator with it in 2005, and was rejected.",
+    "The turning point was a small, annoying moment. Travelling from Boston to New York on a cheap Chinatown bus, he realised he had left his thumb drive behind. Rather than stew about it, he opened a code editor and began writing a program that would keep his files in sync over the internet. He later said he had no idea what it would become.",
+    "He found a co-founder in a fellow MIT student, Arash Ferdowsi, and went back to Y Combinator — this time with the Dropbox idea. They raised their first million in 2007. In 2011, Steve Jobs mentioned Dropbox by name when he launched Apple's own iCloud, a sign of how big a space it had opened up.",
+    "Houston was 24 when he began. Dropbox went on to become a public company with hundreds of millions of users around the world.",
+    "The lesson: a rejection of one idea isn't a rejection of you. And the best ideas often hide inside the things that annoy you every day — Houston built Dropbox mostly to fix his own problem."
+   ],
+   "long": 1,
+   "b": 8,
+   "id": "2026-12-09-07",
+   "d": "2026-12-09"
+  },
+  {
+   "t": "stories",
+   "art": "mountain",
+   "h": "Blind since 13, Erik Weihenmayer followed the sound of a bell to the top of Everest",
+   "by": "Stories · Erik Weihenmayer · Everest summit, 25 May 2001",
+   "l": "As a teenager he refused a white cane because he was scared of looking different. Years later he stood on the highest point on Earth.",
+   "u": "https://time.com/archive/6953029/blind-to-failure-2",
+   "m": [
+    "Erik Weihenmayer had a rare inherited eye disease, and he knew as a child that he would lose his sight. By 13 he was blind.",
+    "At first he fought it. He refused to use a cane or learn Braille because he was afraid of seeming different. Only after a string of embarrassing stumbles at school did he accept help. He gave up basketball and football and took up wrestling, where touch mattered more than sight — and made it to a national junior championship.",
+    "At 16, at a camp for disabled teenagers in New Hampshire, he tried rock climbing and was hooked. Feeling for holds with his hands suited him. Over the years he became a skilled climber, testing ice by tapping it with his axe and listening.",
+    "A climber named Pasquale Scaturro, who had already summited Everest, met him at a trade show and helped put together an expedition. On the mountain, teammates wore bells on their packs so Erik could follow the sound, and called out hazards as they climbed. He refused to be treated as a passenger; he wanted to climb every step himself. On the way, he cut his time through the dangerous Khumbu Icefall from 13 hours to five.",
+    "After a storm nearly ended the attempt, the team pushed on, and on 25 May 2001 Erik became the first blind person to stand on the summit of Everest. The next year he completed the Seven Summits, the highest peak on every continent. He later co-founded No Barriers, a nonprofit that helps people take on their own challenges.",
+    "The lesson: he didn't pretend his blindness away, and he didn't let it decide for him. He found new ways — bells, touch, trusted teammates — to do what everyone said he couldn't."
+   ],
+   "long": 1,
+   "b": 10,
+   "id": "2026-12-09-08",
+   "d": "2026-12-09"
+  },
+  {
+   "t": "quotes",
+   "q": 1,
+   "art": "steps",
+   "h": "The secret of getting ahead is getting started.",
+   "by": "Attributed to Mark Twain",
+   "l": "You don't need the whole plan. Pick the smallest first step and take it today.",
+   "b": 8,
+   "id": "2026-12-09-09",
+   "d": "2026-12-09"
+  },
+  {
+   "t": "proverbs",
+   "q": 1,
+   "art": "sunrope",
+   "h": "Where there's a will, there's a way.",
+   "by": "Hindi proverb · जहाँ चाह, वहाँ राह (jahan chah, wahan raah)",
+   "l": "Want something enough and you'll keep looking until you find the road.",
+   "b": 8,
+   "id": "2026-12-09-10",
+   "d": "2026-12-09"
   }
  ]
 }
