@@ -6768,6 +6768,222 @@
    "b": 7,
    "id": "2026-12-10-09",
    "d": "2026-12-10"
+  },
+  {
+   "id": "fin-145",
+   "d": "2026-12-11",
+   "t": "finance",
+   "h": "Conflicts of interest: say it out loud",
+   "by": "CFA Level 1 · Ethical and professional standards",
+   "l": "If something could sway your advice, the client deserves to know.",
+   "m": [
+    "Standard VI(A), Disclosure of Conflicts, asks members to fully disclose any matter that could reasonably be expected to impair their independence and objectivity, to clients, prospective clients and their employer.",
+    "Conflicts include owning shares you write about, sitting on a company's board, getting paid by the issuer for investment banking work, or earning higher commission on one product than another. Disclosure must be prominent, in plain language, and specific enough for the client to judge it.",
+    "Example: an analyst holds ₹5 lakh of shares in a mid-cap pharma company and publishes a 'buy' report on it. The holding must be disclosed in the report. If the stock rises 20%, her own gain is ₹1 lakh, and readers should know she benefits from them buying.",
+    "Nuance: disclosure is the minimum, not a cure-all. Some conflicts are so large that the right step is to avoid them, for example by not covering the stock or selling the holding. A line buried in tiny print doesn't count.",
+    "Takeaway: you can't always remove a conflict, but you can never hide one."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
+  },
+  {
+   "id": "fin-146",
+   "d": "2026-12-11",
+   "t": "finance",
+   "h": "Referral fees: the client must know who's paying whom",
+   "by": "CFA Level 1 · Ethical and professional standards",
+   "l": "A recommendation that earns you money isn't a neutral recommendation.",
+   "m": [
+    "Standard VI(C), Referral Fees, requires members to disclose to employers, clients and prospective clients any compensation, consideration or benefit received from, or paid to, others for recommending products or services.",
+    "It covers cash, gifts, and non-cash favours like free research or travel. The disclosure should come before the client agrees to the service and should state the nature and the value of the benefit.",
+    "Example: a tax consultant pays you ₹2,000 for every client you send. Over a year you refer 10 clients and earn ₹20,000. Each client should be told about the ₹2,000 before they hire the consultant, so they can decide whether your referral is about their needs or your fee.",
+    "Nuance: referrals within your own firm count too. If the wealth team pays the advisory team a bonus for every client passed over, clients and the employer still need to know.",
+    "Takeaway: follow the money and tell the client where it goes."
+   ],
+   "long": 1,
+   "art": "web",
+   "b": 7
+  },
+  {
+   "id": "fin-147",
+   "d": "2026-12-11",
+   "t": "finance",
+   "h": "CFA exam conduct: what you can and can't share",
+   "by": "CFA Level 1 · Ethical and professional standards",
+   "l": "Protecting the exam protects the value of everyone's charter.",
+   "m": [
+    "Standard VII(A), Conduct as Participants in CFA Institute Programs, forbids any conduct that compromises the reputation or integrity of CFA Institute, the CFA designation, or the integrity, validity or security of the exams.",
+    "Breaches include cheating, sharing or asking for specific exam questions after the test, ignoring exam rules, or misusing your volunteer role. You can still share general opinions, like 'Fixed income was heavy' or 'I found ethics tough'.",
+    "Example: a coaching centre offers you ₹5,000 for every actual question you remember from your Level I paper. Taking that deal breaks the standard even if you pass. Saying 'I wish I had practised more duration questions' is fine; reconstructing the question is not.",
+    "Nuance: this also applies to members who criticise CFA Institute. Disagreeing with its policies publicly is allowed; what is banned is undermining the exam's security or integrity.",
+    "Takeaway: talk about the exam's topics, never its questions."
+   ],
+   "long": 1,
+   "art": "book",
+   "b": 7
+  },
+  {
+   "id": "fin-148",
+   "d": "2026-12-11",
+   "t": "finance",
+   "h": "Using the CFA name: candidate, charterholder, never 'CFA Level 2'",
+   "by": "CFA Level 1 · Ethical and professional standards",
+   "l": "How you describe your progress is itself an ethics test.",
+   "m": [
+    "Standard VII(B), Reference to CFA Institute, the CFA Designation and the CFA Program, says you must not misrepresent or exaggerate what membership, the charter or candidacy means.",
+    "'CFA' is used as an adjective after a charterholder's name, as in 'Priya Shah, CFA'. There is no partial designation, so 'CFA Level II' as a title is wrong; 'Level II candidate in the CFA Program' is right. You may state facts like passing all three levels on the first try.",
+    "Example: an advisor's flyer says 'CFA charterholders deliver superior returns: turn ₹10 lakh into ₹20 lakh in five years'. That implies the charter guarantees better performance, which is a misrepresentation. 'I passed all three levels in consecutive attempts' is a fact and is allowed.",
+    "Nuance: you only stay a member, and can only keep using the designation, if you pay dues and file the annual professional conduct statement. Lapsed members shouldn't use 'CFA' until reinstated.",
+    "Takeaway: state your status precisely and let your work make the promises."
+   ],
+   "long": 1,
+   "art": "keys",
+   "b": 7
+  },
+  {
+   "id": "fin-149",
+   "d": "2026-12-11",
+   "t": "finance",
+   "h": "Arithmetic vs geometric mean: why +50% then −50% loses money",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "The simple average of returns can flatter you.",
+   "m": [
+    "The arithmetic mean adds the period returns and divides by the number of periods. The geometric mean finds the steady compound rate that would turn your starting money into your ending money.",
+    "Geometric mean = [(1+R1)(1+R2)...(1+Rn)]^(1/n) − 1. It is always at or below the arithmetic mean, and the gap grows as returns become more volatile.",
+    "Example: ₹100 rises 50% to ₹150, then falls 50% to ₹75. The arithmetic mean is (50% − 50%)/2 = 0%. The geometric mean is (1.5 × 0.5)^(1/2) − 1 = −13.4% a year, which matches the fact that you actually lost ₹25.",
+    "Nuance: use the geometric mean to describe what happened over past periods. The arithmetic mean is still the better estimate of a single future period's expected return.",
+    "Takeaway: for your real growth rate, trust the geometric mean."
+   ],
+   "long": 1,
+   "art": "wave",
+   "b": 7
+  },
+  {
+   "id": "fin-150",
+   "d": "2026-12-11",
+   "t": "finance",
+   "h": "Continuous compounding and log returns",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "Compound every instant, and returns become easy to add.",
+   "m": [
+    "When interest compounds continuously, money grows by a factor of e^(rt), where e ≈ 2.718. The continuously compounded (log) return over a period is ln(ending price ÷ starting price).",
+    "Log returns have a handy property: they add up over time. The log return over several periods equals the sum of each period's log return, which makes multi-period maths and statistics simpler.",
+    "Example: ₹1,00,000 at 10% compounded continuously for one year becomes ₹1,00,000 × e^0.10 ≈ ₹1,10,517, slightly more than ₹1,10,000 with annual compounding. If a share goes ₹100 → ₹110 → ₹99, the log returns are +9.53% and −10.54%, adding to −1.01%, the same as ln(99/100).",
+    "Nuance: log returns are always a bit smaller than simple returns for gains and bigger in size for losses. Don't mix the two types in one calculation.",
+    "Takeaway: use log returns when you need to add returns across time."
+   ],
+   "long": 1,
+   "art": "bow",
+   "b": 7
+  },
+  {
+   "id": "fin-151",
+   "d": "2026-12-11",
+   "t": "finance",
+   "h": "Perpetuities: valuing cash that never stops",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "A payment forever has a surprisingly finite price.",
+   "m": [
+    "A perpetuity is a fixed cash flow paid at regular intervals with no end date. Its present value is simply the payment divided by the discount rate: PV = C ÷ r.",
+    "The formula works because distant payments are worth so little today that their total converges. The first payment is assumed to come one period from now.",
+    "Example: a preference share pays a fixed dividend of ₹8 a year forever. If investors want a 10% return, its value is ₹8 ÷ 0.10 = ₹80. If the required return rises to 12.5%, the value falls to ₹64.",
+    "Nuance: if the first payment starts later, say in year 5, value it as a perpetuity at year 4 and then discount that amount back four years. Forgetting this shift is a classic exam trap.",
+    "Takeaway: payment divided by rate, and watch when payments begin."
+   ],
+   "long": 1,
+   "art": "steps",
+   "b": 7
+  },
+  {
+   "id": "fin-152",
+   "d": "2026-12-11",
+   "t": "finance",
+   "h": "Bayes' formula: updating beliefs with new evidence",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "A 'buy' signal is only as good as the base rate behind it.",
+   "m": [
+    "Bayes' formula updates a probability after you see new information: P(A | B) = P(B | A) × P(A) ÷ P(B).",
+    "You start with a prior belief, multiply by how likely the evidence is if the belief is true, and divide by the overall chance of seeing that evidence. The answer is the updated, or posterior, probability.",
+    "Example: 10% of stocks turn out to be big winners. A screen flags 80% of winners but also 20% of non-winners. Flags from winners: 0.10 × 0.80 = 0.08. Flags from the rest: 0.90 × 0.20 = 0.18. So a flagged stock is a winner only 0.08 ÷ 0.26 ≈ 31% of the time. Put ₹10,000 in each flagged stock and about 7 of every 10 rupees go to non-winners.",
+    "Nuance: people often confuse P(flag | winner), here 80%, with P(winner | flag), here 31%. Ignoring the low base rate is a well-known bias.",
+    "Takeaway: always ask how common the thing was before the signal appeared."
+   ],
+   "long": 1,
+   "art": "bulb",
+   "b": 7
+  },
+  {
+   "id": "fin-153",
+   "d": "2026-12-11",
+   "t": "finance",
+   "h": "Skewness and kurtosis: the shape behind the average",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "Two funds with the same mean and volatility can still hurt very differently.",
+   "m": [
+    "Skewness measures lopsidedness. Positive skew means many small losses and a few big gains; negative skew means many small gains and occasional big losses. Kurtosis measures how fat the tails are; excess kurtosis is kurtosis minus 3, the normal distribution's value.",
+    "For a negatively skewed distribution, mean < median < mode. Fat tails (positive excess kurtosis) mean extreme moves happen more often than a normal curve predicts.",
+    "Example: a strategy earns ₹5,000 in 9 months out of 10 and loses ₹60,000 in the tenth. It feels steady most of the time, yet the average month is (9 × 5,000 − 60,000) ÷ 10 = −₹1,500. That is negative skew with a fat left tail.",
+    "Nuance: standard deviation alone hides this. Investors generally prefer positive skew and dislike fat left tails, so risk measures that assume normality can understate danger.",
+    "Takeaway: look at the shape of returns, not just the average and the spread."
+   ],
+   "long": 1,
+   "art": "cup",
+   "b": 7
+  },
+  {
+   "id": "fin-154",
+   "d": "2026-12-11",
+   "t": "finance",
+   "h": "Standard error and confidence intervals",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "How sure can you be about an average from a sample?",
+   "m": [
+    "The standard error of the sample mean is the sample standard deviation divided by the square root of the sample size: SE = s ÷ √n. It shows how much the sample average would wobble from one sample to the next.",
+    "A confidence interval is mean ± (critical value × SE). For a 95% interval with a large sample, the critical value is about 1.96.",
+    "Example: over 36 months a fund averages 1.2% a month with a standard deviation of 3%. SE = 3% ÷ √36 = 0.5%. The 95% interval is 1.2% ± 1.96 × 0.5% = 0.22% to 2.18%. On ₹1 lakh, that's a likely true monthly gain between about ₹220 and ₹2,180.",
+    "Nuance: a 95% interval doesn't mean a 95% chance this particular range holds the truth; it means the method captures the true mean 95% of the time. Use t-values instead of 1.96 for small samples with unknown population variance.",
+    "Takeaway: more data shrinks the error, but only by the square root."
+   ],
+   "long": 1,
+   "art": "scroll",
+   "b": 7
+  },
+  {
+   "id": "fin-155",
+   "d": "2026-12-11",
+   "t": "finance",
+   "h": "Type I and Type II errors: skill or a lucky streak?",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "Every test can be wrong in two different ways.",
+   "m": [
+    "A Type I error rejects a null hypothesis that is actually true, like calling a skill-less manager skilled. A Type II error fails to reject a false null, like missing a manager who really has skill.",
+    "The significance level (often 5%) is the chance of a Type I error you're willing to accept. A p-value is the smallest significance level at which the null would be rejected. Power = 1 − P(Type II error).",
+    "Example: 100 fund managers have zero real skill. Tested at 5%, about 5 will still look skilled by chance. If you pay one of them a 1% fee on ₹10 lakh, that's ₹10,000 a year for luck.",
+    "Nuance: cutting the significance level lowers Type I errors but raises Type II errors, unless you collect more data. Testing many strategies and reporting only the winners makes false discoveries almost certain.",
+    "Takeaway: a 'significant' result among many tries may just be the lucky few."
+   ],
+   "long": 1,
+   "art": "well",
+   "b": 7
+  },
+  {
+   "id": "fin-156",
+   "d": "2026-12-11",
+   "t": "finance",
+   "h": "Monte Carlo simulation: testing a plan against thousands of futures",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "Average returns don't tell you if your money will last.",
+   "m": [
+    "Monte Carlo simulation assumes probability distributions for uncertain inputs, like yearly returns, draws random values thousands of times, and records the outcome of each run. The spread of results shows the range of what could happen.",
+    "It is useful when there is no neat formula, for example in retirement planning, valuing complex options or measuring portfolio risk. Historical simulation is a cousin that replays actual past returns instead of random draws.",
+    "Example: a retiree has ₹1 crore and withdraws ₹6 lakh at the start of each year for 30 years. At a steady 9% a year, money never runs out and about ₹4.35 crore remains. But in our own run of 10,000 simulations with returns averaging 9% and a 15% standard deviation, only about 81% of paths lasted the full 30 years.",
+    "Nuance: the output is only as good as the inputs. Assume the wrong distribution or ignore fat tails, and the simulation will look precise while being wrong.",
+    "Takeaway: simulation shows the risk that a single average return hides."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
   }
  ]
 }
