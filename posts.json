@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "posts": [
   {
    "t": "founders",
@@ -3515,22 +3515,6 @@
    "b": 7
   },
   {
-   "t": "football",
-   "art": "pitch",
-   "h": "Thomas-Asante's first Premier League goals lift Coventry clear of trouble",
-   "by": "Premier League · Tue 1 Dec · Coventry 2-0 Ipswich",
-   "l": "Brandon Thomas-Asante finally broke his top-flight duck just before half-time, then sealed it with a second two minutes from the end.",
-   "m": [
-    "His first goal on 42 minutes survived a VAR offside check, because the last touch came off an Ipswich player. His second, on 88 minutes, was a rebound after Ephron Mason-Clark's cross-shot.",
-    "It was Coventry's first home clean sheet of the season and their third home win in a row. They sit six points clear of the drop zone.",
-    "Keep showing up in the box: the first goal is the hardest, and the second often follows."
-   ],
-   "u": "https://www.skysports.com/football/coventry-city-vs-ipswich-town/report/559568",
-   "b": 7,
-   "id": "2026-12-02-10",
-   "d": "2026-12-02"
-  },
-  {
    "t": "philosophy",
    "art": "boulder",
    "h": "Jingwei, the little bird who set out to fill the sea",
@@ -6627,6 +6611,163 @@
    "long": 1,
    "art": "chart",
    "b": 7
+  },
+  {
+   "t": "football",
+   "art": "pitch",
+   "h": "Porto had never beaten Liverpool, or won a Champions League game in England — then they scored twice in the last ten minutes at Anfield",
+   "by": "Champions League · Liverpool 1–2 Porto · 9 Dec 2026",
+   "l": "One down with 80 minutes gone, at a ground where they'd always lost. Porto kept believing and walked out with history.",
+   "u": "https://www.espn.com/soccer/report/_/gameId/401915369",
+   "m": [
+    "History was not on Porto's side on Wednesday night. In ten earlier meetings with Liverpool they had lost seven and drawn three, and they had lost their last six matches in England. A Champions League win on English soil was something the club had simply never managed.",
+    "For an hour the game went the way everyone expected. Liverpool had most of the ball, and on 60 minutes Florian Wirtz finished a counter-attack from a tight angle on the left after Bradley Barcola held off a challenge and fed him.",
+    "Porto didn't panic. They stayed in the game, kept their shape and waited for a chance. It came with ten minutes left, when Pepê's shot took a deflection off a Liverpool defender and flew in for 1–1.",
+    "Then, a minute from time, Borja Sainz had a shot blocked, reacted first to the rebound and turned it in. Anfield fell quiet; the Porto end did not. It was the club's first ever win over Liverpool, and the first time Liverpool had lost a major European game after leading as late as the 80th minute.",
+    "The result lifts Porto to 14th with nine points from six games, back in the race for the knockout playoffs with two matches left. Liverpool, who had rested several senior players, drop to seventh.",
+    "The lesson is an old one, but it still lands: a record is only a description of the past. Porto turned up with a long history of losing in England and refused to let it decide the last ten minutes."
+   ],
+   "long": 1,
+   "b": 8,
+   "id": "2026-12-10-01",
+   "d": "2026-12-10"
+  },
+  {
+   "t": "philosophy",
+   "art": "steps",
+   "h": "Li Bai skipped his lessons — until he met an old woman grinding an iron rod into a needle",
+   "by": "Chinese legend · Li Bai (701–762), poet of the Tang dynasty · legend",
+   "l": "'Keep grinding and it becomes a needle.' Chinese schoolchildren still learn this story, and the saying that came from it.",
+   "u": "https://folklore.usc.edu/turning-a-metal-rod-into-a-sewing-needle-chinese-legend/",
+   "m": [
+    "Li Bai is remembered as one of China's greatest poets. But a much-loved legend says that as a boy he was restless and mischievous, and he often slipped away from his lessons because study felt slow and boring.",
+    "One day, wandering by a river, he came across an old woman sitting with a stone. She was rubbing a thick iron rod against it, again and again, with great patience.",
+    "Curious, the boy asked what she was doing. She told him she was making a sewing needle. He was puzzled — a needle from a rod that thick would take forever. Her answer was simple: if she kept at it, she could get anything done.",
+    "That reply stayed with him. In the legend, Li Bai went straight back to his books and studied with new determination, and that steady effort helped make him the poet whose verses people in China still recite more than 1,200 years later.",
+    "The story is a legend, not a recorded fact, but it lives on in a Chinese saying about grinding an iron rod into a needle. Teachers use it to tell children that even big, hard tasks give way to small, daily effort.",
+    "The takeaway: progress on anything worth doing often looks like nothing from one day to the next. The rod doesn't visibly shrink with each stroke — but it does shrink, and one day it's a needle."
+   ],
+   "long": 1,
+   "b": 8,
+   "id": "2026-12-10-02",
+   "d": "2026-12-10"
+  },
+  {
+   "t": "india",
+   "art": "javelin",
+   "h": "Milkha Singh lost his family in the chaos of Partition — then ran his way to India's first Commonwealth gold",
+   "by": "India builders · Milkha Singh (1929–2021) · 'The Flying Sikh'",
+   "l": "He was knocked out in the heats at his first Olympics. Two years later he broke the record of the man who had won it.",
+   "u": "https://theprint.in/theprint-profile/i-had-a-fire-inside-how-milkha-singh-survived-partition-poverty-to-become-the-flying-sikh/1001092",
+   "m": [
+    "Milkha Singh was born in 1929 in Gobindpura, a village in what is now Pakistan's Punjab. His childhood ended abruptly in 1947: in the violence around Partition, his parents were killed. As his village was attacked, his father is remembered to have shouted to him to run — 'Bhaag Milkha bhaag.'",
+    "He reached India as a teenager with almost nothing. Running found him later, in the Indian Army, where soldiers ran a cross-country race and the top finishers were picked for special training. He made the cut. He later said there was a fire inside him that nobody could buy or teach.",
+    "His first big test went badly. At the 1956 Olympics in Melbourne he was eliminated in the heats of the 400 metres. Instead of sulking, he studied the man who won, Charles Jenkins, and set himself a target: beat Jenkins's time of 46.7 seconds.",
+    "Two years later, in Cuttack, he did. Also in 1958 he became the first Indian to win a Commonwealth Games gold medal — a feat India would not repeat for 52 years. He went on to win four Asian Games golds and held a national record for more than 40 years.",
+    "In 1960, Pakistan's leader General Ayub Khan watched him win a race in Lahore and gave him the name that stuck: 'The Flying Sikh.' The same year, at the Rome Olympics, he finished fourth in the 400 metres, missing bronze by a tenth of a second — a race he called the biggest mistake of his career, and one that made him even more famous for how close he came.",
+    "He died in June 2021, but his story keeps inspiring: the 2013 film 'Bhaag Milkha Bhaag' took its title from his father's last words.",
+    "The lesson: he didn't get a fair start, and his first Olympics ended early. He used both as fuel — and the boy who once ran for his life became the man India watched run for glory."
+   ],
+   "long": 1,
+   "b": 9,
+   "id": "2026-12-10-03",
+   "d": "2026-12-10"
+  },
+  {
+   "t": "ancient",
+   "q": 1,
+   "art": "boulder",
+   "h": "Those who keep striving, without tiring and without letting up, will see even fate turned back.",
+   "orig": "ஊழையும் உப்பக்கம் காண்பர் உலைவின்றித் தாழாது உஞற்று பவர். (ūḻaiyum uppakkam kāṇpar ulaiviṉṟit tāḻātu uñaṟṟu pavar)",
+   "by": "Thiruvalluvar · Thirukkural, verse 620 · chapter 'Manly Effort' (Āḷviṉaiyuṭaimai) (own rendering)",
+   "l": "The closing verse of Valluvar's chapter on effort: luck may push against you, but steady, unbroken effort pushes back harder.",
+   "u": "https://projectmadurai.org/pm_etexts/utf8/pmuni0017.html",
+   "b": 9,
+   "id": "2026-12-10-04",
+   "d": "2026-12-10"
+  },
+  {
+   "t": "onthisday",
+   "art": "keys",
+   "h": "10 December 1815: Ada Lovelace is born — she would write the first computer program for a machine that was never built",
+   "by": "On this day · Ada Lovelace (1815–1852) · London",
+   "l": "Everyone else saw a calculator. She saw a machine that might one day handle music and words.",
+   "u": "https://www.nationalgeographic.com/history/history-magazine/article/this-countess-of-computing-wrote-the-first-computer-program",
+   "m": [
+    "Augusta Ada Byron was born on 10 December 1815. Her father was the famous poet Lord Byron, who left England when she was a baby and died when she was eight. Her mother, Annabella Milbanke, loved mathematics and made sure Ada was taught it seriously, hiring tutors and teaching her herself.",
+    "In 1833, aged 17, Ada met the inventor Charles Babbage at a party and soon visited his home to see a small working model of his Difference Engine, a calculating machine. She understood how it worked — something few visitors could say — and the two began a long friendship.",
+    "Babbage then designed something far more ambitious: the Analytical Engine, a steam-powered machine that could store results and use them in later calculations. In 1842 Ada translated an Italian engineer's article about it, then added her own notes, which ended up more than twice as long as the article itself.",
+    "In the most famous of these, Note G, published in 1843, she set out step by step how the engine could use punched cards to calculate a sequence called the Bernoulli numbers. It is widely considered the first computer program. She also made a bigger leap: such a machine, she argued, could work on anything that could be represented as numbers — including music and letters — not just arithmetic.",
+    "She didn't live to see any of it built. Ada died of cancer in 1852, aged just 36, and Babbage himself completed only a small part of the engine. Her ideas waited a century for the technology to catch up.",
+    "Today she is celebrated as a pioneer of computing, and in 1979 a programming language was named Ada in her honour.",
+    "The lesson: you don't need the finished machine to start thinking about what it could do. Ada wrote code for a computer that didn't exist — and she was right about where it was going."
+   ],
+   "long": 1,
+   "b": 9,
+   "id": "2026-12-10-05",
+   "d": "2026-12-10"
+  },
+  {
+   "t": "founders",
+   "art": "chip",
+   "h": "Burbn was too complicated, so its founders threw nearly all of it away — and what was left became Instagram",
+   "by": "Founders · Kevin Systrom & Mike Krieger · Instagram",
+   "l": "They noticed people only really loved one feature. They bet the company on it, and 25,000 people downloaded the new app on day one.",
+   "u": "https://businessinsider.in/ceo-kevin-systrom-reveals-the-37-billion-a-ha-moment-that-spawned-instagram/articleshow/47125554.cms",
+   "m": [
+    "Before Instagram there was Burbn, a location app Kevin Systrom started and built with his Stanford classmate Mike Krieger. You could check in to places, make plans, earn points and share photos from meet-ups. It did a lot — and that was the problem. It was confusing, and it wasn't taking off.",
+    "Looking at how people actually used it, the founders spotted something: the one thing users clearly enjoyed was posting pictures. So they asked themselves a hard question — what is the single thing that makes this product special? — and the honest answer was photos.",
+    "That meant cutting almost everything else they had built. Systrom later recalled it as 'pivot day'. They stripped Burbn down to photo sharing and focused on making that one thing fast and delightful.",
+    "The missing piece came on a trip. Systrom's girlfriend, Nicole Schuetz, said her photos never looked as good as a friend's, who used filter apps. Systrom went back to where they were staying and built a filter on his computer. It became X-Pro II. The very first photo posted on the new app, on 16 July 2010, was taken in Mexico: her foot, a stray dog and a taco stand.",
+    "On 6 October 2010, Burbn officially became Instagram. More than 25,000 people downloaded it in its first day, and it passed a million users by December. In April 2012, Facebook bought it for $1 billion.",
+    "The lesson: sometimes the way forward is subtraction. Look closely at what people already love about your work, have the courage to cut the rest, and make that one thing brilliant."
+   ],
+   "long": 1,
+   "b": 8,
+   "id": "2026-12-10-06",
+   "d": "2026-12-10"
+  },
+  {
+   "t": "stories",
+   "art": "wave",
+   "h": "Diana Nyad failed to swim from Cuba to Florida four times — at 64, on her fifth try, she walked up the beach in Key West",
+   "by": "Stories · Diana Nyad · Havana to Key West, 2 September 2013",
+   "l": "Her first attempt was in 1978. Thirty-five years, jellyfish, storms and an asthma attack later, she finally made it.",
+   "u": "https://theweek.com/articles/460490/diana-nyads-historic-cubatoflorida-swim-timeline",
+   "m": [
+    "In 1978, aged 28, Diana Nyad was already an elite marathon swimmer — she had been the first woman to swim around Manhattan. That August she tried something far bigger: to swim from Havana in Cuba across the open sea to Florida. Swimming inside a shark cage, she covered 76 miles in about 42 hours before strong winds pushed her too far off course, and she had to stop.",
+    "The dream stayed with her for more than three decades. In August 2011, at 61, she tried again, without a cage. Her shoulder hurt from early on, and then she had an asthma attack in the water. Nearly 29 hours in, she decided to stop.",
+    "A month later she was back. This time stings from Portuguese man-of-war jellyfish ended the swim after more than 40 hours, on her medical team's advice. In August 2012 she tried a fourth time and met sharks, thunderstorms, more jellyfish stings and a terrible sunburn. After three nights in the water, her crew pulled her out about 50 miles short.",
+    "Most people would have called that enough. Instead, in late August 2013, she set off from Havana's Hemingway Marina once more, supported by a team of nearly 40 people watching for sharks and jellyfish. To keep her mind steady through the long hours, she hummed songs she loved.",
+    "On 2 September 2013, aged 64, she staggered onto the beach in Key West after about 111 miles and two days and nights of swimming, her face swollen from salt water and stings. Barely able to speak clearly, she said she had three messages: never, ever give up; you are never too old to chase your dreams; and what looks like a solo sport takes a team.",
+    "The lesson: failure is information, not a verdict. Each attempt taught her and her team something, and the fifth try stood on everything the first four had taught them."
+   ],
+   "long": 1,
+   "b": 10,
+   "id": "2026-12-10-07",
+   "d": "2026-12-10"
+  },
+  {
+   "t": "quotes",
+   "q": 1,
+   "art": "bulb",
+   "h": "That brain of mine is something more than merely mortal; as time will show.",
+   "by": "Ada Lovelace · from her letters (1840s)",
+   "l": "Born on this day in 1815. Believing in what your mind can do is where the work begins — then prove it, like she did.",
+   "b": 8,
+   "id": "2026-12-10-08",
+   "d": "2026-12-10"
+  },
+  {
+   "t": "proverbs",
+   "q": 1,
+   "art": "horse",
+   "h": "The slower you go, the farther you'll get.",
+   "by": "Russian proverb · Тише едешь — дальше будешь (tishe yedesh — dalshe budesh)",
+   "l": "Steady beats hurried. A pace you can keep up will take you further than a sprint you can't.",
+   "b": 7,
+   "id": "2026-12-10-09",
+   "d": "2026-12-10"
   }
  ]
 }
