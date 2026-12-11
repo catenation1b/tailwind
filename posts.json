@@ -7146,6 +7146,222 @@
    "id": "2026-12-11-10",
    "d": "2026-12-11",
    "m": []
+  },
+  {
+   "id": "fin-157",
+   "d": "2026-12-12",
+   "t": "finance",
+   "h": "Coefficient of variation: risk per unit of return",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "A fund with higher returns isn't better if it swings much harder.",
+   "m": [
+    "The coefficient of variation (CV) divides standard deviation by the mean return. It tells you how much volatility you take on for each unit of average return.",
+    "CV = standard deviation ÷ mean. Because it is a ratio with no units, you can compare things on very different scales, like a small-cap fund and a debt fund, or a shop's monthly sales in rupees against its percentage growth.",
+    "Example: on ₹1,00,000, Fund A expects a ₹12,000 gain a year but swings by about ₹18,000; Fund B expects ₹8,000 with swings of ₹10,000. CV for A = 18,000 ÷ 12,000 = 1.5; for B = 10,000 ÷ 8,000 = 1.25. B gives less risk per rupee of expected gain.",
+    "Nuance: CV breaks down when the mean is close to zero or negative, since the ratio explodes or flips sign. It also ignores the risk-free rate; the Sharpe ratio fixes that by using excess return.",
+    "Takeaway: lower CV means less wobble for every rupee of return you expect."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
+  },
+  {
+   "id": "fin-158",
+   "d": "2026-12-12",
+   "t": "finance",
+   "h": "Roy's safety-first ratio: avoiding the return you can't afford",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "Pick the portfolio least likely to fall short of your must-have return.",
+   "m": [
+    "Roy's safety-first idea says many investors care less about maximum return and more about not dropping below a minimum, like the return needed to pay school fees.",
+    "SFRatio = (expected return − threshold return) ÷ standard deviation. Choose the portfolio with the highest ratio. If returns are roughly normal, the chance of falling short is about N(−SFRatio).",
+    "Example: a family has ₹50 lakh and needs at least 6% (₹3 lakh) a year. Portfolio A expects 10% with 12% volatility: (10 − 6) ÷ 12 = 0.33. Portfolio B expects 8% with 5% volatility: (8 − 6) ÷ 5 = 0.40. B wins, with about a 34% shortfall chance versus 37% for A.",
+    "Nuance: when the threshold equals the risk-free rate, the safety-first ratio becomes the Sharpe ratio. The shortfall probability depends on the normal assumption, which understates fat tails.",
+    "Takeaway: if missing a target would hurt, rank portfolios by the safety-first ratio, not raw return."
+   ],
+   "long": 1,
+   "art": "bow",
+   "b": 7
+  },
+  {
+   "id": "fin-159",
+   "d": "2026-12-12",
+   "t": "finance",
+   "h": "The lognormal distribution: why prices can't go below zero",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "Returns can be bell-shaped, but prices are not.",
+   "m": [
+    "A variable is lognormal if its natural log is normally distributed. Share prices are often modelled this way because continuously compounded returns are assumed normal, which makes the price lognormal.",
+    "A lognormal distribution starts at zero, never goes negative and has a long right tail. That fits reality: a share can fall at most 100% but can rise many times over.",
+    "Example: a ₹100 share with an expected continuously compounded return of 10% and volatility of 20% a year. The median price after a year is 100 × e^0.10 ≈ ₹110.52, but the mean is 100 × e^(0.10 + 0.20²÷2) ≈ ₹112.75, pulled up by the right tail.",
+    "Nuance: the normal distribution suits returns, not prices. Using a normal curve for prices wrongly allows negative values. The lognormal is also what sits under the Black-Scholes option model.",
+    "Takeaway: model returns as normal and prices as lognormal, with the mean above the median."
+   ],
+   "long": 1,
+   "art": "wave",
+   "b": 7
+  },
+  {
+   "id": "fin-160",
+   "d": "2026-12-12",
+   "t": "finance",
+   "h": "The binomial distribution: counting wins in repeated tries",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "How likely is exactly 3 winning trades out of 5?",
+   "m": [
+    "The binomial distribution gives the probability of a set number of successes in n independent trials, each with the same success chance p. Each trial has only two outcomes, like a trade that wins or loses.",
+    "P(x successes) = nCx × p^x × (1 − p)^(n − x). The expected number of successes is np and the variance is np(1 − p).",
+    "Example: a trader makes 5 independent trades, each with a 60% chance of earning ₹2,000 and a 40% chance of losing ₹1,000. P(exactly 3 wins) = 10 × 0.6³ × 0.4² = 34.56%. Expected wins = 3, and expected profit = 5 × (0.6 × 2,000 − 0.4 × 1,000) = ₹4,000.",
+    "Nuance: the trials must be independent with a constant p. Trades in the same sector on the same day often move together, so real outcomes cluster more than the binomial predicts.",
+    "Takeaway: binomial = n independent yes-or-no tries with the same odds; count the ways and multiply."
+   ],
+   "long": 1,
+   "art": "steps",
+   "b": 7
+  },
+  {
+   "id": "fin-161",
+   "d": "2026-12-12",
+   "t": "finance",
+   "h": "Chebyshev's inequality: a safety net for any distribution",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "Even if returns aren't normal, you can still bound how far they stray.",
+   "m": [
+    "Chebyshev's inequality says that for any distribution, at least 1 − 1/k² of observations lie within k standard deviations of the mean, for any k greater than 1.",
+    "So at least 75% fall within 2 standard deviations and at least 88.9% within 3. It needs no assumption about shape, which makes it handy when data is skewed or fat-tailed.",
+    "Example: a fund averages a ₹12,000 yearly gain on ₹1,00,000 with a standard deviation of ₹15,000. At least 75% of years should land between −₹18,000 and +₹42,000 (2 standard deviations), and at least 88.9% between −₹33,000 and +₹57,000.",
+    "Nuance: the bounds are deliberately loose. A normal distribution would put about 95% within 2 standard deviations, so Chebyshev gives a minimum, not a forecast.",
+    "Takeaway: when you don't trust the shape, Chebyshev tells you the least you can count on."
+   ],
+   "long": 1,
+   "art": "keys",
+   "b": 7
+  },
+  {
+   "id": "fin-162",
+   "d": "2026-12-12",
+   "t": "finance",
+   "h": "Sampling biases: why a great backtest can lie",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "Test enough rules and one will look brilliant by chance.",
+   "m": [
+    "Sampling biases make results look better than reality. The big ones: data snooping (testing many ideas and keeping the winner), survivorship bias (dropping funds or stocks that died), look-ahead bias (using data not yet available at the time) and time-period bias (results that hold only in one era).",
+    "They creep in through how data is chosen, not through bad arithmetic, so the numbers look clean. The fix is to set the hypothesis first, use point-in-time data, include dead companies and test on fresh periods.",
+    "Example: a backtest turns ₹1 lakh into ₹4 lakh in 10 years, about 14.9% a year. But it was the best of 200 rules tried. At a 5% significance level, about 10 of 200 useless rules would pass by luck alone. It also bought on March year-end profits that companies only published in May: look-ahead bias.",
+    "Nuance: a strategy that works in-sample but has no economic reason behind it is a red flag. Out-of-sample testing is the honest check.",
+    "Takeaway: ask how many ideas were tried and what data was really known on each date."
+   ],
+   "long": 1,
+   "art": "scroll",
+   "b": 7
+  },
+  {
+   "id": "fin-163",
+   "d": "2026-12-12",
+   "t": "finance",
+   "h": "Target downside deviation: measuring only the bad swings",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "Investors don't mind upside surprises, so why count them as risk?",
+   "m": [
+    "Target downside deviation (target semideviation) measures how far returns fall below a target, ignoring returns above it. It is the risk measure behind the Sortino ratio.",
+    "Take only returns below the target B, square each shortfall (R − B), add them, divide by (n − 1) using all observations, and take the square root. Sortino = (mean return − target) ÷ downside deviation.",
+    "Example: a fund's five yearly returns are 12%, −4%, 8%, 15% and 2%, with a 6% target (₹6,000 on ₹1 lakh). Shortfalls are −10 and −4. (100 + 16) ÷ 4 = 29, so downside deviation = √29 ≈ 5.39%, versus a standard deviation of 7.67%. Mean = 6.6%, so Sortino ≈ 0.6 ÷ 5.39 = 0.11.",
+    "Nuance: the divisor is n − 1 for the whole sample, not just the count of bad years. Change the target and the number changes, so always state it.",
+    "Takeaway: downside deviation counts only the pain, which is often what investors actually feel."
+   ],
+   "long": 1,
+   "art": "well",
+   "b": 7
+  },
+  {
+   "id": "fin-164",
+   "d": "2026-12-12",
+   "t": "finance",
+   "h": "ANOVA and the F-test: does the regression explain anything?",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "R² says how much; the F-test says whether it's real.",
+   "m": [
+    "Analysis of variance (ANOVA) splits the total variation in Y into the part the regression explains and the part left over. Total (SST) = explained (RSS) + unexplained (SSE).",
+    "R² = RSS ÷ SST. The F-statistic = (RSS ÷ k) ÷ (SSE ÷ (n − k − 1)), where k is the number of X variables. A large F means the model explains more than chance would. The standard error of estimate = √(SSE ÷ (n − 2)) shows the typical miss.",
+    "Example: a shop regresses 32 months of sales (₹ lakh) on ad spend. SST = 100, RSS = 60, SSE = 40. R² = 0.60; F = 60 ÷ (40 ÷ 30) = 45, far above the 5% critical value of about 4.17, so the link is significant. Standard error ≈ √(40 ÷ 30) ≈ ₹1.15 lakh per month.",
+    "Nuance: with one X variable, the F-test gives the same answer as the t-test on the slope (F = t²). A significant fit still doesn't prove that ad spend causes sales.",
+    "Takeaway: R² measures fit, F tests it, and the standard error tells you how wrong a forecast usually is."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
+  },
+  {
+   "id": "fin-165",
+   "d": "2026-12-12",
+   "t": "finance",
+   "h": "Counting rules: combinations and permutations",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "How many 3-stock portfolios can you build from 10 names?",
+   "m": [
+    "Counting rules tell you how many ways outcomes can happen, which feeds directly into probabilities. Use combinations when order doesn't matter and permutations when it does.",
+    "Combinations: nCr = n! ÷ (r! × (n − r)!). Permutations: nPr = n! ÷ (n − r)!. To split n items into labelled groups, use the multinomial: n! ÷ (n1! × n2! × …).",
+    "Example: from 10 Nifty stocks, the number of 3-stock portfolios (equal ₹1 lakh each, order irrelevant) is 10C3 = 120. Ranking the top 3 as first, second and third is 10P3 = 720. Labelling all 10 as 5 buy, 3 hold and 2 sell gives 10! ÷ (5! × 3! × 2!) = 2,520 ways.",
+    "Nuance: the binomial formula's nCx term is just the combination count. Mixing up the two rules is the most common error: ranking implies order, choosing a set does not.",
+    "Takeaway: order matters, use permutations; order doesn't, use combinations."
+   ],
+   "long": 1,
+   "art": "book",
+   "b": 7
+  },
+  {
+   "id": "fin-166",
+   "d": "2026-12-12",
+   "t": "finance",
+   "h": "Bootstrap resampling: building a distribution from your own data",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "No formula for the error? Resample and let the data show you.",
+   "m": [
+    "Bootstrapping estimates the uncertainty of a statistic by repeatedly drawing samples, with replacement, from the one sample you already have, and recomputing the statistic each time.",
+    "Each resample is the same size as the original. After thousands of draws, the spread of the recomputed statistic approximates its standard error, with no need for a neat formula or a normal assumption.",
+    "Example: a café's monthly profit over 10 months (₹ thousand) is 42, 55, 38, 61, 47, 52, 35, 58, 44 and 68, an average of ₹50,000. The formula s ÷ √n gives a standard error of about ₹3,360. In our 10,000-resample bootstrap, the spread of averages came out at about ₹3,180, close to the formula.",
+    "Nuance: bootstrapping can't add information the sample doesn't have. With few observations or a rare-event tail missing from the data, it will understate risk. It differs from Monte Carlo, which draws from an assumed distribution.",
+    "Takeaway: bootstrap reuses your real data to estimate uncertainty when formulas run out."
+   ],
+   "long": 1,
+   "art": "cup",
+   "b": 7
+  },
+  {
+   "id": "fin-167",
+   "d": "2026-12-12",
+   "t": "finance",
+   "h": "Chi-square test of independence: are two traits linked?",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "Do big funds beat the index more often than small ones?",
+   "m": [
+    "The chi-square test of independence checks whether two categorical variables are related, using a contingency table of counts. It is a nonparametric test because it works on counts, not on a mean or a variance.",
+    "Expected count in each cell = row total × column total ÷ grand total. χ² = Σ (observed − expected)² ÷ expected, with degrees of freedom = (rows − 1) × (columns − 1). A large χ² means the variables are probably not independent.",
+    "Example: 200 equity funds are split into large (AUM above ₹10,000 crore) and small. Of 100 large funds, 40 beat the index; of 100 small funds, 60 did. Each expected count is 50, so χ² = 4 × (10² ÷ 50) = 8. With 1 degree of freedom the 5% critical value is 3.84, so we reject independence: size and performance look linked.",
+    "Nuance: the test shows association, not direction or cause. It also needs reasonably large expected counts, roughly 5 or more per cell, to be reliable.",
+    "Takeaway: compare observed counts with what independence predicts; big gaps mean a real link."
+   ],
+   "long": 1,
+   "art": "web",
+   "b": 7
+  },
+  {
+   "id": "fin-168",
+   "d": "2026-12-12",
+   "t": "finance",
+   "h": "Testing a correlation: real link or noise?",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "A correlation of 0.3 can be meaningful or meaningless, depending on sample size.",
+   "m": [
+    "A sample correlation can look sizeable just by chance. The t-test checks whether the true correlation is different from zero.",
+    "t = r × √(n − 2) ÷ √(1 − r²), with n − 2 degrees of freedom. If |t| exceeds the critical value, the correlation is significant. Larger samples make the same r more convincing.",
+    "Example: an analyst finds r = 0.30 between monthly rupee-dollar moves and IT stock returns. With 38 months, t = 0.3 × 6 ÷ 0.954 ≈ 1.89, below the 5% critical value of about 2.03: not significant. With 102 months, t = 0.3 × 10 ÷ 0.954 ≈ 3.14, above about 1.98: significant.",
+    "Nuance: significant doesn't mean strong. With huge samples, even r = 0.05 passes the test while explaining almost nothing. Correlation also only captures straight-line links and is easily skewed by outliers.",
+    "Takeaway: judge a correlation by both its size and its t-test, and remember sample size drives significance."
+   ],
+   "long": 1,
+   "art": "bulb",
+   "b": 7
   }
  ]
 }
