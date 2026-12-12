@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "posts": [
   {
    "t": "founders",
@@ -4243,46 +4243,6 @@
    "b": 7
   },
   {
-   "t": "football",
-   "art": "pitch",
-   "h": "Barcola's 95th-minute winner sends Anfield wild against Sunderland",
-   "by": "Premier League · Wed 2 Dec · Liverpool 2-1 Sunderland",
-   "l": "Sunderland looked to have earned a point. Then a half-time substitute was in the right place in the fifth minute of added time.",
-   "long": 1,
-   "m": [
-    "Liverpool started fast at Anfield. Inside the first ten minutes Florian Wirtz ran onto a through pass and lifted the ball over goalkeeper Robin Roefs. A VAR check on the build-up found nothing conclusive, and the goal stood. It was his third in four league games.",
-    "Then the hosts eased off. On 33 minutes Alisson, usually so reliable, let a near-post shot from Wilson Isidor squeeze past him, and Sunderland were level.",
-    "At half-time Liverpool made changes, sending on Bradley Barcola, Alexis Mac Allister and Milos Kerkez. They pressed and pressed, but Sunderland held firm. Jules Ahoka even cleared a goal-bound effort off the line, and it looked as if the visitors would leave with a hard-earned point.",
-    "In the 95th minute, Mac Allister's shot took a deflection and dropped kindly. Barcola, one of the half-time substitutes, was there to slide it in from close range. Anfield erupted.",
-    "The win came after a flat draw with Everton at the weekend, and it keeps Liverpool's season moving. Sunderland, two points from safety, will feel they deserved more.",
-    "Lesson: being ready matters as much as being brilliant. The player who keeps showing up in the right place eventually gets the chance."
-   ],
-   "u": "https://www.flashscore.com/news/liverpool-sunderland-premier-league-report-december-2-2026/nBoF9OI7/",
-   "b": 8,
-   "id": "2026-12-04-01",
-   "d": "2026-12-04"
-  },
-  {
-   "t": "football",
-   "art": "pitch",
-   "h": "Three half-time changes, one sub's equaliser: Spurs fight back to draw with Fulham",
-   "by": "Premier League · Thu 3 Dec · Tottenham 1-1 Fulham",
-   "l": "After a poor first half, Roberto De Zerbi changed three players at the break. One of them scored.",
-   "long": 1,
-   "m": [
-    "On a wet night in north London, Fulham went ahead on 21 minutes. Antonee Robinson raced clear down the left and cut the ball back for Rodrigo Muniz to finish.",
-    "Spurs struggled. Pedro Porro thought he had equalised just after the half-hour, but the goal was ruled out for a foul on Robinson. Fulham also missed an open goal after a scuffed pass from Spurs' goalkeeper.",
-    "At half-time Roberto De Zerbi made three substitutions. It was a clear message that the first half was not good enough.",
-    "On the hour it paid off. Tonali found Marmoush, who laid the ball off to substitute Lucas Bergvall, and his shot deflected off Calvin Bassey and past Bernd Leno. Both sides chased a winner, but it stayed 1-1.",
-    "Spurs move up to eighth on 19 points and have lost only one of their last eight league games. Next up is the north London derby against Arsenal on Sunday.",
-    "Lesson: when the first half goes wrong, change something. The second half is a fresh chance, but only if you use it differently."
-   ],
-   "u": "https://www.espn.com/soccer/report/_/gameId/401878749",
-   "b": 7,
-   "id": "2026-12-04-02",
-   "d": "2026-12-04"
-  },
-  {
    "t": "philosophy",
    "art": "circle",
    "h": "The king's ring that said: 'This too shall pass'",
@@ -7362,6 +7322,187 @@
    "long": 1,
    "art": "bulb",
    "b": 7
+  },
+  {
+   "t": "football",
+   "art": "pitch",
+   "h": "Five straight defeats, 2–0 down at home to a second-tier side — then Real Sociedad scored three in 13 minutes",
+   "by": "Europa League · Real Sociedad 3–2 Torreense · 10 Dec 2026",
+   "l": "A losing streak can feel like gravity. Kubo and a late substitute decided it didn't have to be.",
+   "u": "https://www.football-espana.net/2026/12/11/kubo-inspires-real-sociedad-to-come-from-two-down-and-beat-torreense-3-2",
+   "m": [
+    "Real Sociedad walked out at Anoeta on Thursday night carrying a heavy bag. They had lost five games in a row in all competitions — to Villarreal, Real Madrid, Sevilla, Crystal Palace and Racing Santander. Their opponents, Torreense, play in Portugal's second tier, and on paper this was the night the run should end.",
+    "Football doesn't read paper. Just before half-time, Jorge Aguirre de Céspedes put Torreense ahead from a Dany Jean pass. Midway through the second half, Malik Abubakari made it 2–0. With about 20 minutes left, the home crowd had every reason to expect a sixth defeat.",
+    "Then the game flipped. In the 73rd minute a Takefusa Kubo shot squeezed past goalkeeper Lucas Paes — officially an own goal, though local reports said it was all Kubo. Two minutes later Kubo finished a move set up by captain Mikel Oyarzabal, and suddenly it was 2–2.",
+    "The winner came in the 86th minute. Kubo, who had been frustrated in recent weeks but, his coach said, training well, slid a pass across for Orri Steinn Óskarsson to turn in. Local reports also praised young academy player Dani Díaz, who came off the bench and started the move for the third goal.",
+    "The numbers showed how hard La Real had pushed: 11 corners to two, and far more of the ball. Torreense's keeper made five saves. Even so, it took a burst of belief in the last 20 minutes to turn pressure into goals.",
+    "The win lifted Real Sociedad to eight points and into the play-off places with two league-phase games still to play.",
+    "The lesson: a losing streak is a story, not a sentence. One goal changes the mood, and the next one changes the result."
+   ],
+   "long": 1,
+   "b": 8,
+   "id": "2026-12-12-01",
+   "d": "2026-12-12"
+  },
+  {
+   "t": "football",
+   "art": "pitch",
+   "h": "Bournemouth led twice — and twice Viktoria Plzeň came back, to win 3–2 in England",
+   "by": "Europa League · Bournemouth 2–3 Viktoria Plzeň · 10 Dec 2026",
+   "l": "Behind after seven minutes and again at half-time, the Czech visitors kept answering — then held on with ten men.",
+   "u": "https://www.skysports.com/football/bournemouth-vs-fc-viktoria-plzen/577836",
+   "m": [
+    "Bournemouth arrived at Thursday's Europa League game with a perfect record in the competition. Visiting a Premier League ground is a daunting job for any team, and Viktoria Plzeň fell behind inside seven minutes when Junior Kroupi finished a short-corner routine.",
+    "Plzeň didn't flinch. Ten minutes later Patrik Hrošovský raced clear and hit the post, and Christophe Kabongo was there to sweep in the rebound. 1–1.",
+    "Bournemouth went ahead again just before half-time, when Amine Adli rose above Sampson Dweh to head in a David Brooks cross — losing a tooth in the process. Being pegged back once is hard; being pegged back twice is where many visiting teams fold.",
+    "Instead, Plzeň struck 44 seconds after the restart, Filip Prebsl hitting a shot from the edge of the area. Bournemouth hit the bar and pushed hard, but in the 66th minute Matěj Vydra found Tobias Paliscak, who curled the ball into the far corner. For the first time all night, Plzeň were in front.",
+    "The ending tested them once more. Deep in stoppage time Prebsl was stretchered off, and with all their substitutes used, Plzeň had to see out the closing minutes with ten men. They did. It was Bournemouth's first defeat of this league phase.",
+    "The lesson: falling behind is information, not a verdict. Plzeň answered every setback with the next good action — and that is how underdogs win away from home."
+   ],
+   "long": 1,
+   "b": 8,
+   "id": "2026-12-12-02",
+   "d": "2026-12-12"
+  },
+  {
+   "t": "philosophy",
+   "art": "wave",
+   "h": "Yu the Great fought China's floods for 13 years — and walked past his own front door three times without going in",
+   "by": "Legend · Yu the Great (Da Yu) · ancient China",
+   "l": "His father tried to block the water and failed. Yu studied that failure and did the opposite: he gave the rivers somewhere to go.",
+   "u": "https://thechinaproject.com/2020/08/24/yu-the-great-tamer-of-chinas-greatest-floods/",
+   "m": [
+    "In Chinese legend, a great flood once covered the land. Rivers burst their banks, farms vanished and people fled to the hills. The ruler gave the job of stopping it to a man named Gun. He worked for years and, the story says, failed badly.",
+    "The task then passed to his son, Yu. Rather than starting from pride or from scratch, Yu began with his father's mistakes. Where blocking the water had only made it pile up and break through, Yu chose a different method: he dredged riverbeds and dug canals to split the rivers and guide the water out to sea, reducing its force.",
+    "The work was enormous, and the legend says it took 13 years. The most famous detail is a quiet one. During those years Yu passed his own front door three times and never went in — even, in one version, when he heard his young son calling for him. He felt the job wasn't finished.",
+    "When the waters were finally tamed, the channels did more than stop floods; they carried water to fields for irrigation and made it possible for people to settle along the river banks. The ruler Shun named Yu as his successor, and tradition remembers him as the founder of the Xia dynasty.",
+    "Historians are careful here: Yu's name first appears in writings from centuries after his supposed lifetime, and nobody can prove he existed. But the story has been told for thousands of years because what it teaches is real.",
+    "Two lessons sit inside it. First, learn from the failure in front of you — Yu didn't repeat his father's approach, he reversed it. Second, big problems are rarely solved by force. Yu didn't fight the river; he worked with it, one channel at a time, until the impossible was done."
+   ],
+   "long": 1,
+   "b": 8,
+   "id": "2026-12-12-03",
+   "d": "2026-12-12"
+  },
+  {
+   "t": "india",
+   "art": "steps",
+   "h": "At 17, Sudha Chandran lost her right leg — then a Jaipur Foot and a doctor's 'yes' put her back on stage",
+   "by": "India builders · Sudha Chandran · Bharatanatyam dancer and actor",
+   "l": "Everyone assumed her dancing was over. Twenty months later she performed again — and her story became a film in which she played herself.",
+   "u": "https://www.medboundtimes.com/physical-therapy/jaipur-foot-sudha-chandran-dr-p-k-sethi",
+   "m": [
+    "Sudha Chandran was a young Bharatanatyam dancer with a bright future when, in 1981, at the age of 17, she was badly hurt in a bus accident. Poor care at a local hospital led to gangrene, and doctors had to amputate her right leg.",
+    "For a classical dancer, whose art lives in the feet, it looked like the end. She feared she would never dance again — and plenty of people around her thought the same.",
+    "About five months after the amputation, she heard about the Jaipur Foot, a low-cost artificial limb developed in Jaipur by orthopaedic surgeon Dr. Pramod Karan Sethi with craftsman Ram Chandra Sharma. She contacted Dr. Sethi, and he gave her the answer nobody else had: yes, dancing again was possible.",
+    "Saying yes was the easy part. Dr. Sethi and his craftsmen reworked the limb for her, changing the ankle and using more flexible materials so the foot had more spring and could cope with the sudden shifts of weight that dance demands. Then came the slow, painful work of learning to move again — balance, rhythm, trust.",
+    "About 20 months after the amputation, Sudha Chandran stepped back on stage and performed in public. Her story was so striking that it became the Telugu film Mayuri (1984), later remade in Hindi as Naache Mayuri (1986). In both, she played herself.",
+    "She went on to a long career in film and television, but the first comeback is the part worth remembering: one doctor's belief, a craftsman's skill and a teenager's refusal to quit.",
+    "The lesson: when the world says 'never', find the one person who says 'let's try' — and then do the work that makes it true."
+   ],
+   "long": 1,
+   "b": 9,
+   "id": "2026-12-12-04",
+   "d": "2026-12-12"
+  },
+  {
+   "t": "ancient",
+   "q": 1,
+   "art": "well",
+   "h": "Those who searched, found — by diving into deep water. I, poor fool, was scared of drowning, and stayed sitting on the shore.",
+   "orig": "जिन खोजा तिन पाइया, गहरे पानी पैठ। मैं बपुरा बूडन डरा, रहा किनारे बैठ॥ (jin khoja tin paiya, gahre paani paith; main bapura boodan dara, raha kinare baith)",
+   "by": "Kabir · 15th-century doha (own rendering)",
+   "l": "Kabir laughs at himself to make the point: the pearls are at the bottom, and the shore is where fear keeps you.",
+   "u": "https://www.indiatvnews.com/buzz/news-reminiscence-of-sant-kabir-s-dohas-on-his-death-anniversary-prime-minister-pays-tribute-449962",
+   "m": [],
+   "b": 9,
+   "id": "2026-12-12-05",
+   "d": "2026-12-12"
+  },
+  {
+   "t": "onthisday",
+   "art": "chat",
+   "h": "12 December 1901: experts said radio couldn't cross the ocean — Marconi heard three faint clicks from 2,000 miles away",
+   "by": "On this day · Guglielmo Marconi · Poldhu, Cornwall to St. John's, Newfoundland",
+   "l": "The signal was just the letter 'S' in Morse code. It was enough to change how the world talks.",
+   "u": "https://www.history.com/this-day-in-history/december-12/marconi-sends-first-atlantic-wireless-transmission",
+   "m": [
+    "On 12 December 1901, Guglielmo Marconi sat listening in St. John's, Newfoundland. More than 2,000 miles away, a station at Poldhu in Cornwall, England, was tapping out the Morse code for the letter 'S' — three short dots. Marconi heard them. A wireless signal had crossed the Atlantic.",
+    "He was only about 27. Back home in Italy his wireless experiments had won little encouragement, so in 1896 he moved to England to keep working. Early on, his signals reached only a few miles. Step by step he pushed the distance further, and in 1899 he sent a signal across the English Channel.",
+    "The ocean was a different scale of challenge, and serious critics said it couldn't be done. Radio waves travel in straight lines, they argued, and the curve of the Earth would block them beyond about 200 miles.",
+    "Marconi tried anyway — and the signal arrived. The twist is that the critics were partly right: radio waves don't bend around the Earth. What nobody yet understood was that they could bounce off a layer of the upper atmosphere, the ionosphere, and come back down far away. By trying, Marconi found an answer the theory hadn't imagined.",
+    "In 1909 he shared the Nobel Prize in physics with Ferdinand Braun. When he died in 1937, radio stations of the BBC fell silent for two minutes in his honour — a fitting tribute from the medium he helped create.",
+    "The lesson: experts describe what is known. Sometimes the only way to discover what is possible is to build the thing and listen."
+   ],
+   "long": 1,
+   "b": 9,
+   "id": "2026-12-12-06",
+   "d": "2026-12-12"
+  },
+  {
+   "t": "founders",
+   "art": "bow",
+   "h": "Rovio made 51 games that didn't break through — the 52nd, built while the company was nearly broke, was Angry Birds",
+   "by": "Founders · Mikael & Niklas Hed · Rovio, Finland",
+   "l": "Layoffs, a near-sale, and an idea that almost got dropped two months in. Then a cartoon bird changed everything.",
+   "u": "https://yourstory.com/2012/08/angry-birds-how-it-turned-the-table-around-for-a-nearly-bankrupt-rovio",
+   "m": [
+    "Rovio was founded in Finland in 2003 as a small mobile games studio. For years it did solid but unglamorous work: it developed 51 titles, many made for other companies. Some of those deals earned good money, but none of the games became a hit the studio could call its own.",
+    "By 2008 and 2009 the business was struggling badly. Co-founder Niklas Hed later said he had to lay off 20 friends in 2008, and selling the company was a real possibility. Run by cousins Mikael and Niklas Hed, Rovio was close to bankruptcy.",
+    "The team decided to bet on creating its own character and brand. Developer Jaakko Iisalo, who had seen several of his earlier ideas turned down, sketched a group of round, cross-looking birds. The bosses liked them, and months of changes and testing followed.",
+    "Even then the project nearly died. About two months in, the game didn't feel right — the birds' flight and bounce seemed unnatural — and the team considered switching to something else. They kept going and kept polishing instead.",
+    "Angry Birds launched on Apple's App Store in December 2009. It was not an instant smash: for months it got little attention in the US and UK. Rovio built up from smaller markets, topping the Finnish App Store with only a few hundred downloads, and grew from there. In time it reached number one in the US, and by 2012 the company reported more than a billion downloads.",
+    "The lesson: 51 'failures' were really 51 rounds of practice. When the right idea finally came, Rovio had the skill to build it — and the stubbornness not to quit two months before it worked."
+   ],
+   "long": 1,
+   "b": 9,
+   "id": "2026-12-12-07",
+   "d": "2026-12-12"
+  },
+  {
+   "t": "stories",
+   "art": "steps",
+   "h": "Terry Fox lost a leg to cancer at 18 — then ran a marathon a day for 143 days to raise money for a cure",
+   "by": "Stories · Terry Fox · the Marathon of Hope, Canada, 1980",
+   "l": "He set out to raise one dollar from every Canadian. He did — and the run he started still happens every year.",
+   "u": "https://thecanadianencyclopedia.ca/en/article/terry-fox",
+   "m": [
+    "Terry Fox was a young athlete from British Columbia when pain in his knee turned out to be bone cancer. In March 1977, at just 18, doctors amputated his right leg 15 cm above the knee.",
+    "The night before his surgery, his former basketball coach brought him a magazine article about Dick Traum, an amputee who had run the New York City Marathon. During the hard months of chemotherapy, watching other patients suffer, Terry formed a plan: he would run across Canada to raise money for cancer research.",
+    "He started small. He ran laps at night on a school track, building strength on an artificial leg modified for running. In August 1979 he completed a 17-mile race. It hurt, and he kept training.",
+    "On 12 April 1980 he dipped his artificial leg in the Atlantic Ocean near St. John's, Newfoundland, and set off west. Day after day he averaged about 42 km — roughly a full marathon — with his famous hop-step stride, through rain, wind and heat.",
+    "After 143 days and 5,373 km, near Thunder Bay, Ontario, he had to stop: the cancer had spread to his lungs. Terry died in June 1981, just before his 23rd birthday. But by then the Marathon of Hope had raised about $24 million — his goal of one dollar for every Canadian.",
+    "His run never really ended. The first Terry Fox Run was held in 1981, and the Terry Fox Foundation has since raised more than $800 million for cancer research. Every year, people around the world run in his name.",
+    "The lesson: you don't have to finish the whole road for your journey to matter. Start the run — others will carry it on."
+   ],
+   "long": 1,
+   "b": 10,
+   "id": "2026-12-12-08",
+   "d": "2026-12-12"
+  },
+  {
+   "t": "quotes",
+   "q": 1,
+   "art": "mountain",
+   "h": "If one advances confidently in the direction of his dreams, he will meet with a success unexpected in common hours.",
+   "by": "Henry David Thoreau · Walden (1854)",
+   "l": "Thoreau wrote this after two years living simply in a cabin he built himself — proof that a bold step can start very small.",
+   "m": [],
+   "b": 8,
+   "id": "2026-12-12-09",
+   "d": "2026-12-12"
+  },
+  {
+   "t": "proverbs",
+   "q": 1,
+   "art": "seed",
+   "h": "You'll never plough a field by turning it over in your mind.",
+   "by": "Irish proverb",
+   "l": "Planning has its place. But the field only changes when the plough moves.",
+   "m": [],
+   "b": 8,
+   "id": "2026-12-12-10",
+   "d": "2026-12-12"
   }
  ]
 }
