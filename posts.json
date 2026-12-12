@@ -7503,6 +7503,222 @@
    "b": 8,
    "id": "2026-12-12-10",
    "d": "2026-12-12"
+  },
+  {
+   "id": "fin-169",
+   "d": "2026-12-13",
+   "t": "finance",
+   "h": "Harmonic mean: the maths behind rupee cost averaging",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "Put the same rupees in every month and your average cost lands below the average price.",
+   "m": [
+    "The harmonic mean is the number of observations divided by the sum of their reciprocals: n ÷ (1/x₁ + 1/x₂ + … + 1/xₙ). It is the right average when you spend a fixed amount on something whose price keeps changing.",
+    "A fixed rupee amount buys more units when the price is low and fewer when it is high. So your average cost per unit equals the harmonic mean of the prices, which is always at or below the geometric mean, which is at or below the arithmetic mean.",
+    "Example: a SIP of ₹10,000 a month buys a fund at NAVs of ₹40, ₹50 and ₹25. Units bought: 250 + 200 + 400 = 850 for ₹30,000, so the average cost is ₹35.29. The simple average NAV is ₹38.33. Check: 3 ÷ (1/40 + 1/50 + 1/25) = 3 ÷ 0.085 = ₹35.29.",
+    "Nuance: this is arithmetic, not magic. A lower average cost does not guarantee a profit, and in a market that mostly rises, investing a lump sum upfront often ends with more money than spreading it out.",
+    "Takeaway: fixed amounts at varying prices mean your cost is the harmonic mean, which is the smallest of the three averages."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
+  },
+  {
+   "id": "fin-170",
+   "d": "2026-12-13",
+   "t": "finance",
+   "h": "Covariance from scenarios: weighting each outcome by its chance",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "When you have forecasts, not history, weight every deviation by its probability.",
+   "m": [
+    "Covariance measures whether two returns tend to move together. With a forecast table of scenarios, it is the probability-weighted average of the product of each asset's deviation from its expected return.",
+    "Steps: find each expected return, E(R) = Σ p × R. Then Cov(A,B) = Σ p × [R_A − E(R_A)] × [R_B − E(R_B)]. A positive result means they tend to rise together; negative means one tends to rise as the other falls.",
+    "Example: boom (30%): stock 20%, bond 4%; normal (50%): stock 10%, bond 6%; slowdown (20%): stock −10%, bond 9%. E(stock) = 9%, E(bond) = 6%. Covariance = 0.3×11×(−2) + 0.5×1×0 + 0.2×(−19)×3 = −6.6 + 0 − 11.4 = −18 (%²), or −0.0018. Negative, so ₹1 lakh split between them would swing less than either alone.",
+    "Common mistake: treating each scenario as equally likely or dividing by n − 1. The n − 1 rule is for estimating covariance from a sample of past returns; with forecast probabilities, the probabilities themselves are the weights.",
+    "Takeaway: for forward-looking covariance, multiply deviations, weight by probability, and add."
+   ],
+   "long": 1,
+   "art": "web",
+   "b": 7
+  },
+  {
+   "id": "fin-171",
+   "d": "2026-12-13",
+   "t": "finance",
+   "h": "Spearman rank correlation: when the data won't behave",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "Rank the numbers first, and outliers and odd shapes stop distorting the link.",
+   "m": [
+    "Spearman's rank correlation measures how closely two rankings agree. It is a non-parametric test, meaning it doesn't assume the data follow a normal distribution.",
+    "Rank each variable, find the difference in ranks (d) for every item, and use rₛ = 1 − 6Σd² ÷ [n(n² − 1)]. The answer runs from −1 to +1, like ordinary correlation. For larger samples (above about 30), a t-test on rₛ checks significance; small samples use special tables.",
+    "Example: five equity funds ranked 1 to 5 by lowest expense ratio and by highest 5-year return. Expense ranks 1, 2, 3, 4, 5; return ranks 2, 1, 3, 5, 4. Differences −1, 1, 0, −1, 1, so Σd² = 4. rₛ = 1 − 24 ÷ (5 × 24) = 0.8: cheaper funds tended to rank higher on returns in this sample.",
+    "Nuance: ranking throws away how far apart the values are. A fund that beat the next one by 10 points counts the same as one that won by 0.1. Use non-parametric tests when data are ranks, heavily skewed or full of outliers; otherwise parametric tests have more power.",
+    "Takeaway: if the numbers are messy, compare their ranks instead."
+   ],
+   "long": 1,
+   "art": "steps",
+   "b": 7
+  },
+  {
+   "id": "fin-172",
+   "d": "2026-12-13",
+   "t": "finance",
+   "h": "Log-lin regression: fitting a growth curve with a straight line",
+   "by": "CFA Level 1 · Quantitative methods",
+   "l": "Take the log of Y and steady percentage growth becomes a straight line.",
+   "m": [
+    "Simple regression assumes a straight-line link between X and Y. When Y grows by a roughly constant percentage, like revenue compounding over years, the plain line fits badly. A log-lin model regresses ln(Y) on X instead.",
+    "In ln(Y) = b₀ + b₁X, the slope b₁ is the continuous growth rate per unit of X. Other forms: lin-log (Y on ln X) and log-log (ln Y on ln X), where the slope is an elasticity, the % change in Y for a 1% change in X.",
+    "Example: a company's revenue (₹ crore) against years gives ln(Revenue) = 4.6 + 0.12 × Year. The yearly growth is e^0.12 − 1 ≈ 12.75%. For Year 5: ln(Revenue) = 4.6 + 0.6 = 5.2, so forecast revenue = e^5.2 ≈ ₹181 crore.",
+    "Common mistakes: forgetting to convert the forecast back with e^ (5.2 is not ₹5.2 crore), and comparing R² between a model of Y and a model of ln Y. They explain different things, so their R² values aren't comparable.",
+    "Takeaway: when growth is in percentages, fit a straight line to the log, then exponentiate to come home."
+   ],
+   "long": 1,
+   "art": "wave",
+   "b": 7
+  },
+  {
+   "id": "fin-173",
+   "d": "2026-12-13",
+   "t": "finance",
+   "h": "Income and cross-price elasticity: luxuries, substitutes and complements",
+   "by": "CFA Level 1 · Economics",
+   "l": "How demand reacts to your salary and to other products' prices.",
+   "m": [
+    "Income elasticity = % change in quantity demanded ÷ % change in income. Cross-price elasticity = % change in demand for one good ÷ % change in the price of another.",
+    "Income elasticity above 0 means a normal good; above 1, demand grows faster than income (often called a luxury); below 0, an inferior good that people buy less of as they get richer. Positive cross-price elasticity means substitutes; negative means complements.",
+    "Example: household incomes rise 10%. Domestic flight bookings rise 25% (income elasticity 2.5, luxury) while purchases of the cheapest loose rice fall 2% (−0.2, inferior). Separately, tea prices rise 20% and coffee demand rises 6% (+0.3, substitutes); car prices rise 10% and petrol demand falls 3% (−0.3, complements).",
+    "Nuance: these are not fixed traits of a product. What counts as a luxury in a lower-income town can be a necessity in a richer city. Competition regulators such as India's CCI use substitution between products to decide what the 'market' is.",
+    "Takeaway: income elasticity tells you who wins as an economy grows; cross elasticity tells you who your real rivals are."
+   ],
+   "long": 1,
+   "art": "bow",
+   "b": 7
+  },
+  {
+   "id": "fin-174",
+   "d": "2026-12-13",
+   "t": "finance",
+   "h": "Concentration ratios and HHI: how crowded is a market?",
+   "by": "CFA Level 1 · Economics",
+   "l": "Squaring market shares shows how much power the biggest players hold.",
+   "m": [
+    "The N-firm concentration ratio adds up the market shares of the largest N firms. The Herfindahl-Hirschman Index (HHI) adds up the squares of every firm's market share (in %), from near 0 for a fragmented market to 10,000 for a monopoly.",
+    "Squaring gives big firms extra weight, so HHI reacts to how shares are spread, not just how many firms exist. 10,000 ÷ HHI gives the 'equivalent number' of equal-sized firms.",
+    "Example: four firms hold 40%, 30%, 20% and 10%. Two-firm ratio = 70%. HHI = 1,600 + 900 + 400 + 100 = 3,000, like about 3.3 equal-sized firms. If the two smallest merge into a 30% firm, HHI = 1,600 + 900 + 900 = 3,400, a rise of 400. The two-firm ratio would barely notice such a merger, but HHI does.",
+    "Nuance: neither measure sees barriers to entry. A concentrated market that new firms can easily enter may still behave competitively, while a market with high switching costs can be uncompetitive even with several firms.",
+    "Takeaway: HHI is a quick first test of market power; entry barriers decide whether that power can be used."
+   ],
+   "long": 1,
+   "art": "keys",
+   "b": 7
+  },
+  {
+   "id": "fin-175",
+   "d": "2026-12-13",
+   "t": "finance",
+   "h": "Oligopoly and the prisoner's dilemma: why price wars happen",
+   "by": "CFA Level 1 · Economics",
+   "l": "Each firm acting in its own interest can leave both worse off.",
+   "m": [
+    "In an oligopoly, a few large firms watch and react to each other. Game theory models these choices. A Nash equilibrium is a situation where no firm can do better by changing its choice alone, given what the others are doing.",
+    "In the prisoner's dilemma, each player has a dominant strategy: a choice that is best whatever the rival does. When both follow it, they end up worse off than if they had cooperated.",
+    "Example: two telecom firms choose 'keep prices high' or 'cut prices'. Both high: ₹100 crore profit each. One cuts: the cutter earns ₹140 crore, the other ₹40 crore. Both cut: ₹60 crore each. Cutting pays more whatever the rival does (140 > 100 and 60 > 40), so both cut and earn ₹60 crore, though ₹100 crore each was possible.",
+    "Nuance: cooperating by agreement is a cartel and is illegal in India under the Competition Act, 2002. Yet firms that meet again and again can sometimes keep prices high without any agreement, because a price cut today invites a costly war tomorrow.",
+    "Takeaway: in a market of a few rivals, the best choice for each can be bad for all, which is why oligopoly pricing is often unstable."
+   ],
+   "long": 1,
+   "art": "cup",
+   "b": 7
+  },
+  {
+   "id": "fin-176",
+   "d": "2026-12-13",
+   "t": "finance",
+   "h": "Economies of scale: why bigger is cheaper, up to a point",
+   "by": "CFA Level 1 · Economics",
+   "l": "Long-run average cost falls as plants grow, until size itself becomes the problem.",
+   "m": [
+    "In the long run a firm can choose any plant size. The long-run average cost (LRAC) curve shows the lowest cost per unit at each output. Economies of scale mean LRAC falls as output grows; diseconomies mean it rises.",
+    "Scale economies come from specialised machines and staff, bulk buying and spreading big fixed investments. Diseconomies come from coordination problems, layers of management and longer supply lines. The output where LRAC is lowest is the minimum efficient scale.",
+    "Example: a cement maker compares plant sizes. A 10 lakh tonne plant costs ₹600 crore a year to run: ₹6,000 a tonne. A 40 lakh tonne plant costs ₹1,800 crore: ₹4,500 a tonne. A 120 lakh tonne plant costs ₹6,000 crore: ₹5,000 a tonne. The middle size is closest to minimum efficient scale.",
+    "Common mistake: confusing this with spreading fixed costs in the short run. Running one existing plant fuller lowers its average cost too, but economies of scale are about choosing a bigger plant, where every input can change.",
+    "Takeaway: size lowers costs only until the firm reaches minimum efficient scale; beyond it, bigger costs more."
+   ],
+   "long": 1,
+   "art": "steps",
+   "b": 7
+  },
+  {
+   "id": "fin-177",
+   "d": "2026-12-13",
+   "t": "finance",
+   "h": "Measuring inflation: headline, core and the price index",
+   "by": "CFA Level 1 · Economics",
+   "l": "Inflation is a basket's cost today compared with its cost in the base period.",
+   "m": [
+    "A price index tracks the cost of a fixed basket of goods and services. Index = (basket cost now ÷ basket cost in the base period) × 100. India's main measure is the Consumer Price Index (CPI); the RBI's target is 4% CPI inflation, with a band of 2% to 6%.",
+    "Headline inflation uses the whole basket. Core inflation leaves out volatile food and fuel prices to show the underlying trend. Using a fixed base-period basket (a Laspeyres index) is the common method.",
+    "Example: a basket of 20 kg rice (₹50 → ₹56), 30 litres petrol (₹100 → ₹95), rent (₹15,000 → ₹15,600) and a mobile plan (₹400 → ₹420). Basket cost goes from ₹19,400 to ₹19,990, so headline inflation ≈ 3.0%. Rent and mobile alone go from ₹15,400 to ₹16,020, so core ≈ 4.0%. Cheaper petrol pulled headline below core.",
+    "Nuance: a fixed basket tends to overstate the true rise in living costs. It misses people switching to cheaper substitutes, improvements in quality and new products. That is why statistics offices update the basket and base year from time to time.",
+    "Takeaway: look at both headline and core; the gap tells you whether food and fuel are driving prices."
+   ],
+   "long": 1,
+   "art": "scroll",
+   "b": 7
+  },
+  {
+   "id": "fin-178",
+   "d": "2026-12-13",
+   "t": "finance",
+   "h": "Credit cycles: how lending booms make the swings bigger",
+   "by": "CFA Level 1 · Economics",
+   "l": "Rising asset prices let people borrow more, until falling prices reverse it.",
+   "m": [
+    "A credit cycle is the expansion and contraction of lending in an economy. When times are good, lenders relax standards and borrowers take on more debt; when losses appear, lending tightens sharply.",
+    "Collateral is the engine. Higher asset prices raise what borrowers can pledge, which supports more lending and more buying, which lifts prices further. In reverse, falling prices shrink collateral, banks cut lending and forced sales push prices down. Credit cycles tend to be longer and deeper than ordinary business cycles.",
+    "Example: a flat worth ₹1 crore supports an 80% loan of ₹80 lakh. Prices rise 20% to ₹1.2 crore, and the owner tops up the loan to ₹96 lakh. Then prices fall 25% to ₹90 lakh, now less than the ₹96 lakh owed. The bank stops lending against it, and the owner can't refinance.",
+    "Nuance: India saw a version in the 2010s. A corporate lending boom in the late 2000s led to a pile of bad loans, and after the RBI's asset quality review in 2015 banks recognised them and cut lending for years. Booms that feel safe because defaults are low are often building the next problem.",
+    "Takeaway: watch lending standards and debt growth, not just GDP; credit both fuels and deepens the cycle."
+   ],
+   "long": 1,
+   "art": "wave",
+   "b": 7
+  },
+  {
+   "id": "fin-179",
+   "d": "2026-12-13",
+   "t": "finance",
+   "h": "Crowding out: when government borrowing squeezes companies",
+   "by": "CFA Level 1 · Economics",
+   "l": "Heavy government borrowing can push up rates and push out private investment.",
+   "m": [
+    "Crowding out happens when a government finances a larger deficit by borrowing, which competes with companies for the same pool of savings. Interest rates rise and some private projects no longer make sense.",
+    "The government sells more bonds; to attract buyers, yields rise; companies' borrowing costs rise with them. The boost from government spending is partly offset by lower private investment.",
+    "Example: heavy government borrowing pushes a company's loan rate from 7.0% to 7.5%. It is weighing a ₹100 crore plant that earns ₹7.3 crore a year. At 7.0%, interest is ₹7 crore, leaving ₹0.3 crore. At 7.5%, interest is ₹7.5 crore, a ₹0.2 crore loss. The project is dropped.",
+    "Nuance: crowding out is strongest when the economy is near full capacity and savings are scarce. In a deep slump with idle savings and a central bank holding rates down, it can be small. Some economists also argue people save more when deficits rise, expecting future taxes (Ricardian equivalence).",
+    "Takeaway: a deficit's net effect depends on how much private investment it displaces."
+   ],
+   "long": 1,
+   "art": "bulb",
+   "b": 7
+  },
+  {
+   "id": "fin-180",
+   "d": "2026-12-13",
+   "t": "finance",
+   "h": "Cross exchange rates: finding ₹ per € through the dollar",
+   "by": "CFA Level 1 · Economics",
+   "l": "Chain two quotes together and let the units cancel.",
+   "m": [
+    "A cross rate is an exchange rate between two currencies worked out through a third, usually the US dollar, because most currencies are quoted against it.",
+    "Write each quote as a fraction and multiply so the middle currency cancels: (₹/$) × ($/€) = ₹/€. If one quote is the other way round, divide instead. If a dealer's quote differs from the implied cross rate, traders can profit by trading around the triangle (triangular arbitrage) until the gap closes.",
+    "Example (illustrative rates): ₹84 per $ and $1.08 per €. Cross rate = 84 × 1.08 = ₹90.72 per €. For yen at ¥150 per $: ₹84 ÷ 150 = ₹0.56 per yen, or ₹56 per 100 yen. If a bank offered to buy euros at ₹92, you could turn ₹90,720 into $1,080, then €1,000, then ₹92,000, a ₹1,280 profit before costs.",
+    "Common mistake: multiplying when you should divide. Check that the units cancel to the pair you want. Real quotes also have bid and ask prices, and the spreads usually wipe out small gaps.",
+    "Takeaway: any two currencies can be priced through a third; just make the units cancel."
+   ],
+   "long": 1,
+   "art": "keys",
+   "b": 7
   }
  ]
 }
