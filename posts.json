@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "posts": [
   {
    "t": "founders",
@@ -4598,26 +4598,6 @@
    "b": 7
   },
   {
-   "t": "football",
-   "art": "pitch",
-   "h": "Olise's early strike sends Bayern back to the top — and PSG make it ten league wins in a row",
-   "by": "Europe · Fri 4 Dec · Bayern 1-0 Paderborn · Toulouse 0-2 PSG",
-   "l": "A Friday night of narrow wins, a saved penalty and a stoppage-time rescue across Europe's big leagues.",
-   "long": 1,
-   "m": [
-    "In Munich, Bayern needed only eleven minutes. Paderborn made a sloppy mistake at the back, Lennart Karl picked up the loose ball on the edge of the box and set up Michael Olise, who finished. It turned out to be the only goal of the night.",
-    "This was not the free-scoring Bayern of recent weeks. They had scored at least five in each of their last six home games, but Vincent Kompany's side was short of several regulars and Paderborn hit the bar in the first half. Veteran goalkeeper Sven Ulreich was named man of the match for keeping the visitors out. The win lifts Bayern two points clear of Borussia Dortmund before Dortmund's derby with Schalke on Sunday.",
-    "In France, Paris Saint-Germain kept rolling. A Mark McKenzie own goal on 15 minutes and a Ferran Torres strike around the half-hour gave them a 2-0 lead at Toulouse. Senny Mayulu was then sent off for a second foul, but ten-man PSG held firm for the last half-hour. It was their tenth straight league win, and they now sit nine points clear at the top.",
-    "In Italy, Tommaso Pobega's shot through a crowd of players a minute before half-time gave Bologna a 1-0 win over Roma. Bologna goalkeeper Lukasz Skorupski saved a Donyell Malen penalty to protect the lead, and Bologna stretched their unbeaten run to seven games.",
-    "In Spain, Alavés and Espanyol drew 2-2 in a game that kept twisting. Espanyol went ahead with 14 minutes left, but Toni Martinez scored a stoppage-time penalty to rescue a point for Alavés.",
-    "The lesson from a quiet-looking Friday: you don't need to be at your best every night. Bayern, short of players and short of sparkle, found a way to win anyway. A reserve goalkeeper stood tall, a ten-man PSG refused to crack, and Alavés kept believing until the last kick. Winning ugly is still winning."
-   ],
-   "u": "https://www.clickondetroit.com/news/2026/12/04/bayern-wins-to-go-top-in-germany-and-psg-extends-winning-streak-to-10-games-in-france/",
-   "b": 7,
-   "id": "2026-12-05-01",
-   "d": "2026-12-05"
-  },
-  {
    "t": "philosophy",
    "art": "circle",
    "h": "Daruma: the monk who wouldn't stop, and the doll that always stands back up",
@@ -7719,6 +7699,168 @@
    "long": 1,
    "art": "keys",
    "b": 7
+  },
+  {
+   "t": "football",
+   "art": "pitch",
+   "h": "Behind at the Etihad, Chelsea hit back twice in four minutes — and a wild night at City ended 3–3",
+   "by": "Premier League · Manchester City 3–3 Chelsea · 12 Dec 2026",
+   "l": "Six goals, two long VAR checks and a defender who scored at both ends. Nobody stopped believing until the very last whistle.",
+   "u": "https://www.espn.co.uk/football/report/_/gameId/401878742",
+   "m": [
+    "Chelsea went to the Etihad on Saturday sitting seventh, with City second and chasing the top. It looked like a night for the home side to tighten their grip — but the visitors struck first.",
+    "On 20 minutes Morgan Rogers rolled a clever free kick into space, Pedro Neto pulled it back, and Levi Colwill got the final touch. A tame first half ended with Chelsea in front.",
+    "City came out roaring. Seven minutes after the break Jérémy Doku rescued a cross that had gone too long and laid it off for Erling Haaland to finish. Ten minutes later Elliot Anderson burst into the box and set up Iliman Ndiaye. 2–1 City, and the game seemed to have turned for good.",
+    "This is where Chelsea showed their spirit. On 74 minutes Rogers found himself free at the near post and headed past Donnarumma. Four minutes later Cole Palmer poked in from close range. The flag went up for offside, but after a long VAR check the goal stood. Chelsea led 3–2 away at City.",
+    "City had won just two of their previous 11 games in all competitions, and they refused to fold either. On 84 minutes Joško Gvardiol crossed, Colwill got tangled up with another player, and the ball went in off Colwill — another long check, another goal given. He had now scored for both sides.",
+    "There were 11 added minutes and Haaland nearly stole it, but Anderson's shot was blocked. 3–3 it stayed.",
+    "The lesson: a match — like a season — is rarely decided when it feels decided. Both teams were behind at some point, and both found an answer. Keep playing until the whistle."
+   ],
+   "long": 1,
+   "b": 7,
+   "id": "2026-12-13-01",
+   "d": "2026-12-13"
+  },
+  {
+   "t": "philosophy",
+   "art": "cup",
+   "h": "The oracle said no one was wiser than Socrates — so he spent his life proving he didn't know enough",
+   "by": "Philosophy · Socrates · Athens, 5th century BC",
+   "l": "He didn't take the compliment. He went out and tested it — and found that wisdom starts with honestly saying 'I don't know'.",
+   "u": "https://www.thecollector.com/delphic-oracle-calls-socrates-wisest/",
+   "m": [
+    "Socrates was a stonemason's son in Athens who never wrote a book. Almost everything we know of him comes from his students, especially Plato.",
+    "In Plato's account, Socrates' friend Chaerephon travelled to the famous oracle at Delphi and asked a bold question: was anyone wiser than Socrates? The priestess answered that no one was.",
+    "Socrates was baffled. He did not believe he was wise at all, yet he also believed the oracle could not lie. So instead of boasting, he set out to find someone wiser and prove the oracle wrong.",
+    "He questioned people with big reputations — politicians and others who were sure they understood important things. Again and again he found that they believed they knew things they did not.",
+    "Slowly he understood the riddle. He had one small advantage: he knew the limits of his own knowledge, while they did not. Being honest about what you don't know, he concluded, is where real wisdom begins.",
+    "Socrates told this story himself at his trial in 399 BC, as Plato records in the Apology. He spent his life asking questions in the marketplace, and his method — keep asking, keep testing — still shapes how people teach and think.",
+    "Takeaway: 'I don't know yet' is not a weakness. It is the door every bit of learning walks through."
+   ],
+   "long": 1,
+   "b": 8,
+   "id": "2026-12-13-02",
+   "d": "2026-12-13"
+  },
+  {
+   "t": "india",
+   "art": "barrel",
+   "h": "At Rio 2016, Mirabai Chanu failed all three lifts and didn't finish — five years later she won India an Olympic silver",
+   "by": "India builders · Saikhom Mirabai Chanu · weightlifter, Manipur",
+   "l": "The girl who carried firewood her brother struggled with turned her worst day into a plan.",
+   "u": "https://en.prothomalo.com/sports/indias-olympic-hero-mirabai-says-tokyo-silver-built-on-rio-failure",
+   "m": [
+    "Mirabai Chanu grew up in Manipur, in India's north-east. Her family noticed her strength early: as a girl she carried big logs of firewood that her elder brother found hard to lift.",
+    "She took up weightlifting and reached the 2016 Rio Olympics. It went badly wrong. In the clean and jerk she failed all three attempts, so she did not record a finish at all. For an athlete who had trained for years, it was heartbreak in front of the whole country.",
+    "Instead of hiding from it, she and India's chief coach, Vijay Sharma, went back to the drawing board. Sharma later said the failure in Rio taught them a lot, and they rebuilt her preparation around what had gone wrong.",
+    "The results came quickly. In 2017 she won gold at the World Championships in the 48 kg category, and in 2018 she won gold at the Commonwealth Games on the Gold Coast.",
+    "Then came Tokyo. On 24 July 2021, competing in the women's 49 kg event, she lifted a total of 202 kg to win silver behind China's Hou Zhihui — India's first Olympic silver in weightlifting.",
+    "Afterwards she gave Rio the credit: \"I am here because of what I had learned in Rio.\"",
+    "Lesson: a public failure is painful, but it is also data. Study it honestly and it can become the foundation of your best day."
+   ],
+   "long": 1,
+   "b": 9,
+   "id": "2026-12-13-03",
+   "d": "2026-12-13"
+  },
+  {
+   "t": "ancient",
+   "q": 1,
+   "art": "bow",
+   "h": "A steady mind lets go of worrying about good or bad results. So give yourself fully to the work — yoga is skill in action.",
+   "orig": "बुद्धियुक्तो जहातीह उभे सुकृतदुष्कृते। तस्माद्योगाय युज्यस्व योगः कर्मसु कौशलम्॥ (buddhi-yukto jahātīha ubhe sukṛta-duṣkṛte, tasmād yogāya yujyasva yogaḥ karmasu kauśalam)",
+   "by": "Bhagavad Gita 2.50 (own rendering)",
+   "l": "Krishna's famous short definition: yoga isn't escape from work — it's doing the work with full attention and a calm heart.",
+   "u": "https://shlokam.org/bhagavad-gita/2-50/",
+   "m": [],
+   "b": 9,
+   "id": "2026-12-13-04",
+   "d": "2026-12-13"
+  },
+  {
+   "t": "onthisday",
+   "art": "wave",
+   "h": "13 December 1577: five small ships leave Plymouth — only one would sail all the way around the world",
+   "by": "On this day · Francis Drake · Plymouth, England, 1577–1580",
+   "l": "Storms, wrecks and half the fleet gone. The Golden Hind kept going and came home nearly three years later.",
+   "u": "https://www.history.com/this-day-in-history/december-13/drake-sets-out",
+   "m": [
+    "On 13 December 1577, Francis Drake sailed out of Plymouth with five ships and 164 men. His orders were to raid Spanish holdings on the Pacific coast of the Americas and to explore the Pacific — a rough business by today's standards, and a huge risk in his own time.",
+    "The voyage soon got hard. Drake abandoned two ships in South America and took three into the Strait of Magellan, the narrow, storm-battered passage at the bottom of the continent.",
+    "The strait nearly ended everything. Terrible storms wrecked one ship and forced another to turn back for England. Only one vessel, the Golden Hind, made it into the Pacific.",
+    "With a single ship, Drake pushed on. He sailed up the west coast of the Americas as far as present-day Washington, stopped near San Francisco Bay in June 1579 to repair the ship, then crossed the Pacific, rounded the Cape of Good Hope and turned for home.",
+    "On 26 September 1580 the Golden Hind sailed back into Plymouth. Drake — the son of a tenant farmer — became the first captain to sail his own ship all the way around the world. Magellan's earlier expedition had been finished by others after he died. In 1581 Queen Elizabeth I knighted Drake on board his ship.",
+    "Lesson: plans rarely survive the first storm. What counts is whether you keep one ship sailing."
+   ],
+   "long": 1,
+   "b": 7,
+   "id": "2026-12-13-05",
+   "d": "2026-12-13"
+  },
+  {
+   "t": "founders",
+   "art": "keys",
+   "h": "Ingvar Kamprad sold matches as a five-year-old — at 17 he registered IKEA with a graduation gift from his father",
+   "by": "Founders · Ingvar Kamprad · IKEA, Sweden",
+   "l": "A farm boy from Småland noticed how much prices jumped between factory and shop — and built a business around closing that gap.",
+   "u": "https://www.london.edu/think/business-heroes-ingvar-kamprad",
+   "m": [
+    "Ingvar Kamprad was born in 1926 in Småland, a poor, rocky part of southern Sweden, and grew up on the family farm, Elmtaryd, near the village of Agunnaryd.",
+    "He started trading very young. At five he was selling matches to neighbours (his grandmother was said to be his best customer), and he picked lingonberries for a local buyer. Selling garden seeds later earned him enough for a racing bike and a typewriter.",
+    "As a teenager he noticed something that would shape his life: prices rose a lot between the factory and the shop. If he could cut out some of those steps, ordinary families could pay less.",
+    "In 1943, aged 17, he registered his own company. Because he was a minor he needed a guardian's permission, and the fee came from a graduation gift from his father. He named it IKEA — his initials, plus Elmtaryd and Agunnaryd.",
+    "At first he sold anything useful — pens, picture frames, wallets, watches — through newspaper ads and mail order. In 1948 he advertised furniture for the first time, and a few years later he dropped almost everything else to focus on it.",
+    "Mail-order price wars were pushing quality down, so he did something bolder: in 1953 he opened a showroom in Älmhult so customers could see and touch the furniture before buying. More than 1,000 people turned up on the first day, drawn partly by his promise of free coffee and buns. Later, making a table easier to fit into a customer's car helped lead to IKEA's famous flat packs.",
+    "Lesson: big businesses often start with one small, sharp observation — and a habit of selling, learning and trying again from a very young age."
+   ],
+   "long": 1,
+   "b": 8,
+   "id": "2026-12-13-06",
+   "d": "2026-12-13"
+  },
+  {
+   "t": "stories",
+   "art": "rocket",
+   "h": "Born without arms and once afraid of planes, Jessica Cox learned to fly with her feet",
+   "by": "Stories · Jessica Cox · pilot and advocate, USA",
+   "l": "Three years of training, one unmodified aeroplane, and a pilot who flies with her feet.",
+   "u": "https://www.smithsonianmag.com/blogs/smithsonian-affiliations/2021/03/04/jessica-cox-flies-face-challenges/",
+   "m": [
+    "Jessica Cox was born in 1983 without arms. As a child she wore prosthetic arms for eleven years, but at the start of eighth grade she decided to stop using them and do things her own way — with her feet.",
+    "She did not set small goals. She started taekwondo at 10 and earned a black belt at 14. She learned to handle daily life — writing, eating, getting dressed — with her feet.",
+    "Flying was a strange dream for her, because as a child she was afraid of planes. That fear disappeared after a ride in a small single-engine plane in Mexico. Instead of fear, she felt curiosity.",
+    "Learning to fly took about three years of training. In 2008 she flew an unmodified aeroplane using only her feet, and she describes herself as the world's first armless pilot.",
+    "She has called flying the greatest form of freedom and independence. Today she mentors children with disabilities and their families — work shown in the documentary 'Right Footed' — and campaigns for disability rights around the world.",
+    "Lesson: the question isn't 'Can I do it the usual way?' It is 'What is my way of doing it?'"
+   ],
+   "long": 1,
+   "b": 9,
+   "id": "2026-12-13-07",
+   "d": "2026-12-13"
+  },
+  {
+   "t": "quotes",
+   "q": 1,
+   "art": "sunrope",
+   "h": "Optimism is the faith that leads to achievement. Nothing can be done without hope and confidence.",
+   "by": "Helen Keller · Optimism (1903)",
+   "l": "Keller, deaf and blind from early childhood, wrote this in her essay on optimism. She had earned the right to say it.",
+   "m": [],
+   "b": 8,
+   "id": "2026-12-13-08",
+   "d": "2026-12-13"
+  },
+  {
+   "t": "proverbs",
+   "q": 1,
+   "art": "steps",
+   "h": "Even monkeys fall from trees.",
+   "by": "Japanese proverb (saru mo ki kara ochiru)",
+   "l": "Even experts slip. A fall doesn't mean you don't belong in the tree — it means you climb back up.",
+   "m": [],
+   "b": 8,
+   "id": "2026-12-13-09",
+   "d": "2026-12-13"
   }
  ]
 }
