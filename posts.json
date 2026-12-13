@@ -7861,6 +7861,222 @@
    "b": 8,
    "id": "2026-12-13-09",
    "d": "2026-12-13"
+  },
+  {
+   "id": "fin-181",
+   "d": "2026-12-14",
+   "t": "finance",
+   "h": "Profit maximisation: produce until marginal revenue meets marginal cost",
+   "by": "CFA Level 1 · Economics",
+   "l": "Not the most sales, not the fattest margin, but the point where one more unit stops adding profit.",
+   "m": [
+    "Every firm that wants the most profit follows one rule: keep producing while the next unit brings in more than it costs, and stop where marginal revenue (MR) equals marginal cost (MC).",
+    "In perfect competition the firm can't move the price, so MR is just the price and it produces until price = MC. A firm with pricing power (a monopoly or a strong brand) has to cut its price to sell more, so MR falls below the price. It picks the quantity where MR = MC, then charges the highest price buyers will pay for that quantity.",
+    "Example: demand is P = 200 − 2Q and each unit costs ₹40 to make. Revenue = 200Q − 2Q², so MR = 200 − 4Q. Set MR = MC: 200 − 4Q = 40, so Q = 40 and the price is ₹120. Profit = (120 − 40) × 40 = ₹3,200. Check: at 39 or 41 units profit is ₹3,198. A competitive market would instead produce 80 units at ₹40.",
+    "Common mistake: chasing revenue. Revenue peaks where MR = 0 (50 units at ₹100), but profit there is only ₹3,000. Another slip is setting price equal to MC for a firm with pricing power: MR = MC picks the quantity, the demand curve picks the price.",
+    "Takeaway: find the quantity where MR = MC, then read the price off the demand curve."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
+  },
+  {
+   "id": "fin-182",
+   "d": "2026-12-14",
+   "t": "finance",
+   "h": "Diminishing marginal returns: why the fifth worker adds so little",
+   "by": "CFA Level 1 · Economics",
+   "l": "Add more of one input to a fixed setup and each extra unit helps less.",
+   "m": [
+    "The law of diminishing marginal returns says that if you keep adding one input (say, workers) while another stays fixed (say, one kitchen), the extra output from each new unit eventually starts to shrink.",
+    "Marginal product is the extra output from one more unit of input. Early on, extra hands help a lot. Then they start sharing the same stove and counter, and each new person adds less. A firm should hire only while the extra output is worth at least what the worker costs.",
+    "Example: a tea stall with one stove makes 30 cups an hour with 1 worker, 55 with 2, 75 with 3, 85 with 4 and 88 with 5. The marginal products are 30, 25, 20, 10 and 3 cups. At ₹10 a cup and ₹100 an hour per worker, the 4th worker just pays for himself (10 cups = ₹100), but the 5th adds ₹30 for a ₹100 cost. Hire four.",
+    "Nuance: this is a short-run idea, where at least one input is fixed. Diseconomies of scale are different: they are a long-run idea, where everything grows and the whole operation gets clumsy. Also, marginal output can be falling while average output still looks healthy (85 ÷ 4 = 21 cups per worker).",
+    "Takeaway: judge each extra unit by what it adds, not by the average."
+   ],
+   "long": 1,
+   "art": "steps",
+   "b": 7
+  },
+  {
+   "id": "fin-183",
+   "d": "2026-12-14",
+   "t": "finance",
+   "h": "Unemployment: frictional, structural and cyclical",
+   "by": "CFA Level 1 · Economics",
+   "l": "Not all joblessness is the same, and only one kind comes from a weak economy.",
+   "m": [
+    "The unemployment rate is the share of the labour force (people working or actively looking for work) who have no job. Economists split it into three types because each has a different cause and cure.",
+    "Frictional: people between jobs or just entering the market; normal and short. Structural: skills or locations no longer match the jobs available, for example when software replaces a task. Cyclical: jobs lost because the economy is in a slowdown. Frictional plus structural is the natural rate of unemployment; when cyclical unemployment is zero, the economy is at full employment.",
+    "Example: a town has 6,000 people in the labour force and 480 without jobs, so unemployment is 480 ÷ 6,000 = 8%. Of those, 120 are between jobs, 180 have outdated skills and 180 lost work in the slowdown. Natural rate = (120 + 180) ÷ 6,000 = 5%; the other 3% is cyclical.",
+    "Nuance: discouraged workers who stop looking leave the labour force. If 120 jobless people give up, the rate drops to 360 ÷ 5,880 = 6.1%, even though nobody found a job. Unemployment is also a lagging indicator: it often keeps rising after a recovery has begun.",
+    "Takeaway: rate cuts and stimulus fix cyclical unemployment; retraining fixes structural; frictional never fully goes away."
+   ],
+   "long": 1,
+   "art": "web",
+   "b": 7
+  },
+  {
+   "id": "fin-184",
+   "d": "2026-12-14",
+   "t": "finance",
+   "h": "Leading, coincident and lagging indicators",
+   "by": "CFA Level 1 · Economics",
+   "l": "Some numbers move before the economy turns, some with it, some after.",
+   "m": [
+    "Economic indicators are grouped by timing. Leading indicators tend to turn before the business cycle does, coincident indicators move with it, and lagging indicators turn afterwards and confirm what already happened.",
+    "Leading: share prices, new orders, the manufacturing PMI, building permits, the yield curve. Coincident: industrial production, real incomes, retail sales. Lagging: the unemployment rate, average lending rates, inventory-to-sales ratios, inflation in services. Analysts often build a diffusion index: the share of indicators that are rising.",
+    "Example: a manufacturer's new orders jump from ₹50 crore to ₹56 crore (+12%) a quarter before its factory output rises. Across 10 leading indicators, 7 are rising, 1 is flat and 2 are falling. Diffusion index = (7 + ½ × 1) ÷ 10 = 75%, a broad sign that growth may pick up.",
+    "Common mistake: treating one indicator as a forecast. A single month of a falling Nifty or a PMI dip can be noise; look for several indicators moving together for a few months. A PMI reading above 50 means more firms report expansion than contraction, not how fast output is growing.",
+    "Takeaway: leading indicators hint at the turn, coincident ones show where we are, lagging ones confirm it."
+   ],
+   "long": 1,
+   "art": "wave",
+   "b": 7
+  },
+  {
+   "id": "fin-185",
+   "d": "2026-12-14",
+   "t": "finance",
+   "h": "Demand-pull vs cost-push inflation",
+   "by": "CFA Level 1 · Economics",
+   "l": "Prices can rise because buyers want more or because making things costs more.",
+   "m": [
+    "Demand-pull inflation happens when total spending grows faster than the economy can produce: too much money chasing too few goods. Cost-push inflation happens when the cost of producing goods jumps, through oil, food, wages or a weaker currency.",
+    "Both push prices up, but output moves differently. With demand-pull, prices and output rise together as the economy runs hot. With cost-push, prices rise while output falls, because firms make less at higher costs. When high inflation and weak growth come together, it's called stagflation.",
+    "Example: a biscuit maker's cost per packet rises from ₹20 to ₹22 (+10%) after cooking oil and wheat get dearer. It raises the price from ₹25 to ₹27 (+8%) and sells fewer packets: cost-push. In a festive season boom, it sells more packets and still raises prices: demand-pull.",
+    "Nuance: the cure differs. Higher RBI rates cool demand-pull inflation well, but against cost-push they slow an already weak economy. The danger is a wage-price spiral: workers demand higher pay to keep up, firms pass it on, and a one-off cost shock becomes lasting inflation.",
+    "Takeaway: ask whether prices and output are moving together (demand-pull) or apart (cost-push)."
+   ],
+   "long": 1,
+   "art": "bulb",
+   "b": 7
+  },
+  {
+   "id": "fin-186",
+   "d": "2026-12-14",
+   "t": "finance",
+   "h": "The quantity theory of money: MV = PY",
+   "by": "CFA Level 1 · Economics",
+   "l": "Grow money faster than output and prices make up the gap.",
+   "m": [
+    "The quantity equation links money and prices: M × V = P × Y. M is the money supply, V is velocity (how many times each rupee is spent in a year), P is the price level and Y is real output. P × Y is simply nominal GDP.",
+    "The quantity theory adds an assumption: in the long run V is fairly stable and Y depends on labour, capital and technology, not on money. So if money grows faster than real output, the extra shows up as higher prices. This is the idea of money neutrality.",
+    "Example: an economy has ₹1,000 of money spent 5 times a year, so nominal GDP is ₹5,000. If money grows 10% and real output grows 6% with velocity unchanged, prices rise by 1.10 ÷ 1.06 − 1 = about 3.8%. Rough rule: inflation ≈ money growth − real growth = 4%.",
+    "Nuance: velocity is not fixed. It falls when people hoard cash in a crisis and shifts with habits such as UPI payments. In the short run extra money can also lift output, not just prices. That's why central banks like the RBI now target inflation directly rather than money growth.",
+    "Takeaway: over long stretches, too much money growth ends up as inflation."
+   ],
+   "long": 1,
+   "art": "scroll",
+   "b": 7
+  },
+  {
+   "id": "fin-187",
+   "d": "2026-12-14",
+   "t": "finance",
+   "h": "The money multiplier: how banks create money",
+   "by": "CFA Level 1 · Economics",
+   "l": "One deposit becomes many as banks lend and re-lend.",
+   "m": [
+    "Most money is created by commercial banks when they lend. A bank keeps a fraction of each deposit as reserves and lends the rest; that loan gets spent and deposited at another bank, which lends part of it again, and so on.",
+    "With a reserve ratio r, the maximum money multiplier is 1 ÷ r. The RBI sets the cash reserve ratio (CRR), the share of deposits banks must park with it; a lower CRR frees more money for lending, a higher one pulls it back. Indian banks must also hold government bonds under the SLR.",
+    "Example: with a 10% reserve ratio, a fresh ₹1,000 deposit can support up to ₹1,000 ÷ 0.10 = ₹10,000 of total deposits, of which ₹9,000 is new lending. At a 4% ratio the multiplier is 25, so ₹1,000 could support up to ₹25,000.",
+    "Nuance: that's a ceiling, not a forecast. People keep some cash out of banks and banks may hold extra reserves or simply not find borrowers, so the real multiplier is much smaller. In practice, lending is driven more by loan demand and the policy rate than by reserves.",
+    "Takeaway: the reserve ratio caps how much money banks can create, but real lending depends on borrowers and confidence."
+   ],
+   "long": 1,
+   "art": "well",
+   "b": 7
+  },
+  {
+   "id": "fin-188",
+   "d": "2026-12-14",
+   "t": "finance",
+   "h": "The neutral interest rate: neither brake nor accelerator",
+   "by": "CFA Level 1 · Economics",
+   "l": "Judge a policy rate against the rate that leaves the economy alone.",
+   "m": [
+    "The neutral rate is the policy interest rate that neither speeds up nor slows down the economy: inflation stays at target and growth stays at its trend. A rate above it is contractionary (a brake); a rate below it is expansionary (an accelerator).",
+    "A simple way to estimate it: neutral nominal rate ≈ real neutral rate + inflation target. The RBI's inflation target is 4% CPI. The real neutral rate can't be seen directly; economists estimate it from models, and estimates move over time.",
+    "Example: suppose the real neutral rate is 1.5%. Neutral nominal rate = 1.5% + 4% = 5.5%. A repo rate of 6.5% is restrictive by about 1 point, likely to cool demand. A repo rate of 5% is about 0.5 points loose, supporting growth. (Illustrative numbers, not today's estimate.)",
+    "Nuance: because the neutral rate is uncertain, central banks can think policy is tight when it's not, or the reverse. It's also wise to compare it with the real policy rate (repo rate minus expected inflation), not just the headline number.",
+    "Takeaway: whether a rate is 'high' depends on how far it sits from neutral."
+   ],
+   "long": 1,
+   "art": "keys",
+   "b": 7
+  },
+  {
+   "id": "fin-189",
+   "d": "2026-12-14",
+   "t": "finance",
+   "h": "Quantitative easing and the liquidity trap",
+   "by": "CFA Level 1 · Economics",
+   "l": "When rates can't fall further, central banks buy bonds instead.",
+   "m": [
+    "Normally a central bank fights a slump by cutting its policy rate. But rates can't go far below zero, and in a liquidity trap people and banks simply hoard extra cash instead of spending or lending it, so cutting further does little.",
+    "Quantitative easing (QE) is the next tool: the central bank creates reserves and uses them to buy large amounts of government bonds and sometimes other assets. That pushes bond prices up and long-term yields down, lowers borrowing costs, and nudges investors into riskier assets. The US Fed, Bank of Japan and Bank of England used it heavily after 2008 and in 2020.",
+    "Example: a one-year bond pays ₹70 interest on ₹1,000 face value. At a price of ₹1,000 its yield is 7%. If heavy central bank buying lifts the price to ₹1,010, the yield falls to (1,070 ÷ 1,010) − 1 = about 5.9%. Cheaper long-term money is the goal.",
+    "Nuance: the RBI regularly buys and sells bonds in open market operations (OMOs) to manage liquidity; that's routine, not QE in the crisis sense. QE's risks include inflated asset prices and a hard exit when the bank later needs to shrink its balance sheet.",
+    "Takeaway: when cutting rates stops working, QE works on long-term yields instead."
+   ],
+   "long": 1,
+   "art": "cup",
+   "b": 7
+  },
+  {
+   "id": "fin-190",
+   "d": "2026-12-14",
+   "t": "finance",
+   "h": "Automatic stabilisers: fiscal policy on autopilot",
+   "by": "CFA Level 1 · Economics",
+   "l": "Taxes fall and support rises in a slump without anyone passing a law.",
+   "m": [
+    "Automatic stabilisers are parts of the budget that cushion the economy by themselves. In a slowdown, tax collections fall and welfare spending rises; in a boom, taxes rise faster than income and support payments shrink. No new decision is needed.",
+    "Discretionary fiscal policy, like a new stimulus package, suffers from three lags: recognising the problem, agreeing on action, and waiting for it to take effect. By the time it works, the economy may already have turned. Stabilisers skip all three lags because they respond instantly.",
+    "Example with a made-up tax: 0% on the first ₹4 lakh and 20% above it. A worker earning ₹10 lakh pays ₹1.2 lakh and keeps ₹8.8 lakh. If pay falls 20% to ₹8 lakh, tax falls to ₹0.8 lakh (−33%) and take-home falls only 18%, to ₹7.2 lakh. The tax system soaks up part of the hit. (Illustrative slabs, not India's actual rates.)",
+    "Nuance: a wider deficit in a recession doesn't by itself mean the government loosened policy; stabilisers widen it automatically. That's why analysts look at the structural (cyclically adjusted) deficit to judge the real fiscal stance. Rural job schemes that see more demand in bad times work in a similar way.",
+    "Takeaway: progressive taxes and welfare steady the economy before any minister acts."
+   ],
+   "long": 1,
+   "art": "bow",
+   "b": 7
+  },
+  {
+   "id": "fin-191",
+   "d": "2026-12-14",
+   "t": "finance",
+   "h": "Exchange rate regimes: from fixed to free float",
+   "by": "CFA Level 1 · Economics",
+   "l": "How much a central bank lets the market set its currency.",
+   "m": [
+    "An exchange rate regime is the set of rules a country uses for its currency. At one end are hard pegs: using another country's currency, a shared currency like the euro, or a currency board. At the other end is a free float set entirely by the market. In between sit fixed pegs, target bands, crawling pegs and managed floats.",
+    "India runs a managed float: the market sets the rupee, but the RBI buys or sells dollars to smooth sharp moves. A currency board, like Hong Kong's link to the US dollar, backs every unit of local money with foreign reserves at a fixed rate. Under any peg, the central bank must spend reserves to defend the rate when the market pushes against it.",
+    "Example: an importer owes $10,000. At ₹84 per $ that's ₹8.4 lakh. If the rupee slid to ₹86 it would cost ₹8.6 lakh; RBI dollar sales that hold it at ₹85 limit the bill to ₹8.5 lakh. Separately, a country spending $2 billion a month from $50 billion of reserves to hold a peg can last about 25 months before it runs out.",
+    "Nuance: the impossible trinity says a country can have only two of three: a fixed exchange rate, free capital flows and an independent monetary policy. Pegs give stability for trade, but if markets doubt the peg, reserves can drain fast and the break can be sudden.",
+    "Takeaway: the tighter the peg, the less freedom the central bank has over interest rates."
+   ],
+   "long": 1,
+   "art": "book",
+   "b": 7
+  },
+  {
+   "id": "fin-192",
+   "d": "2026-12-14",
+   "t": "finance",
+   "h": "Depreciation and the trade balance: Marshall-Lerner and the J-curve",
+   "by": "CFA Level 1 · Economics",
+   "l": "A weaker rupee helps exports, but only if volumes respond enough, and it often hurts first.",
+   "m": [
+    "When a currency depreciates, exports get cheaper for foreigners and imports get dearer at home. Whether that improves the trade balance depends on how strongly volumes respond. The Marshall-Lerner condition says (starting from balanced trade) it improves only if export and import demand elasticities add up to more than 1.",
+    "The J-curve describes the timing. Right after a fall, import contracts are already signed at old volumes, so the import bill in rupees jumps and the trade balance worsens. Over the following months buyers adjust, export volumes rise, import volumes fall, and the balance improves: a dip, then a rise, like a J.",
+    "Example: exports are ₹8,000 and imports are $100 at ₹80 per $ = ₹8,000. The rupee falls to ₹88. At first imports cost $100 × 88 = ₹8,800, a ₹800 deficit. Later, export volume rises 8% to ₹8,640 and import volume falls 5% to $95 × 88 = ₹8,360. The balance turns to a ₹280 surplus.",
+    "Nuance: much of India's import bill, like crude oil, barely falls when prices rise, so import demand is inelastic and a weaker rupee helps the trade balance less than the textbook suggests. Exporters that rely on imported inputs also gain less.",
+    "Takeaway: a cheaper currency helps trade only when volumes respond enough, and the gain usually comes after an initial dip."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
   }
  ]
 }
