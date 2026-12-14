@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "posts": [
   {
    "t": "founders",
@@ -4973,26 +4973,6 @@
    "b": 7
   },
   {
-   "t": "football",
-   "art": "pitch",
-   "h": "Written off for leaking goals, Chelsea shut out Liverpool 3-0",
-   "by": "Premier League · Sat 5 Dec · Chelsea 3-0 Liverpool · Stamford Bridge",
-   "l": "A team criticised for a soft defence kept another clean sheet — and a striker made it four games in a row with a goal.",
-   "long": 1,
-   "m": [
-    "Not long ago, the talk around Chelsea was all about how easily they conceded. On Saturday lunchtime at Stamford Bridge they answered that in the best way possible: a 3-0 win over Liverpool, who arrived higher in the table, and not a single goal let in.",
-    "Liverpool started brightly. Florian Wirtz tested Emiliano Martínez inside the first minute, and for a moment it looked like a long afternoon for the home side. But Chelsea settled, pressed together in organised groups and slowly pushed Liverpool back into their own half.",
-    "The breakthrough came from a set piece. In the 17th minute Pedro Neto swung in a corner and Moisés Caicedo rose to head it in. Chelsea kept their shape for the next hour, and on the hour mark Liverpool's task got harder when Bradley Barcola was sent off for a second yellow card.",
-    "Chelsea kept pushing. Cole Palmer hit the post in the 82nd minute and Emmanuel Emegha was there to tap in the rebound — his fourth goal in four games. Five minutes later the young Brazilian Estêvão finished at the near post to make it 3-0.",
-    "The report noted that Chelsea have now kept as many clean sheets in their last eight matches as they had in their previous 30. It was called the best performance yet under Xabi Alonso, and it lifts them to 22 points, three behind third-placed Liverpool.",
-    "The lesson: criticism is information, not a verdict. Chelsea didn't argue with it — they worked on it, one organised press and one clean sheet at a time, until the results said something different."
-   ],
-   "u": "https://www.espn.com/soccer/report/_/gameId/401879213",
-   "b": 7,
-   "id": "2026-12-06-01",
-   "d": "2026-12-06"
-  },
-  {
    "t": "philosophy",
    "art": "steps",
    "h": "Milo carried a calf every day — until the calf was a bull",
@@ -8077,6 +8057,185 @@
    "long": 1,
    "art": "chart",
    "b": 7
+  },
+  {
+   "t": "football",
+   "art": "pitch",
+   "b": 8,
+   "long": 1,
+   "h": "Six games without a win — then Arsenal hit four, and Ødegaard scored his 50th for the club",
+   "by": "Premier League · Arsenal 4–1 Bournemouth · 13 Dec 2026",
+   "l": "Four league draws in a row and a 4–2 beating in Madrid. The answer was a second-half burst that put them six points clear.",
+   "u": "https://www.fotmob.com/news/10pd5iitpjdko1fp1dcvzot5p4-arsenal-4-1-bournemouth-champions-halt-winless-streak-go-six-points-clear",
+   "m": [
+    "Arsenal came into Sunday's game at the Emirates in a rut. They had gone six games without a win in all competitions, including four straight league draws, and midweek Real Madrid had beaten them 4–2. Questions were being asked — about the defence, and about captain Martin Ødegaard's place in the side.",
+    "It started well: Kai Havertz scored a penalty after nine minutes. But Bournemouth answered just after the half-hour, James Hill rising to head in a Justin Kluivert free-kick. At 1–1 at half-time, the old doubts could easily have crept back in.",
+    "Instead Arsenal came out of the dressing room and took the game away. Ødegaard stepped up to score a second penalty after a VAR check, and a few minutes later Bruno Guimarães pounced on a loose ball in the box to make it 3–1.",
+    "Then the captain finished it. In the 75th minute Ødegaard scored again — his second of the day and his 50th goal for Arsenal — for 4–1.",
+    "The win moved the champions six points clear at the top of the table and guaranteed they will be top on Christmas Day.",
+    "Lesson: a bad run is only a run. Keep doing the basics, take your chances when they come, and one good half can change the whole mood."
+   ],
+   "id": "2026-12-14-01",
+   "d": "2026-12-14"
+  },
+  {
+   "t": "comeback",
+   "art": "steps",
+   "b": 8,
+   "long": 1,
+   "h": "Behind with 37 seconds left — the Broncos drove 47 yards and won on the final kick",
+   "by": "Comeback · NFL · Denver Broncos 24–22 New York Jets · 13 Dec 2026",
+   "l": "Two late drives, one field goal as time ran out — and Denver's 25th come-from-behind win since the start of 2024.",
+   "u": "https://sports.yahoo.com/nfl/breaking-news/article/bo-nix-broncos-need-pair-of-late-scores-to-rally-past-4-win-jets-for-another-comeback-victory-224407461.html",
+   "m": [
+    "On Sunday the Denver Broncos played the New York Jets, a team with only four wins, and it should have been a comfortable afternoon. It wasn't. With under four minutes left Denver were losing 15–13.",
+    "First they needed a drive, and they got one: 82 yards in under two minutes, finished by rookie Jonah Coleman's 4-yard run. A two-point conversion made it 21–15 with 1:55 to play. Job done — or so it seemed.",
+    "The Jets came straight back. They drove 64 yards and Geno Smith found Adonai Mitchell for a one-yard touchdown. With just 37 seconds left, Denver were behind again, 22–21.",
+    "Most teams would have felt the game had slipped away. Quarterback Bo Nix calmly led one more drive: six plays and 47 yards, with a 37-yard pass to Troy Franklin as the big one. Kicker Wil Lutz then hit a 39-yard field goal as time expired. Final score: 24–22.",
+    "It was nothing new for this team. The report counts it as Denver's 25th come-from-behind win since the start of the 2024 season, and their 17th straight win in one-score games.",
+    "Lesson: composure is a skill you practise. A team that has come back many times expects to come back again — so it does."
+   ],
+   "id": "2026-12-14-02",
+   "d": "2026-12-14"
+  },
+  {
+   "t": "onthisday",
+   "art": "mountain",
+   "b": 9,
+   "long": 1,
+   "h": "14 December 1911: Amundsen's team reaches the South Pole — first in history",
+   "by": "On this day · South Pole · Roald Amundsen, Norway",
+   "l": "He had planned for the North Pole. When someone beat him to it, he quietly changed the goal — and prepared better than anyone.",
+   "u": "https://www.history.com/this-day-in-history/december-14/amundsen-reaches-south-pole",
+   "m": [
+    "Roald Amundsen, born near Oslo in 1872, had spent his life getting ready for the polar regions. In 1897 he sailed as first mate on a Belgian expedition, the first ever to spend a winter in the Antarctic. In 1903 he guided the small ship Gjøa through the Northwest Passage.",
+    "His dream was the North Pole. But in 1909 news came that the American Robert Peary had already reached it. Instead of giving up, Amundsen turned his plan around — and in June 1910 he sailed south, for Antarctica.",
+    "He was in a race with Britain's Robert Falcon Scott. Early in 1911 Amundsen set up his base camp at the Bay of Whales, about 60 miles closer to the Pole than Scott's. Both teams set off in October.",
+    "Their methods were very different. Amundsen relied on sled dogs and dressed his men in Inuit-style clothing. Scott brought motor sledges, ponies and dogs — but the motor sledges broke down and the ponies had to be shot.",
+    "On 14 December 1911 Amundsen and his four companions planted the Norwegian flag at the South Pole. When Scott's exhausted party arrived on 18 January 1912, they found Amundsen's tent already there. Amundsen's team returned safely to base in late January; Scott's party died on the way back.",
+    "Lesson: a setback can be a signal to change direction, not to stop. And careful preparation, done long before the big day, is often what decides who gets there first."
+   ],
+   "id": "2026-12-14-03",
+   "d": "2026-12-14"
+  },
+  {
+   "t": "philosophy",
+   "art": "seed",
+   "b": 9,
+   "long": 1,
+   "h": "Orphaned at 16, Ninomiya Sontoku grew rice from thrown-away seedlings to buy lamp oil for his books",
+   "by": "Japan · Ninomiya Sontoku (1787–1856) · real history",
+   "l": "His idea had a name: sekishō idai — small things, piled up, become great things.",
+   "u": "https://www.nippon.com/en/japan-topics/b07209/ninomiya-sontoku-symbol-of-self-education-makes-a-comeback.html",
+   "m": [
+    "Ninomiya Sontoku was born in 1787 into a farming family near today's Odawara in Japan. When he was a small boy, floods ruined most of the family's fields, and his father spent years rebuilding the farm. His father died when Ninomiya was 14; his mother died two years later.",
+    "At 16 he went to live with his uncle, who thought reading at night by lamplight was a waste of good oil. Ninomiya didn't argue. He planted oilseed rape on abandoned land and traded the harvest for lamp oil — so he could keep studying. He also grew rice from seedlings other farmers had thrown away.",
+    "From these tiny harvests he drew a lesson he would teach for the rest of his life: sekishō idai, the idea that small efforts, added up, achieve great things.",
+    "At 20 he returned home and began buying back his family's land, piece by piece. By 24 he had rebuilt a working farm. Soon others asked him to fix their finances too — first a samurai household, then, from 1821, whole struggling districts.",
+    "His methods were practical: live within your means, save surpluses for lean years, lend to farmers so they could recover. His followers carried his ideas to many villages, and he set up a savings-and-lending fund that some call one of the world's first credit unions.",
+    "In prewar Japan almost every primary school had a statue of the young Ninomiya carrying firewood on his back while reading a book. Many vanished after the war, but they are now quietly returning to school gates.",
+    "Lesson: you don't need perfect conditions. Use what others throw away, keep the small habits going, and let them compound."
+   ],
+   "id": "2026-12-14-04",
+   "d": "2026-12-14"
+  },
+  {
+   "t": "india",
+   "art": "javelin",
+   "b": 9,
+   "long": 1,
+   "h": "P. T. Usha missed an Olympic medal by one-hundredth of a second — two years later she won four Asian Games golds",
+   "by": "India · P. T. Usha, the 'Payyoli Express' · Kerala",
+   "l": "Fourth place in Los Angeles, beaten in a photo finish. She did not let that be the end of the story.",
+   "u": "https://olympics.com/en/news/1984-olympics-pt-usha-los-angeles-400m-hurdles-100th-bronze-indian-athletics",
+   "m": [
+    "P. T. Usha from Kerala ran at the Moscow Olympics in 1980 when she was just 16 — still India's youngest Olympic sprinter. By 1983 she had set an Asian record and won 400m gold at the Asian Championships. Then she took on a newer, harder event: the 400m hurdles.",
+    "At the 1984 Los Angeles Olympics she reached the final and set a Commonwealth record on the way. In the final, after a false start by the runner beside her, she was slow out of the blocks but was among the leaders on the turn.",
+    "Over the last stretch her energy faded. In a photo finish, Romania's Cristieana Cojocaru took bronze — by one-hundredth of a second. Usha later said she had struggled to eat properly in America and had been living largely on porridge, pickle and fruit.",
+    "It was the kind of loss that breaks careers. Usha used it instead. At the 1986 Asian Games in Seoul she won gold in the 200m, 400m, 400m hurdles and 4×400m relay, plus silver in the 100m — at one point running three races within 110 minutes.",
+    "Over her career she won more than 100 international medals. Today she runs the Usha School of Athletics in Kerala, helping the next generation chase the medal she missed.",
+    "Lesson: the smallest margin can feel like the biggest wound. But a near-miss also proves how close you are — and that is a reason to keep going."
+   ],
+   "id": "2026-12-14-05",
+   "d": "2026-12-14"
+  },
+  {
+   "t": "ancient",
+   "q": 1,
+   "art": "bulb",
+   "b": 8,
+   "h": "Think carefully, then commit to the work. To commit first and promise to think later is a fault.",
+   "orig": "எண்ணித் துணிக கருமம் துணிந்தபின் எண்ணுவம் என்பது இழுக்கு. (eṇṇit tuṇika karumam tuṇintapiṉ eṇṇuvam eṉpatu iḻukku)",
+   "by": "Thiruvalluvar · Thirukkural 467 · chapter 'Acting after due consideration' (own rendering)",
+   "l": "Valluvar's two-line rule for big decisions: do the thinking up front, then act with full courage.",
+   "u": "https://tamilcube.com/thirukkural-online/kural/467/",
+   "m": [],
+   "id": "2026-12-14-06",
+   "d": "2026-12-14"
+  },
+  {
+   "t": "founders",
+   "art": "keys",
+   "b": 9,
+   "long": 1,
+   "h": "In 2000 Netflix offered itself to Blockbuster for $50 million — and was laughed out of the room",
+   "by": "Founders · Reed Hastings & Marc Randolph · Netflix",
+   "l": "A rejection that looked like a dead end became the push to build something far bigger.",
+   "u": "https://fortune.com/2023/04/14/netflix-cofounder-marc-randolph-recalls-blockbuster-rejecting-chance-to-buy-it/",
+   "m": [
+    "In 2000 Netflix was a small, loss-making startup that rented DVDs by post. Blockbuster was the giant of home video, with thousands of stores across the world.",
+    "Co-founders Marc Randolph and Reed Hastings flew to meet Blockbuster's chief executive, John Antioco. Their pitch: buy Netflix for $50 million and let it run Blockbuster's online business.",
+    "The answer was a flat no. Blockbuster saw Netflix as a niche business, and Antioco felt the dot-com excitement was overblown. Randolph later recalled that the Blockbuster team \"laughed us out of the room.\"",
+    "The founders flew home with nothing to show for the trip — except a clear rival. They kept improving the service, and as technology changed they moved from discs in envelopes to streaming over the internet.",
+    "Blockbuster, which once had about 9,000 stores, is now famously down to just one. Netflix, the company it could have bought for $50 million, was valued at more than $150 billion by 2023.",
+    "Lesson: someone else's 'no' is information, not a verdict. If you keep building, a rejection can turn into the best thing that never happened to you."
+   ],
+   "id": "2026-12-14-07",
+   "d": "2026-12-14"
+  },
+  {
+   "t": "stories",
+   "art": "mountain",
+   "b": 10,
+   "long": 1,
+   "h": "Frostbite took both of Hugh Herr's legs at 17 — so he built his own, and then built better ones for thousands",
+   "by": "Stories · Hugh Herr · climber and MIT engineer, USA",
+   "l": "He decided a prosthetic leg didn't have to look like a leg. It just had to let him climb.",
+   "u": "https://www.npr.org/2011/08/10/137552538/the-double-amputee-who-designs-better-limbs",
+   "m": [
+    "In 1982 Hugh Herr was a 17-year-old rock-climbing prodigy. While climbing Mount Washington in New Hampshire with a friend, he was caught in a blizzard. The two lost their way, ended up in a ravine and spent days in the cold before a rescuer spotted them.",
+    "Herr survived, but the frostbite was severe. After several operations, both of his legs were amputated below the knee. He also learned that a volunteer rescuer had died in an avalanche while searching for them — a weight he carried with him.",
+    "He wanted to climb again, and nothing on the market would let him. So he set up a workshop and made his own limbs: tiny, heel-less feet that could stand on narrow ledges, and blade-like attachments for jamming into cracks. He soon dropped the idea that an artificial limb must look like a human one.",
+    "Climbing pulled him toward engineering. As a teenager he hadn't cared much about school, but now he had a reason to study. He earned a master's degree in mechanical engineering at MIT and a PhD in biophysics at Harvard.",
+    "At MIT he went on to lead the biomechatronics group, whose powered foot-and-ankle prosthesis uses sensors, motors and small computers to push the wearer forward the way a real ankle does. Many veterans who lost legs in Iraq and Afghanistan have used it.",
+    "Lesson: when the world doesn't make the tool you need, you may be the person meant to make it — and in doing so, you can open the path for many others."
+   ],
+   "id": "2026-12-14-08",
+   "d": "2026-12-14"
+  },
+  {
+   "t": "quotes",
+   "q": 1,
+   "art": "barrel",
+   "b": 8,
+   "h": "Difficulties strengthen the mind, as labour does the body.",
+   "by": "Attributed to Seneca",
+   "l": "Hard things aren't only obstacles. Like weights in a gym, they are how strength gets built.",
+   "m": [],
+   "id": "2026-12-14-09",
+   "d": "2026-12-14"
+  },
+  {
+   "t": "proverbs",
+   "q": 1,
+   "art": "horse",
+   "b": 8,
+   "h": "Trust in God, but tie your camel.",
+   "by": "Arabic proverb",
+   "l": "Hope is good. Doing your part is better. Have faith — and still do the work.",
+   "m": [],
+   "id": "2026-12-14-10",
+   "d": "2026-12-14"
   }
  ]
 }
