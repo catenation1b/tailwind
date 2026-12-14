@@ -8236,6 +8236,222 @@
    "m": [],
    "id": "2026-12-14-10",
    "d": "2026-12-14"
+  },
+  {
+   "id": "fin-193",
+   "d": "2026-12-15",
+   "t": "finance",
+   "h": "Growth accounting: where economic growth really comes from",
+   "by": "CFA Level 1 · Economics",
+   "l": "An economy grows by adding workers, adding machines, or getting smarter at using both.",
+   "m": [
+    "Growth accounting splits GDP growth into three sources: more labour, more capital (machines, roads, buildings) and total factor productivity (TFP), the part that comes from better technology, skills and organisation.",
+    "With a capital share α, GDP growth ≈ TFP growth + α × capital growth + (1 − α) × labour growth. Growth in output per worker ≈ TFP growth + α × (capital growth − labour growth), so it rises only through more capital per worker or higher TFP.",
+    "Example: α = 0.4, capital stock grows 8%, the workforce grows 2% and TFP grows 1.5%. GDP growth ≈ 1.5 + 0.4 × 8 + 0.6 × 2 = 5.9%. Output per worker grows about 1.5 + 0.4 × (8 − 2) = 3.9%, so a worker who produced ₹1,00,000 of output now produces about ₹1,03,900.",
+    "Nuance: capital faces diminishing returns, so piling up machines gives a smaller boost each year. That is why poorer, capital-light economies can grow faster for a while and then slow, and why long-run growth in living standards depends mostly on TFP.",
+    "Takeaway: lasting growth comes from productivity, not just from adding more workers and machines."
+   ],
+   "long": 1,
+   "art": "web",
+   "b": 7
+  },
+  {
+   "id": "fin-194",
+   "d": "2026-12-15",
+   "t": "finance",
+   "h": "The Phillips curve: the trade-off between jobs and inflation",
+   "by": "CFA Level 1 · Economics",
+   "l": "Push unemployment below its natural rate and wages, then prices, start to climb.",
+   "m": [
+    "The Phillips curve describes a short-run trade-off: when unemployment is low, inflation tends to be high, and when unemployment is high, inflation tends to ease. A tight job market lets workers win bigger raises, and firms pass those costs on in prices.",
+    "The modern version adds expectations. Inflation rises above what people expect only when unemployment is pushed below its natural rate (often called NAIRU). Once people start expecting higher inflation, the curve shifts up, and in the long run it is vertical: you can't buy permanently lower unemployment with permanently higher inflation.",
+    "Example: the jobless rate falls from 6% to 4% and wage growth rises from 6% to 9%. A ₹40,000 monthly salary becomes ₹43,600 instead of ₹42,400. If productivity hasn't changed, employers pass the extra ₹1,200 of cost into their prices.",
+    "Nuance: the link has looked weak in many countries for long stretches, partly because credible central banks have kept inflation expectations anchored. In India, food and fuel supply shocks often move inflation more than the job market does.",
+    "Takeaway: low unemployment can stoke inflation in the short run, but expectations decide how long the trade-off lasts."
+   ],
+   "long": 1,
+   "art": "wave",
+   "b": 7
+  },
+  {
+   "id": "fin-195",
+   "d": "2026-12-15",
+   "t": "finance",
+   "h": "The real exchange rate: currency moves adjusted for inflation",
+   "by": "CFA Level 1 · Economics",
+   "l": "A rupee that falls 2% against the dollar may not have made Indian goods any cheaper.",
+   "m": [
+    "The nominal exchange rate is the quoted price, such as ₹84 per $. The real exchange rate adjusts it for price levels in both countries, so it shows whether goods in one country have actually become cheaper or dearer than in the other. It is what matters for export competitiveness.",
+    "With the rate quoted as ₹ per $: real rate = nominal rate × (US price level ÷ Indian price level). A rise means a real rupee depreciation (Indian goods cheaper for Americans); a fall means a real appreciation.",
+    "Example: start at ₹84 per $ with both price indexes at 100, so the real rate is 84. A year later the rate is ₹86, Indian prices are 105 and US prices 102. Real rate = 86 × 102 ÷ 105 ≈ 83.54. The rupee fell about 2.4% in nominal terms, yet in real terms it strengthened about 0.5%, because Indian inflation more than offset the fall.",
+    "Common mistake: treating every nominal fall in the rupee as a boost to exporters. If Indian inflation runs above trading partners', a steady nominal slide can simply keep the real rate flat.",
+    "Takeaway: judge competitiveness by the real exchange rate, not the headline rate."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
+  },
+  {
+   "id": "fin-196",
+   "d": "2026-12-15",
+   "t": "finance",
+   "h": "Trading blocs: from free trade areas to monetary unions",
+   "by": "CFA Level 1 · Economics",
+   "l": "Each step of integration removes another barrier, and hands over another bit of control.",
+   "m": [
+    "A trading bloc is a group of countries that lower barriers among themselves. The levels, from loosest to tightest: free trade area (no tariffs between members, each keeps its own outside tariffs), customs union (adds a common external tariff), common market (adds free movement of labour and capital), economic union (adds shared institutions and policies) and monetary union (adds a single currency).",
+    "Integration gives members bigger markets, more competition and economies of scale. The cost is policy freedom: in a monetary union, for example, a country can no longer set its own interest rate or let its currency fall.",
+    "Example of trade diversion: a non-member makes a part for ₹90 and a member makes it for ₹100. With a 20% tariff on non-members, the import costs ₹108, so buyers switch to the member at ₹100. The buyer pays ₹8 less, but the economy now pays ₹100 for something that costs ₹90 to make, and the government loses ₹18 of tariff revenue.",
+    "Nuance: trade creation (replacing costly local output with cheaper member imports) is the gain; trade diversion (replacing a cheaper outsider with a costlier member) is the hidden cost. India's free trade deals, such as the 2022 agreement with the UAE, are free trade areas, not customs unions.",
+    "Takeaway: deeper integration brings bigger markets but less independent policy, and not all new trade is efficient trade."
+   ],
+   "long": 1,
+   "art": "steps",
+   "b": 7
+  },
+  {
+   "id": "fin-197",
+   "d": "2026-12-15",
+   "t": "finance",
+   "h": "Geopolitical risk: event, exogenous and thematic",
+   "by": "CFA Level 1 · Economics",
+   "l": "Elections, sudden conflicts and slow-burning trends hit portfolios in different ways.",
+   "m": [
+    "Geopolitical risk is the risk that relations between countries, or political events within them, hurt economies and markets. The curriculum sorts it into three types: event risk (known dates, like elections or treaty deadlines), exogenous risk (sudden shocks, like a war or a coup) and thematic risk (known concerns that build over time, like climate policy or cyber attacks).",
+    "Investors judge each risk on three dimensions: likelihood (how probable), velocity (how fast it hits markets) and impact (how big, and whether it is short-lived or lasting). A high-velocity, high-impact shock calls for liquidity and hedges; a slow thematic risk calls for gradual repositioning.",
+    "Example: in a ₹10 lakh portfolio, ₹2 lakh sits in exporters that would fall 15% if a trade dispute erupts. If the chance is put at 10%, the probability-weighted loss is 0.10 × 0.15 × ₹2,00,000 = ₹3,000. But if it happens, the loss is ₹30,000, so scenario analysis asks whether you can live with that.",
+    "Nuance: averaging by probability hides tail outcomes. Geopolitical shocks often arrive with little warning and can change correlations, so diversification works less well right when it is needed.",
+    "Takeaway: size geopolitical risk by likelihood, speed and impact, then test the bad scenario, not just the expected one."
+   ],
+   "long": 1,
+   "art": "keys",
+   "b": 7
+  },
+  {
+   "id": "fin-198",
+   "d": "2026-12-15",
+   "t": "finance",
+   "h": "Policy lags: why stimulus can arrive too late",
+   "by": "CFA Level 1 · Economics",
+   "l": "By the time help reaches the economy, the economy may no longer need it.",
+   "m": [
+    "Economic policy works with delays. The recognition lag is the time to notice a problem, since data arrive late and get revised. The action lag is the time to decide and implement. The impact lag is the time before the measure actually changes spending, hiring and prices.",
+    "Fiscal policy usually has long action lags, because tax and spending changes need budgets, approvals and projects on the ground. Monetary policy can act quickly, since the RBI's committee meets every two months, but its impact lag is long: rate changes typically take many quarters to reach inflation.",
+    "Example: a slowdown begins in January. It shows up clearly in data by June, a ₹10,000 crore road programme is approved by December, and spending peaks a year after that. If the economy has already recovered by then, the extra demand lands on a busy economy and adds to inflation instead.",
+    "Common mistake: judging a policy by what happened the month after it was announced. Most of the effect shows up much later, which is also why central banks act on inflation forecasts, not on today's reading.",
+    "Takeaway: good policy is aimed at where the economy will be, not where it is now."
+   ],
+   "long": 1,
+   "art": "scroll",
+   "b": 7
+  },
+  {
+   "id": "fin-199",
+   "d": "2026-12-15",
+   "t": "finance",
+   "h": "Central bank credibility: why anchored expectations matter",
+   "by": "CFA Level 1 · Economics",
+   "l": "If people trust the target, the central bank has to do far less work to hit it.",
+   "m": [
+    "A central bank is credible when people believe it will deliver its stated goal, such as India's 4% CPI inflation target. Credibility rests on independence from short-term political pressure, a clear target, and a track record of acting when inflation drifts away from it.",
+    "When expectations are anchored, workers ask for raises and lenders set rates assuming inflation will stay near target. That makes inflation itself more stable, and a temporary shock, like a spike in vegetable prices, is less likely to spread into wages and other prices.",
+    "Example: on a ₹50,000 salary, workers who expect 4% inflation ask for ₹52,000; if they expect 7%, they ask for ₹53,500. On a ₹1 crore loan, a lender wanting a 2% real return charges about 6% (₹6 lakh a year) when it expects 4% inflation, but about 9% (₹9 lakh) when it expects 7%.",
+    "Nuance: credibility is slow to build and quick to lose. A central bank that keeps missing its target, or seems to bend to government wishes, has to raise rates much more sharply later to win back trust.",
+    "Takeaway: a trusted inflation target keeps wages, prices and interest rates calmer on its own."
+   ],
+   "long": 1,
+   "art": "bow",
+   "b": 7
+  },
+  {
+   "id": "fin-200",
+   "d": "2026-12-15",
+   "t": "finance",
+   "h": "Discontinued operations and one-off items: finding core profit",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "The headline profit number often includes things that will never happen again.",
+   "m": [
+    "Analysts want the profit a company can repeat. Discontinued operations are businesses that have been sold or are held for sale; their results are shown separately, after tax, below profit from continuing operations. One-off gains or losses inside continuing operations, such as a land sale, are shown in India as 'exceptional items'.",
+    "To find core earnings, start from profit from continuing operations and strip out unusual items. The forecast for next year should be built on that core figure, not on the headline net profit.",
+    "Example: reported net profit is ₹150 crore, of which ₹20 crore came from a discontinued unit and ₹130 crore from continuing operations. The continuing figure includes a one-time ₹25 crore gain on selling land (ignore tax for simplicity). Core profit ≈ 130 − 25 = ₹105 crore, which is the better base for valuing the company.",
+    "Nuance: IFRS and Ind AS do not allow anything to be labelled 'extraordinary'. Watch for 'one-off' charges that show up year after year; repeated restructuring costs are really a normal cost of doing business.",
+    "Takeaway: value a company on profit it can repeat, not on what the headline says."
+   ],
+   "long": 1,
+   "art": "bulb",
+   "b": 7
+  },
+  {
+   "id": "fin-201",
+   "d": "2026-12-15",
+   "t": "finance",
+   "h": "Other comprehensive income: profit that skips the P&L",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "Some gains and losses go straight to equity, and you won't see them in net profit.",
+   "m": [
+    "Total comprehensive income = net profit + other comprehensive income (OCI). OCI holds certain gains and losses that standards keep out of the profit and loss statement, and they flow directly into equity through reserves.",
+    "Common OCI items: currency translation differences on foreign subsidiaries, gains or losses on equity investments the company chose to carry at fair value through OCI, actuarial gains or losses on defined-benefit pension and gratuity plans, the effective part of cash-flow hedges, and revaluation surpluses on property.",
+    "Example: a company reports net profit of ₹80 crore. During the year its FVOCI shareholding rose ₹15 crore, its gratuity plan had a ₹5 crore actuarial loss, and its overseas unit produced a ₹3 crore translation gain. OCI = 15 − 5 + 3 = ₹13 crore, so total comprehensive income is ₹93 crore.",
+    "Nuance: some OCI items are later 'recycled' into profit, such as cash-flow hedge gains and translation differences when a subsidiary is sold. Others never pass through profit, such as actuarial gains and FVOCI equity gains. Large swings in OCI can signal risks that net profit hides.",
+    "Takeaway: read the full statement of comprehensive income, because net profit leaves some value changes out."
+   ],
+   "long": 1,
+   "art": "book",
+   "b": 7
+  },
+  {
+   "id": "fin-202",
+   "d": "2026-12-15",
+   "t": "finance",
+   "h": "Inventory write-downs: lower of cost and net realisable value",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "Stock can't sit on the books at more than it will fetch.",
+   "m": [
+    "Under Ind AS and IFRS, inventory is carried at the lower of cost and net realisable value (NRV). NRV is the expected selling price minus the costs still needed to finish and sell the goods. If NRV falls below cost, the difference is written off as an expense right away.",
+    "Write-downs reduce inventory on the balance sheet and raise cost of sales on the income statement. If prices recover later, IFRS and Ind AS allow the write-down to be reversed, but never above the original cost.",
+    "Example: a retailer holds 1,000 phones that cost ₹12,000 each, or ₹1.2 crore. A new model launches and the old one will now sell for ₹11,000, with ₹500 of selling costs. NRV = ₹10,500, so the company writes down ₹1,500 × 1,000 = ₹15 lakh, and inventory falls to ₹1.05 crore.",
+    "Nuance: US GAAP does not allow reversals of inventory write-downs, so the same events can give different profit patterns. A sudden write-down followed by a reversal can also flatter later margins, so read the inventory note.",
+    "Takeaway: inventory is worth what it will sell for, at most what it cost; write-downs are an early sign that demand or pricing has weakened."
+   ],
+   "long": 1,
+   "art": "cup",
+   "b": 7
+  },
+  {
+   "id": "fin-203",
+   "d": "2026-12-15",
+   "t": "finance",
+   "h": "Asset impairment: when a machine is worth less than its book value",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "If an asset can't earn back its carrying amount, the books must admit it.",
+   "m": [
+    "An asset is impaired when its carrying amount (cost minus accumulated depreciation) is more than it can recover. Under Ind AS and IFRS, recoverable amount is the higher of fair value less costs to sell and value in use (the present value of the cash flows it will generate).",
+    "When there are signs of trouble, such as falling demand, damage or new technology, the company tests the asset. If carrying amount exceeds recoverable amount, it writes the asset down to recoverable amount and books the difference as a loss.",
+    "Example: a machine has a carrying amount of ₹50 lakh. It could be sold for ₹32 lakh after costs, and its future cash flows are worth ₹38 lakh today. Recoverable amount is the higher, ₹38 lakh, so the impairment loss is 50 − 38 = ₹12 lakh. Future depreciation is now based on ₹38 lakh, so later profits look a little better.",
+    "Nuance: IFRS and Ind AS allow impairments (other than goodwill) to be reversed if conditions improve; US GAAP does not for assets in use, and it first checks recoverability with undiscounted cash flows. Large impairments are non-cash, but they confirm that past investment destroyed value.",
+    "Takeaway: an impairment is the books catching up with reality; ask why the asset stopped earning what was expected."
+   ],
+   "long": 1,
+   "art": "well",
+   "b": 7
+  },
+  {
+   "id": "fin-204",
+   "d": "2026-12-15",
+   "t": "finance",
+   "h": "Direct method cash flow: following the actual rupees",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "Instead of adjusting profit, list the cash that came in and went out.",
+   "m": [
+    "The direct method shows operating cash flow as actual receipts and payments: cash collected from customers, cash paid to suppliers, cash paid to employees and for other expenses, interest and taxes. The indirect method reaches the same total by starting from net profit and adjusting.",
+    "Each line is the income statement figure adjusted for working capital. Cash from customers = revenue − increase in receivables. Cash paid to suppliers = cost of goods sold + increase in inventory − increase in payables.",
+    "Example: revenue ₹500 crore and receivables rose ₹30 crore, so customers paid ₹470 crore. COGS ₹300 crore, inventory rose ₹20 crore and payables rose ₹10 crore, so suppliers got ₹310 crore. Other cash expenses were ₹80 crore and taxes paid ₹25 crore. CFO = 470 − 310 − 80 − 25 = ₹55 crore.",
+    "Nuance: IFRS encourages the direct method, but most companies, including most Indian listed firms, use the indirect method. Analysts often rebuild a direct-method view from the income statement and balance sheet to see which cash streams are growing or shrinking.",
+    "Takeaway: the direct method shows where operating cash actually comes from and goes, line by line."
+   ],
+   "long": 1,
+   "art": "steps",
+   "b": 7
   }
  ]
 }
