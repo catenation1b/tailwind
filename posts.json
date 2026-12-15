@@ -8610,6 +8610,222 @@
    "m": [],
    "id": "2026-12-15-10",
    "d": "2026-12-15"
+  },
+  {
+   "id": "fin-205",
+   "d": "2026-12-16",
+   "t": "finance",
+   "h": "Qualitative characteristics: what makes financial information useful",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "Two must-haves, four nice-to-haves: the test every accounting rule tries to pass.",
+   "m": [
+    "The conceptual framework behind IFRS (and India's Ind AS) says financial information is useful only if it has two fundamental qualities: relevance and faithful representation. Four enhancing qualities make it better still: comparability, verifiability, timeliness and understandability.",
+    "Relevance means the number could change a user's decision, either by helping predict the future or by confirming the past. Faithful representation means it is complete, neutral and free from error. Materiality is part of relevance: an item matters if leaving it out could sway a decision.",
+    "Example: a company with ₹5,000 crore revenue misstates an expense by ₹50 lakh, which is 0.01% of revenue, so it is probably immaterial. But a hidden ₹50 lakh payment to a director's relative may still be material because of what it says about governance.",
+    "Nuance: materiality is not only a percentage. Size, nature and context all count, and the qualities can pull against each other. Faster but rougher numbers gain timeliness and lose some reliability.",
+    "Takeaway: useful numbers must matter to the decision and honestly show what happened."
+   ],
+   "long": 1,
+   "art": "keys",
+   "b": 7
+  },
+  {
+   "id": "fin-206",
+   "d": "2026-12-16",
+   "t": "finance",
+   "h": "Financial assets: amortised cost, FVOCI or FVPL",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "The same bond can hit profit differently depending on how it is classified.",
+   "m": [
+    "Under IFRS 9 (Ind AS 109 in India), a company classifies each financial asset it holds into one of three buckets: amortised cost, fair value through other comprehensive income (FVOCI), or fair value through profit or loss (FVPL).",
+    "The bucket depends on the business model and the cash flows. Debt held only to collect interest and principal goes at amortised cost. Debt held to collect and also sell goes to FVOCI. Anything else, including trading assets, goes to FVPL. Equity shares are FVPL by default, or FVOCI by an irrevocable choice.",
+    "Example: a company buys bonds at par for ₹100 crore, earns ₹8 crore interest, and by year end they are worth ₹104 crore. Amortised cost: profit shows ₹8 crore and the bonds stay at ₹100 crore. FVOCI: profit shows ₹8 crore, the ₹4 crore gain goes to OCI and the bonds show ₹104 crore. FVPL: profit shows ₹12 crore.",
+    "Nuance: for equity shares elected to FVOCI, gains never pass through profit, not even when the shares are sold. That is unlike FVOCI debt, where the gain is moved into profit on sale.",
+    "Takeaway: check the classification before comparing two companies' investment income."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
+  },
+  {
+   "id": "fin-207",
+   "d": "2026-12-16",
+   "t": "finance",
+   "h": "LIFO reserve: turning a LIFO company into a FIFO one",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "One footnote number lets you compare a US firm with an Indian one fairly.",
+   "m": [
+    "LIFO (last in, first out) assumes the newest, costliest stock is sold first. It is banned under IFRS and Ind AS but allowed under US GAAP. US firms using LIFO must disclose the LIFO reserve: the gap between inventory at FIFO and at LIFO.",
+    "To convert: FIFO inventory = LIFO inventory + LIFO reserve. FIFO cost of goods sold = LIFO COGS − the increase in the LIFO reserve during the year. When prices are rising, LIFO shows lower inventory and lower profit.",
+    "Example: LIFO inventory ₹200 crore and LIFO reserve ₹40 crore give FIFO inventory of ₹240 crore. The reserve rose from ₹30 crore to ₹40 crore, so FIFO COGS = ₹600 − ₹10 = ₹590 crore. At a 25% tax rate, FIFO net profit is ₹7.5 crore higher this year, and equity is ₹30 crore higher (₹40 × 0.75).",
+    "Nuance: a falling LIFO reserve can mean a LIFO liquidation. The firm sold old, cheap layers of stock, which flatters profit for one year only. Treat that boost as non-recurring.",
+    "Takeaway: add back the LIFO reserve before comparing inventory, margins or current ratios across borders."
+   ],
+   "long": 1,
+   "art": "book",
+   "b": 7
+  },
+  {
+   "id": "fin-208",
+   "d": "2026-12-16",
+   "t": "finance",
+   "h": "Research vs development: expense one, capitalise the other",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "Under IFRS, the idea stage is a cost; the build stage can become an asset.",
+   "m": [
+    "IFRS and Ind AS split internal R&D into two phases. Research, the search for new knowledge, is always expensed. Development, turning that knowledge into a specific product, is capitalised as an intangible asset once strict tests are met.",
+    "The tests include technical feasibility, the intention and ability to finish and use or sell it, likely future economic benefits, and reliable measurement of the cost. Once capitalised, the asset is amortised over its useful life. US GAAP generally expenses both phases, with exceptions such as some software.",
+    "Example: a drug maker spends ₹50 crore on research and ₹30 crore on development that meets the tests. Under IFRS, ₹50 crore hits this year's profit and ₹30 crore sits on the balance sheet. Once the product launches, it is amortised at ₹6 crore a year over 5 years. Under US GAAP, all ₹80 crore would be expensed now.",
+    "Nuance: capitalising makes current profit and assets bigger, and judgement decides when the tests are met. Compare companies on total R&D spending, not just on what reached the income statement.",
+    "Takeaway: IFRS capitalises development, not research, so the same spending can show very different profits."
+   ],
+   "long": 1,
+   "art": "bulb",
+   "b": 7
+  },
+  {
+   "id": "fin-209",
+   "d": "2026-12-16",
+   "t": "finance",
+   "h": "Revaluation model: carrying assets at fair value",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "Ind AS lets land and buildings be marked up, but the gain skips profit.",
+   "m": [
+    "Under IFRS and Ind AS, a company can carry property, plant and equipment using the cost model (cost minus depreciation and impairment) or the revaluation model (fair value minus later depreciation). US GAAP allows only the cost model.",
+    "Under revaluation, an increase goes to OCI and builds a revaluation surplus in equity. A later decrease first uses up that surplus. Only a fall below original cost is charged to profit. If an earlier loss went through profit, a later gain reverses it in profit first.",
+    "Example: land costs ₹100 crore and is revalued to ₹130 crore, so ₹30 crore goes to the revaluation surplus. Next year it is worth ₹90 crore. The first ₹30 crore of the drop wipes out the surplus through OCI, and the remaining ₹10 crore hits profit as a loss.",
+    "Nuance: revaluation inflates assets and equity, which lowers debt-to-equity and ROE, and it raises later depreciation on buildings. A company must revalue a whole class of assets, not cherry-pick single items.",
+    "Takeaway: revaluation gains go to equity, not profit, but losses below cost still hurt profit."
+   ],
+   "long": 1,
+   "art": "well",
+   "b": 7
+  },
+  {
+   "id": "fin-210",
+   "d": "2026-12-16",
+   "t": "finance",
+   "h": "Asset age ratios: how old are the machines?",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "Three quick divisions show whether a big capex bill is coming.",
+   "m": [
+    "Using straight-line depreciation figures, you can estimate the age of a company's fixed assets. This hints at whether it will soon need to spend heavily on replacing them.",
+    "Estimated total useful life = gross PP&E ÷ annual depreciation. Estimated average age = accumulated depreciation ÷ annual depreciation. Estimated remaining life = net PP&E ÷ annual depreciation. Land is left out because it is not depreciated.",
+    "Example: gross PP&E is ₹1,000 crore, accumulated depreciation ₹400 crore and yearly depreciation ₹100 crore. Total useful life = 10 years, average age = 4 years and remaining life = ₹600 ÷ ₹100 = 6 years.",
+    "Nuance: these are rough. Different asset mixes, accelerated depreciation, impairments and acquisitions all distort them. They work best when comparing the same company over time or close peers.",
+    "Takeaway: older assets than peers can mean lower costs today but a capex bill tomorrow."
+   ],
+   "long": 1,
+   "art": "scroll",
+   "b": 7
+  },
+  {
+   "id": "fin-211",
+   "d": "2026-12-16",
+   "t": "finance",
+   "h": "Bonds issued at a discount: the effective interest method",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "Interest expense is more than the coupon, and the debt creeps up to face value.",
+   "m": [
+    "When a company issues a bond with a coupon below the market rate, investors pay less than face value. The bond is recorded at what was actually received, and the gap is spread over the bond's life.",
+    "Under the effective interest method, interest expense each year = carrying value × the market rate at issue. The coupon paid is face value × the coupon rate. The difference is added to the carrying value, which climbs to face value by maturity. IFRS requires this method.",
+    "Example: a 3-year, ₹100 crore bond with a 6% coupon is sold when markets want 8%, raising ₹94.85 crore. Year 1 interest expense = ₹94.85 × 8% = ₹7.59 crore, but cash paid is ₹6 crore, so the carrying value rises by ₹1.59 crore to ₹96.43 crore. It reaches ₹100 crore at maturity.",
+    "Nuance: the cash flow statement shows only the ₹6 crore coupon, while the income statement shows more. For a zero-coupon bond, all interest is non-cash until maturity.",
+    "Takeaway: discount bonds cost more than their coupon, and the extra builds up quietly in the debt."
+   ],
+   "long": 1,
+   "art": "wave",
+   "b": 7
+  },
+  {
+   "id": "fin-212",
+   "d": "2026-12-16",
+   "t": "finance",
+   "h": "Effective tax rate: why companies pay less (or more) than 25%",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "Compare the tax expense with profit before tax, then find out why it differs.",
+   "m": [
+    "The effective tax rate is income tax expense ÷ profit before tax. The statutory rate is what the law sets. For Indian companies on the concessional regime it is about 25.17% (22% plus a 10% surcharge plus a 4% cess).",
+    "Companies explain the difference in a tax reconciliation note. Common causes are tax-free income, expenses the taxman won't allow, tax holidays, lower rates abroad, and changes in tax rates or in deferred tax assets.",
+    "Example: profit before tax is ₹200 crore and the statutory rate (rounded) is 25%, so expected tax is ₹50 crore. The company earned ₹24 crore of tax-free bond interest, saving ₹6 crore. Tax expense is ₹44 crore, an effective rate of 22%.",
+    "Nuance: ask whether the gap will last. A tax holiday that ends next year or a one-time write-back can make today's low rate misleading. The effective rate is also not the same as cash tax paid.",
+    "Takeaway: a low effective tax rate is only good news if the reason for it will continue."
+   ],
+   "long": 1,
+   "art": "cup",
+   "b": 7
+  },
+  {
+   "id": "fin-213",
+   "d": "2026-12-16",
+   "t": "finance",
+   "h": "Interest and dividends: where they land in the cash flow statement",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "Same cash, different section, depending on the accounting rulebook.",
+   "m": [
+    "Cash flow statements split cash into operating, investing and financing. Interest and dividends are tricky because the rules differ between US GAAP, IFRS and Ind AS.",
+    "US GAAP: interest paid, interest received and dividends received are all operating, and dividends paid are financing. IFRS lets companies choose: interest paid can be operating or financing, and receipts operating or investing. India's Ind AS 7 sets it for non-financial firms: interest paid is financing, interest and dividends received are investing, and dividends paid are financing.",
+    "Example: an Indian company reports operating cash flow of ₹100 crore and shows ₹20 crore of interest paid under financing. A US peer would put that interest in operating cash flow. To compare them, use ₹100 − ₹20 = ₹80 crore for the Indian company.",
+    "Nuance: banks and NBFCs are different because interest is their core business, so it stays in operating activities. Always read the accounting policy note before comparing operating cash flow or free cash flow.",
+    "Takeaway: move interest and dividends to the same section before comparing companies' cash flows."
+   ],
+   "long": 1,
+   "art": "web",
+   "b": 7
+  },
+  {
+   "id": "fin-214",
+   "d": "2026-12-16",
+   "t": "finance",
+   "h": "Cash flow ratios: can the cash cover the bills?",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "Profit-based ratios have cash cousins that are harder to fake.",
+   "m": [
+    "Cash flow ratios use operating cash flow (CFO) instead of profit. They show how much real cash the business produces compared with its sales, debt and spending needs.",
+    "Key ones: cash flow to revenue = CFO ÷ revenue. Cash interest coverage = (CFO + interest paid + taxes paid) ÷ interest paid. Debt coverage = CFO ÷ total debt. Reinvestment ratio = CFO ÷ capital expenditure.",
+    "Example: revenue ₹1,000 crore, CFO ₹120 crore, interest paid ₹15 crore, taxes paid ₹25 crore, total debt ₹400 crore and capex ₹80 crore. Cash flow to revenue = 12%, interest coverage = 160 ÷ 15 = 10.67 times, debt coverage = 30%, and reinvestment = 1.5 times, so the company can fund its capex from its own cash.",
+    "Nuance: CFO can be boosted for a while by stretching supplier payments or selling receivables. Look at several years, and check that cash classification (such as interest paid) is consistent.",
+    "Takeaway: if profit looks strong but cash ratios are weak, find out why before trusting the profit."
+   ],
+   "long": 1,
+   "art": "bow",
+   "b": 7
+  },
+  {
+   "id": "fin-215",
+   "d": "2026-12-16",
+   "t": "finance",
+   "h": "Provisions vs contingent liabilities: the lawsuit test",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "Probable and measurable goes on the balance sheet; merely possible goes in the notes.",
+   "m": [
+    "Under IAS 37 (Ind AS 37), a provision is a liability of uncertain timing or amount. A contingent liability is a possible obligation, or one that can't be measured reliably, and it is only disclosed.",
+    "Recognise a provision when there is a present obligation from a past event, an outflow is probable (more likely than not), and the amount can be estimated reliably. If the outflow is only possible, disclose it in the notes. If it is remote, say nothing.",
+    "Example: a company is sued for ₹50 crore. Lawyers say it will probably lose and the best estimate is ₹40 crore, so it books a ₹40 crore provision and expense. In a separate ₹30 crore tax dispute, it has only a 30% chance of losing, so it discloses the ₹30 crore as a contingent liability without charging profit.",
+    "Nuance: many Indian companies carry large contingent liabilities for tax and legal disputes. These sit only in the notes but can become real cash outflows. US GAAP uses a higher 'probable' bar than 'more likely than not'.",
+    "Takeaway: read the contingent liabilities note, because the biggest risks may never touch the balance sheet."
+   ],
+   "long": 1,
+   "art": "scroll",
+   "b": 7
+  },
+  {
+   "id": "fin-216",
+   "d": "2026-12-16",
+   "t": "finance",
+   "h": "Financial forecasting: start with sales, build the rest",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "Most models grow revenue first, then tie costs and assets to it.",
+   "m": [
+    "Analysts usually forecast a company's statements by first projecting revenue, then linking costs, working capital and capex to sales using ratios from history, management guidance and industry trends.",
+    "Variable costs and working capital often scale with sales, while fixed costs grow more slowly. That difference is operating leverage. Margins also tend to drift back towards industry averages as competition responds.",
+    "Example: revenue ₹500 crore grows 12% to ₹560 crore. With a 40% gross margin, gross profit is ₹224 crore. Selling and admin costs at 15% of sales are ₹84 crore, leaving EBIT of ₹140 crore. If working capital stays at 20% of sales, it rises from ₹100 crore to ₹112 crore, using up ₹12 crore of cash.",
+    "Nuance: don't just extend recent trends. Think about competition, input costs such as commodities or wages, and the economic cycle. Test scenarios too, because a small change in growth or margin can swing the valuation a lot.",
+    "Takeaway: a forecast is a chain of assumptions starting from sales, so test each link."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
   }
  ]
 }
