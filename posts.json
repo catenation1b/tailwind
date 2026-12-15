@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "posts": [
   {
    "t": "founders",
@@ -5327,26 +5327,6 @@
    "b": 7
   },
   {
-   "t": "football",
-   "art": "pitch",
-   "h": "Calvert-Lewin heads a stoppage-time winner as Leeds climb to fifth",
-   "by": "Premier League · Leeds 2–1 Ipswich · 5 Dec 2026",
-   "l": "Two misses from close range, then the header that mattered: Dominic Calvert-Lewin scored early and late at Elland Road.",
-   "m": [
-    "Leeds started fast on Saturday. In the fourth minute Ethan Ampadu launched a long throw, Nico Elvedi flicked it on, and Dominic Calvert-Lewin met it first time with his left foot. It looked like the start of a comfortable afternoon.",
-    "It wasn't. Leeds kept creating chances but never put the game away, and Calvert-Lewin himself fired over from close range twice, in the 53rd and 76th minutes. Ipswich hung in, and in the 68th minute Jack Clarke skipped past his marker on the left and cut the ball back for Florentino to equalise.",
-    "This was Leeds' third match in seven days, and legs were heavy. A draw would have been a fair excuse. Instead they kept pushing.",
-    "In the first minute of stoppage time, Lukas Nmecha swung a cross to the far post and Calvert-Lewin rose above everyone to head it in. Elland Road erupted.",
-    "The win lifted Leeds to fifth and stretched their unbeaten Premier League run at home to 11 games. Manager Daniel Farke said his side's only problem was not burying the game sooner, and called the winner outstanding and deserved.",
-    "The lesson: missing a chance is not the end of the story. The striker who misses twice and still attacks the next ball is the one who decides the game."
-   ],
-   "u": "https://www.skysports.com/football/leeds-united-vs-ipswich-town/report/559579",
-   "long": 1,
-   "b": 7,
-   "id": "2026-12-07-01",
-   "d": "2026-12-07"
-  },
-  {
    "t": "comeback",
    "art": "steps",
    "h": "3–0 down at half-time, Aston Villa scored three in the last 11 minutes",
@@ -8452,6 +8432,184 @@
    "long": 1,
    "art": "steps",
    "b": 7
+  },
+  {
+   "t": "football",
+   "art": "pitch",
+   "b": 8,
+   "long": 1,
+   "h": "Thomas Frank's first league win at Palace — Mateta scores twice to beat Manchester United",
+   "by": "Premier League · Crystal Palace 2–1 Manchester United · 13 Dec 2026",
+   "l": "Bottom of the table and under pressure, Palace found a new spark — a young winger on his second start set up both goals.",
+   "u": "https://www.espn.com.sg/football/report/_/gameId/401879207",
+   "m": [
+    "Crystal Palace went into Sunday's game at Selhurst Park in the relegation zone, with just three league wins all season. Thomas Frank had not yet won a Premier League match as their manager, and the visitors, Manchester United, were having a hard season of their own.",
+    "Palace took the lead after 35 minutes with a goal built on patient passing. Adam Wharton found Yéremy Pino on the left, Pino squared it to Darío Osorio, and Osorio cut the ball back for Jean-Philippe Mateta to finish.",
+    "Osorio was only making his second Premier League start, but he played like he belonged. Just before the hour he raced past his defender and pulled the ball back again, and Mateta struck it home from about 12 yards for his second goal.",
+    "United did not go quietly. Substitute Marcus Rashford set up Bryan Mbeumo to pull one back with nine minutes left, and Harry Maguire had a late chance to equalise. Goalkeeper Dean Henderson made a run of important saves to keep Palace in front.",
+    "The win took Palace level on 11 points with United. They are still in the bottom three on goal difference, so there is a lot of work ahead — but for the first time under their new manager they know exactly what a win feels like.",
+    "Lesson: a first win is often the hardest. When you are new or struggling, trust simple things done well, and give young people the chance to show what they can do."
+   ],
+   "id": "2026-12-15-01",
+   "d": "2026-12-15"
+  },
+  {
+   "t": "philosophy",
+   "art": "web",
+   "b": 9,
+   "long": 1,
+   "h": "A king hiding in a cave watched a spider fail six times — on the seventh it held, and he went back to fight",
+   "by": "Scotland · Robert the Bruce (1274–1329) · legend and history",
+   "l": "The spider is legend. The comeback that followed is real history.",
+   "u": "https://history.howstuffworks.com/historical-figures/robert-the-bruce.htm",
+   "m": [
+    "Robert the Bruce was crowned King of Scots at Scone in March 1306. Within months his reign seemed finished. He lost a string of battles that summer, three of his brothers were captured and killed, and his wife and daughter were held prisoner in England.",
+    "Bruce went into hiding on an island off Scotland's west coast. Here the legend begins. Lying in a poor shelter, he watched a spider trying to fix its thread to a beam. It failed, and tried again, and failed — six times. On the seventh try the thread held.",
+    "In the story, Bruce took this as a sign. If a small creature would not give up, neither would he. He left his hiding place determined to start his campaign for Scotland all over again.",
+    "It is worth being honest: the spider is a legend. Its first known telling in Bruce's story comes from Sir Walter Scott in 1827, and a similar tale was told earlier about Bruce's friend Sir James Douglas. Historians say it rests only on family tradition.",
+    "What happened next, though, is real. Bruce rebuilt his support, and in 1314 at Bannockburn the Scots defeated a larger English army led by Edward II. In 1328 the Treaty of Edinburgh–Northampton recognised Scotland's full independence.",
+    "Lesson: the low point is rarely the final chapter. Whether or not a spider was really there, the idea lasts because it is true to life — one more try, made at the right moment, can change everything."
+   ],
+   "id": "2026-12-15-02",
+   "d": "2026-12-15"
+  },
+  {
+   "t": "india",
+   "art": "gloves",
+   "b": 10,
+   "long": 1,
+   "h": "A landless farmer's daughter from Manipur kept boxing a secret from her father — she became a six-time world champion",
+   "by": "India · M. C. Mary Kom · Manipur",
+   "l": "Twins, a third son, two long breaks — and she still came back to win world gold at 35.",
+   "u": "https://olympics.com/en/news/indian-boxer-mary-kom-awards-achievements-titles-medals-olympics-world-champion",
+   "m": [
+    "Mary Kom grew up in Kangathei, a village in rural Manipur, one of four children of landless farmers. Her days were full of fieldwork, looking after her siblings, housework and school. Money was always short.",
+    "In 1998 she watched Dingko Singh, another boxer from Manipur, win gold at the Asian Games, and she knew what she wanted to do. Most people around her, including her parents, saw boxing as a man's sport, and she was small. So she trained quietly and did not tell her father until she was already fighting at the national championships.",
+    "When he found out, there were times the family could not afford the diet a boxer needs. She told him she would manage on cheaper food. He decided to back her whatever happened.",
+    "The results came fast. She won silver at the first women's World Championships in 2001, then gold in 2002, 2005 and 2006. After her twins were born she took two years off — and came back to win the world title again in 2008, and again in 2010.",
+    "In 2012 she won bronze at the London Olympics, and in 2014 she became the first Indian woman boxer to win Asian Games gold. After her third son was born she stepped away again, then returned to win a sixth world title in New Delhi in 2018. With eight world medals, she has more than any other boxer, man or woman.",
+    "Lesson: you do not need permission to start, and life's big changes do not have to end your dream. Mary Kom kept finding her way back to the ring — and kept winning when she got there."
+   ],
+   "id": "2026-12-15-03",
+   "d": "2026-12-15"
+  },
+  {
+   "t": "ancient",
+   "q": 1,
+   "art": "mountain",
+   "b": 9,
+   "h": "Let every thought you hold be a thought of rising higher. Even if it falls short, never let go of aiming high.",
+   "orig": "உள்ளுவ தெல்லாம் உயர்வுள்ளல் மற்றது தள்ளினுந் தள்ளாமை நீர்த்து. (uḷḷuva tellām uyarvuḷḷal maṟṟatu taḷḷiṉun taḷḷāmai nīrttu)",
+   "by": "Thiruvalluvar · Thirukkural 596 · chapter 'Possession of energy' (own rendering)",
+   "l": "Valluvar's advice: big aims are worth keeping even when they don't come true first time.",
+   "u": "https://tamil.oneindia.com/ulluva-thellaam-uyarvullal-thirukkural-596.html",
+   "m": [],
+   "id": "2026-12-15-04",
+   "d": "2026-12-15"
+  },
+  {
+   "t": "onthisday",
+   "art": "rocket",
+   "b": 9,
+   "long": 1,
+   "h": "15 December 1965: after an exploding target and an engine shutdown on the pad, Gemini 6 finally meets Gemini 7 in orbit",
+   "by": "On this day · Gemini 6A and Gemini 7 · NASA",
+   "l": "Two crewed spacecraft flew within about one foot of each other — the first true rendezvous in space.",
+   "u": "https://airandspace.si.edu/stories/editorial/worlds-first-space-rendezvous",
+   "m": [
+    "In 1965 NASA needed to prove that two spacecraft could find each other in orbit and fly side by side. Without that skill there could be no trip to the Moon. Gemini 6, with Wally Schirra and Tom Stafford, was meant to meet an unpiloted Agena target rocket in October.",
+    "It never got the chance. On 25 October the Agena exploded on its way to orbit, leaving Schirra and Stafford sitting on the launch pad with nowhere to go. The mission looked dead.",
+    "Engineers came up with a bold new plan: launch Gemini 7, with Frank Borman and Jim Lovell, on its long 14-day flight, and then send Gemini 6 up quickly to meet it. Gemini 7 lifted off on 4 December.",
+    "On 12 December Gemini 6's engines lit — and then shut down a second or two later. A plug had come loose early, and a dust cover was later found left inside an engine. Schirra knew from experience that they had not left the ground, so he chose not to eject. The crew stayed calm and simply waited.",
+    "Three days later, on 15 December, Gemini 6 launched perfectly and caught up with Gemini 7. For about five hours the two craft flew together, at times about a foot apart, close enough for the crews to read signs held up in the windows. Schirra and Stafford even joked with Mission Control and played 'Jingle Bells' on a harmonica.",
+    "Lesson: when the plan blows up, make a better plan. Keeping a cool head after two failures turned a cancelled mission into one of the most important steps on the road to the Moon."
+   ],
+   "id": "2026-12-15-05",
+   "d": "2026-12-15"
+  },
+  {
+   "t": "founders",
+   "art": "keys",
+   "b": 9,
+   "long": 1,
+   "h": "Sara Blakely sold fax machines door to door for seven years — then turned $5,000 and a pair of cut-up tights into Spanx",
+   "by": "Founder · Sara Blakely · Spanx",
+   "l": "No investors, no fashion background — just a problem of her own, her savings and a lot of nerve.",
+   "u": "https://fortune.com/2025/09/20/sara-blakely-spanx-fax-machines-investors-career-advice/",
+   "m": [
+    "Before she was a founder, Sara Blakely spent seven years selling fax machines door to door, later becoming a national sales trainer for an office-supply company. It was a job full of closed doors and rejection — which turned out to be good training.",
+    "In 1998 she had a small, personal problem: she wanted a smooth look under white trousers. Her fix was to cut the feet off a pair of control-top tights. She realised other women might want the same thing, and that nobody was making it.",
+    "She had about $5,000 in savings. Instead of hiring expensive help, she wrote her own patent application and registered the Spanx trademark for $150. Then she called hosiery mills to make a prototype. Several turned her down before one agreed.",
+    "Getting into shops took the same stubbornness. At a meeting with a Neiman Marcus buyer in Dallas, she went into the bathroom and showed the difference the product made with and without it. The buyer agreed to try it in seven stores. When Spanx was tucked away in a corner, Blakely bought baskets from an office store and put them at the tills herself.",
+    "In 2000 Oprah Winfrey named Spanx one of her favourite things — arriving, Blakely said, just as she was running out of friends and money. She never took money from an investor. In 2021 she sold a majority stake to Blackstone at a $1.2 billion valuation.",
+    "Lesson: your own everyday problem can be a business. Small money is enough to start if you are willing to learn the hard parts yourself and keep knocking after the first few doors close."
+   ],
+   "id": "2026-12-15-06",
+   "d": "2026-12-15"
+  },
+  {
+   "t": "stories",
+   "art": "wave",
+   "b": 10,
+   "long": 1,
+   "h": "At 13, a shark took Bethany Hamilton's arm — less than a month later she was back on her surfboard",
+   "by": "Story · Bethany Hamilton · surfer, Hawaii",
+   "l": "She added a handle to her board, relearned how to paddle, and went on to become one of the world's best surfers.",
+   "u": "https://www.skysports.com/more-sports/news/29877/12079446/life-lessons-through-sport-bethany-hamilton-on-surfing-after-a-shark-attack",
+   "m": [
+    "On 31 October 2003, Bethany Hamilton was 13 and out for an ordinary morning surf in Hawaii. A tiger shark more than four metres long attacked her and took her left arm just below the shoulder.",
+    "She survived, but surfing with one arm seemed impossible. Paddling out, ducking under waves and pushing up to stand all depend on two arms. Many people assumed her surfing life was over.",
+    "What changed her mind was meeting Mike Coots, a surfer who had lost a leg to a shark and kept going. If he could do it, she thought, so could she. In her own words, her love for the ocean outweighed her fear of sharks.",
+    "Less than a month after the attack she was back in the water. She changed what she had to: a handle was added to her board, and she worked out new ways to position herself and paddle. About three months later she was competing again.",
+    "She went on to become one of the best female surfers in the world. Her story was told in the 2011 film Soul Surfer, and today she coaches, makes documentaries and helps people going through hard times.",
+    "Lesson: when something is taken from you, ask what is still possible, not what is lost. Adapt the tools, keep the love — and get back in the water."
+   ],
+   "id": "2026-12-15-07",
+   "d": "2026-12-15"
+  },
+  {
+   "t": "books",
+   "art": "cup",
+   "b": 8,
+   "long": 1,
+   "h": "Ikigai — Héctor García and Francesc Miralles",
+   "by": "Book · Héctor García and Francesc Miralles · on purpose and a long, happy life",
+   "l": "What Okinawa's long-lived people can teach about purpose, focus and staying active.",
+   "u": "https://yourstory.com/2018/12/ikigai-flow-longevity-japanese-teachings",
+   "buy": "https://www.amazon.in/s?k=Ikigai+Hector+Garcia+Francesc+Miralles",
+   "m": [
+    "Find your reason to get up. Ikigai is a sense of purpose that sits where what you love, what you're good at, what the world needs and what you can be paid for meet. It is allowed to change as your life changes.",
+    "Learn from people who live long. The authors spoke with very old people in Okinawa, Japan. Their habits are simple: stay connected to friends, keep gardening and moving, and enjoy small pleasures.",
+    "Seek flow. You are happiest when you are fully absorbed in a task that is challenging but within reach. Cut down distractions and multitasking so you can get there more often.",
+    "Never fully retire from life. Keep busy with things that matter to you. Small, regular movement every day helps more than occasional heavy workouts.",
+    "Build resilience. Accept what you cannot change, stay calm in setbacks, and build a cushion of friendships and backups so one blow cannot knock you over."
+   ],
+   "id": "2026-12-15-08",
+   "d": "2026-12-15"
+  },
+  {
+   "t": "quotes",
+   "q": 1,
+   "art": "bulb",
+   "b": 8,
+   "h": "Act as if what you do makes a difference. It does.",
+   "by": "Attributed to William James",
+   "l": "Your small efforts count for more than you think — so treat them like they matter.",
+   "m": [],
+   "id": "2026-12-15-09",
+   "d": "2026-12-15"
+  },
+  {
+   "t": "proverbs",
+   "q": 1,
+   "art": "seed",
+   "b": 8,
+   "h": "Patience is bitter, but its fruit is sweet.",
+   "by": "Proverb (often attributed to Jean-Jacques Rousseau)",
+   "l": "Waiting and working without quick rewards is hard. What it grows is worth it.",
+   "m": [],
+   "id": "2026-12-15-10",
+   "d": "2026-12-15"
   }
  ]
 }
