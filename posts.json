@@ -8968,6 +8968,222 @@
    "m": [],
    "id": "2026-12-16-09",
    "d": "2026-12-16"
+  },
+  {
+   "id": "fin-217",
+   "d": "2026-12-17",
+   "t": "finance",
+   "h": "The auditor's report: clean, qualified, adverse or disclaimer",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "Read the auditor's verdict before you trust a single number.",
+   "m": [
+    "An independent auditor checks whether a company's financial statements are fairly presented under the applicable accounting rules, and gives an opinion in the audit report attached to the annual report.",
+    "There are four kinds of opinion. Unmodified (clean) means the statements are fair. Qualified means fair 'except for' a specific issue. Adverse means the statements are materially misstated overall. A disclaimer means the auditor could not gather enough evidence to give any opinion at all.",
+    "Example: a company reports inventory of ₹40 crore at a warehouse the auditor was not allowed to inspect. Total assets are ₹800 crore, so the issue is material but limited to one line. The auditor gives a qualified opinion: the accounts are fair except for that ₹40 crore of unverified stock.",
+    "Nuance: a clean opinion is reasonable assurance, not a guarantee against fraud. Also read the key audit matters section and any 'material uncertainty related to going concern' paragraph, which can flag trouble even inside a clean opinion.",
+    "Takeaway: anything other than a clean opinion is a red flag worth investigating."
+   ],
+   "long": 1,
+   "art": "book",
+   "b": 7
+  },
+  {
+   "id": "fin-218",
+   "d": "2026-12-17",
+   "t": "finance",
+   "h": "Standard setters vs regulators: who writes the rules?",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "One body writes accounting standards; another makes companies follow them.",
+   "m": [
+    "Standard-setting bodies are expert groups that write accounting standards, such as the IASB for IFRS and FASB for US GAAP. Regulators are government-backed authorities with legal power to enforce reporting rules, such as SEBI in India or the SEC in the US.",
+    "In India, the ICAI drafts accounting standards, the NFRA reviews them and oversees audit quality, and the Ministry of Corporate Affairs notifies them into law. These Indian Accounting Standards (Ind AS) are closely aligned with IFRS. SEBI then sets disclosure rules for listed companies, such as quarterly results.",
+    "Example: Ind AS was phased in. Companies with net worth of ₹500 crore or more moved first, from 2016-17. From 2017-18, all listed companies and unlisted companies with net worth of ₹250 crore or more followed. So an unlisted company with ₹300 crore net worth must report under Ind AS.",
+    "Nuance: standard setters have no power to punish anyone. When a listed company files late or misleading accounts, it is the regulator, not the standard setter, that fines it or suspends trading.",
+    "Takeaway: standard setters write the rulebook; regulators referee the game."
+   ],
+   "long": 1,
+   "art": "scroll",
+   "b": 7
+  },
+  {
+   "id": "fin-219",
+   "d": "2026-12-17",
+   "t": "finance",
+   "h": "Segment reporting: which part of the business really earns?",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "Group totals can hide a star division and a struggling one.",
+   "m": [
+    "Companies with several distinct businesses or regions must report key figures for each operating segment, typically revenue, operating profit and assets. This lets analysts see where the group actually makes its money.",
+    "Analysts compute segment margins (segment profit ÷ segment revenue) and segment return on assets (segment profit ÷ segment assets), then compare each with focused rivals in the same industry.",
+    "Example: a conglomerate has revenue of ₹1,000 crore and EBIT of ₹110 crore, an 11% margin. Its retail segment earns ₹30 crore on ₹600 crore of sales (5%), while telecom earns ₹80 crore on ₹400 crore (20%). Both earn 10% on assets: retail ₹30 crore on ₹300 crore, telecom ₹80 crore on ₹800 crore.",
+    "Nuance: management chooses how to define segments and how to allocate shared costs, so margins can be flattered. Watch for segments being regrouped from year to year, which makes trends hard to follow.",
+    "Takeaway: break the group into its parts before deciding what the whole is worth."
+   ],
+   "long": 1,
+   "art": "web",
+   "b": 7
+  },
+  {
+   "id": "fin-220",
+   "d": "2026-12-17",
+   "t": "finance",
+   "h": "Intangible assets: amortise some, test the rest",
+   "by": "CFA Level 1 · Financial statement analysis",
+   "l": "Software gets spread over its life; a brand may never be amortised.",
+   "m": [
+    "Intangible assets are non-physical assets such as software, licences, patents and brands. Bought or acquired intangibles go on the balance sheet at cost, while most internally created ones, such as a home-grown brand, are expensed as incurred.",
+    "An intangible with a finite useful life is amortised, usually straight-line, over that life. One with an indefinite life, such as some acquired brands, is not amortised but is tested for impairment at least once a year.",
+    "Example: a company buys a software licence for ₹50 lakh with a 5-year life, so amortisation is ₹10 lakh a year and the carrying value after 2 years is ₹30 lakh. It also acquires a brand for ₹2 crore with no foreseeable end to its life. The brand stays at ₹2 crore unless an impairment test shows it is worth less.",
+    "Nuance: 'indefinite' is not 'infinite'. If the life is judged too long, or a finite-life asset is wrongly called indefinite, expenses are understated and profit looks better than it should.",
+    "Takeaway: check which intangibles are amortised and how long their assumed lives are."
+   ],
+   "long": 1,
+   "art": "keys",
+   "b": 7
+  },
+  {
+   "id": "fin-221",
+   "d": "2026-12-17",
+   "t": "finance",
+   "h": "Ownership structures: proprietor, partnership or company",
+   "by": "CFA Level 1 · Corporate issuers",
+   "l": "Who owns a business decides who pays when it fails.",
+   "m": [
+    "Businesses can be run as a sole proprietorship (one owner), a partnership (two or more owners) or a company (a separate legal entity owned by shareholders). India also has the LLP, a partnership with limited liability.",
+    "In a sole proprietorship or general partnership, the owners have unlimited liability: their personal assets can be used to pay business debts. In a company, shareholders' losses are capped at what they invested, and ownership can be transferred easily, which helps raise large amounts of capital.",
+    "Example: a two-person general partnership owes ₹20 lakh but its assets fetch only ₹12 lakh. The partners must cover the ₹8 lakh shortfall from their own savings. If the same business were a private limited company, the lenders would bear that ₹8 lakh loss and the owners would lose only their ₹5 lakh of share capital.",
+    "Nuance: limited liability comes with costs: more regulation, public disclosure for listed firms, and a separation of owners and managers that creates agency problems. Lenders to small companies also often demand personal guarantees, which brings liability back in practice.",
+    "Takeaway: legal form decides liability, taxation, control and how easily a business can raise money."
+   ],
+   "long": 1,
+   "art": "keys",
+   "b": 7
+  },
+  {
+   "id": "fin-222",
+   "d": "2026-12-17",
+   "t": "finance",
+   "h": "ESG: how environmental and social risks hit value",
+   "by": "CFA Level 1 · Corporate issuers",
+   "l": "Carbon, labour and governance issues show up in cash flows.",
+   "m": [
+    "ESG stands for environmental, social and governance factors. Investors look at them because issues like pollution, worker safety or weak boards can create fines, lost customers or higher costs of capital.",
+    "Common approaches include exclusion (avoiding sectors like tobacco), best-in-class selection, thematic investing (for example, renewable energy), impact investing aimed at measurable outcomes, and ESG integration, which adds these risks into normal financial analysis. In India, SEBI requires the top 1,000 listed companies to file a Business Responsibility and Sustainability Report (BRSR).",
+    "Example: a thermal power company emits 1 lakh tonnes of CO₂ a year. If a carbon charge of ₹500 per tonne is introduced, its annual costs rise by ₹5 crore. On operating profit of ₹50 crore, that is a 10% hit an analyst should build into the forecast.",
+    "Nuance: ESG ratings from different providers often disagree sharply for the same company, and 'greenwashing' means some claims are more marketing than substance. Focus on the issues that are financially material for that industry.",
+    "Takeaway: treat ESG as part of risk analysis, judged issue by issue, not as a single score."
+   ],
+   "long": 1,
+   "art": "well",
+   "b": 7
+  },
+  {
+   "id": "fin-223",
+   "d": "2026-12-17",
+   "t": "finance",
+   "h": "Cost of debt: start from the bond's yield, then subtract tax",
+   "by": "CFA Level 1 · Corporate issuers",
+   "l": "The coupon is history; the market yield is the real cost.",
+   "m": [
+    "The cost of debt is the return lenders demand today to lend to the company. For WACC, analysts use the after-tax figure, because interest is tax-deductible: after-tax cost = pre-tax cost × (1 − tax rate).",
+    "The best estimate of pre-tax cost is the yield to maturity on the company's existing traded bonds. If its bonds don't trade, analysts use the yield on bonds with the same credit rating and maturity (matrix pricing), or a debt rating approach.",
+    "Example: a company's ₹1,000 bond pays an 8% annual coupon, matures in 5 years and trades at ₹960. Solving for the yield gives about 9.03%. With a 25% tax rate, the after-tax cost of debt is 9.03% × 0.75 ≈ 6.77%.",
+    "Nuance: don't use the coupon rate of 8%; that reflects conditions when the bond was issued. Also, the tax benefit only exists if the company has enough taxable profit to use the interest deduction.",
+    "Takeaway: cost of debt = current market yield × (1 − tax rate)."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
+  },
+  {
+   "id": "fin-224",
+   "d": "2026-12-17",
+   "t": "finance",
+   "h": "Pure-play beta: borrowing risk from a listed lookalike",
+   "by": "CFA Level 1 · Corporate issuers",
+   "l": "Unlever a rival's beta, then relever it for your own debt.",
+   "m": [
+    "When a project or private company has no share price, analysts estimate its beta from a listed company in the same business (a pure play). The comparable's beta includes its own debt level, so it must be adjusted.",
+    "First remove the comparable's financial risk to get the asset beta: βasset = βequity ÷ [1 + (1 − t) × D/E]. Then add back your own leverage: βequity = βasset × [1 + (1 − t) × D/E], using your company's debt-to-equity ratio.",
+    "Example: a listed rival has an equity beta of 1.5, D/E of 1.0 and a 25% tax rate. Asset beta = 1.5 ÷ 1.75 ≈ 0.86. Your firm's D/E is 0.5, so its equity beta = 0.86 × 1.375 ≈ 1.18. With a 7% risk-free rate and 6% equity premium, the cost of equity is 7% + 1.18 × 6% ≈ 14.07%.",
+    "Nuance: a true pure play is hard to find; many listed firms run several businesses. The result is only as good as the match in business risk, and it should also reflect any country risk.",
+    "Takeaway: unlever with their debt, relever with yours."
+   ],
+   "long": 1,
+   "art": "bow",
+   "b": 7
+  },
+  {
+   "id": "fin-225",
+   "d": "2026-12-17",
+   "t": "finance",
+   "h": "Sources of liquidity: primary first, secondary as a last resort",
+   "by": "CFA Level 1 · Corporate issuers",
+   "l": "Cash on hand and bank lines come before selling the family silver.",
+   "m": [
+    "Liquidity is a company's ability to pay its obligations as they fall due. Primary sources are everyday ones: cash and short-term investments, operating cash flow, and short-term funding such as trade credit, working capital limits and commercial paper.",
+    "Secondary sources change the company's financial or operating position: renegotiating debt, selling assets, or, in extremes, insolvency proceedings. Analysts also watch 'drags' (cash coming in slower, like delayed customer payments) and 'pulls' (cash going out faster, like suppliers cutting credit).",
+    "Example: a manufacturer holds ₹5 crore in cash and has ₹10 crore unused on its bank working capital limit, giving ₹15 crore of primary liquidity. A big customer delays a ₹8 crore payment. The firm still covers its ₹6 crore monthly payroll and supplier bills from primary sources, with ₹9 crore left over, without selling anything.",
+    "Nuance: committed bank lines are more reliable than uncommitted ones, which a bank can withdraw in a crisis, exactly when they are most needed. Using secondary sources signals distress to the market.",
+    "Takeaway: a strong company meets its bills from primary liquidity and keeps secondary sources untouched."
+   ],
+   "long": 1,
+   "art": "cup",
+   "b": 7
+  },
+  {
+   "id": "fin-226",
+   "d": "2026-12-17",
+   "t": "finance",
+   "h": "Flotation costs: the price of raising new money",
+   "by": "CFA Level 1 · Corporate issuers",
+   "l": "Bankers' fees on a share issue should hit the project, not the hurdle rate.",
+   "m": [
+    "Flotation costs are the fees paid to investment bankers, lawyers and regulators when issuing new securities. They are much higher for new equity than for debt, often a few percent of the amount raised.",
+    "One method raises the cost of equity: re = D1 ÷ [P0 × (1 − f)] + g, where f is the flotation cost as a percentage. The preferred method keeps the cost of capital unchanged and treats flotation costs as a cash outflow at the start of the project, since they are paid once, not every year.",
+    "Example: a share trades at ₹200, next year's dividend is ₹10 and growth is 6%. Without flotation costs, re = 10 ÷ 200 + 6% = 11%. With 4% flotation costs, re = 10 ÷ 192 + 6% ≈ 11.21%. Under the preferred approach instead, a project with NPV of ₹6 crore that needs ₹100 crore of new equity is charged ₹4 crore upfront, leaving NPV of ₹2 crore.",
+    "Nuance: adjusting the cost of equity wrongly spreads a one-time cost over every future year of the project and every project using that rate.",
+    "Takeaway: subtract flotation costs from NPV at the start rather than inflating the discount rate."
+   ],
+   "long": 1,
+   "art": "steps",
+   "b": 7
+  },
+  {
+   "id": "fin-227",
+   "d": "2026-12-17",
+   "t": "finance",
+   "h": "Capital allocation pitfalls: sunk costs and forgotten opportunities",
+   "by": "CFA Level 1 · Corporate issuers",
+   "l": "Many bad projects pass because of what the analysis leaves in or out.",
+   "m": [
+    "Capital allocation decisions should use incremental cash flows: the cash that changes only because the project goes ahead. Common errors creep in when managers include the wrong items or forget relevant ones.",
+    "Classic pitfalls include counting sunk costs that are already spent, ignoring opportunity costs of assets the firm already owns, ignoring cannibalisation of existing sales, using accounting profit instead of cash flow, and inflating forecasts for pet projects.",
+    "Example: a firm has already spent ₹50 lakh on a feasibility study; that is sunk and should be ignored. The factory would use land the firm owns that could be sold for ₹2 crore; that opportunity cost must be included. A project showing NPV of ₹1.5 crore while treating the land as free actually has NPV of ₹1.5 crore − ₹2 crore = −₹0.5 crore.",
+    "Nuance: 'we've already spent so much' is the sunk cost fallacy. It often keeps failing projects alive, while a fresh look at future cash flows alone might show they should be stopped.",
+    "Takeaway: include every future cash flow the decision changes, and nothing it doesn't."
+   ],
+   "long": 1,
+   "art": "bulb",
+   "b": 7
+  },
+  {
+   "id": "fin-228",
+   "d": "2026-12-17",
+   "t": "finance",
+   "h": "Real options: the value of being able to change course",
+   "by": "CFA Level 1 · Corporate issuers",
+   "l": "A project that looks bad today can be worth doing if it opens doors.",
+   "m": [
+    "Real options are choices management can make later in a project's life, such as delaying, expanding, shrinking or abandoning it. Like financial options, they give a right, not an obligation, so they add value that a standard NPV can miss.",
+    "Main types: timing options (wait for better information), sizing options (expand if things go well, abandon if they don't), flexibility options (change prices or switch inputs), and fundamental options, where the payoff depends on an underlying price such as a mineral.",
+    "Example: a pilot plant has a stand-alone NPV of −₹5 crore. If demand proves strong, the firm can build a full plant, and analysts value that expansion option at ₹8 crore. The project's value including the option is −₹5 crore + ₹8 crore = +₹3 crore, so it is worth accepting.",
+    "Nuance: options are hard to value precisely, and managers can use 'strategic value' to justify any project. Only count options that are realistic, and remember they also cost money to keep open.",
+    "Takeaway: project value = NPV without options + value of options − cost of options."
+   ],
+   "long": 1,
+   "art": "wave",
+   "b": 7
   }
  ]
 }
