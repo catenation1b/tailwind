@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "posts": [
   {
    "t": "founders",
@@ -6083,46 +6083,6 @@
    "b": 7
   },
   {
-   "t": "football",
-   "art": "pitch",
-   "h": "Bottom-half Slavia Prague went to Munich and beat Bayern 5–3",
-   "by": "Champions League · Bayern 3–5 Slavia Prague · 8 Dec 2026",
-   "l": "Bayern scored in the fifth minute. Slavia, without a win all campaign, answered with five goals of their own.",
-   "u": "https://www.espn.com/soccer/report/_/gameId/401915284",
-   "m": [
-    "Few people gave Slavia Prague a chance on Tuesday night. They arrived at the Allianz Arena with just one point from five Champions League games and sat in the elimination places. Bayern Munich, coached by Vincent Kompany, were at home, where they almost never lose.",
-    "The start went exactly as expected. Hiroki Ito put Bayern ahead after only five minutes, and it looked like the beginning of a long evening for the Czech side.",
-    "Slavia didn't fold. David Jurásek equalised in the 19th minute, Oskar Kubiak put them in front just before half-time, and Jurásek scored again in first-half stoppage time. A team that had not won a game in the competition went into the dressing room 3–1 up in Munich.",
-    "Bayern came back at them. Lennart Karl made it 3–2 early in the second half, the kind of goal that usually breaks the underdog. Instead Kubiak scored his second on 64 minutes. When Michael Olise pulled one back on 76, Mubarak Suleiman answered just two minutes later to make it 5–3.",
-    "According to the match report, no visiting side had ever scored five against Bayern in a UEFA competition. It was also Slavia's first win of this season's league phase, and it leaves them with something to fight for in the last two games.",
-    "The lesson: a bad run says nothing about what you can do on one night. Slavia were behind early, pegged back twice, and kept answering every punch with one of their own."
-   ],
-   "long": 1,
-   "b": 9,
-   "id": "2026-12-09-01",
-   "d": "2026-12-09"
-  },
-  {
-   "t": "football",
-   "art": "pitch",
-   "h": "Without Lamine Yamal, Barcelona beat Man City as Raphinha strikes five minutes after the equaliser",
-   "by": "Champions League · Barcelona 2–1 Man City · 8 Dec 2026",
-   "l": "Haaland's header levelled it on 73 minutes. Barcelona didn't sag — Raphinha won it on 78 and sent them top of the table.",
-   "u": "https://www.espn.com/soccer/report/_/gameId/401915285",
-   "m": [
-    "Barcelona went into Tuesday's game at the Camp Nou without their teenage star Lamine Yamal, who was injured. Karim Adeyemi started in his place against a Manchester City side that has struggled for form this autumn.",
-    "Fermín López opened the scoring on 34 minutes, heading in at the back post after Gianluigi Donnarumma could only push Anthony Gordon's cross up into the air. Both sides had chances either side of half-time: Enzo Fernández hit the post for City, and Raphinha had two good openings early in the second half.",
-    "Then City struck. Erling Haaland headed in a deflected cross from substitute Antoine Semenyo on 73 minutes, and the momentum seemed to swing towards the visitors.",
-    "It lasted five minutes. Dani Olmo slipped a pass through, Raphinha ran onto it and scored on 78 minutes. Barcelona held on to win 2–1.",
-    "The result moved Barcelona provisionally to the top of the league-phase table with 15 points from six games — five wins and one defeat.",
-    "The takeaway: the moment after a setback is often the one that decides things. Barcelona didn't spend those minutes looking back at the goal they conceded; they went and got the next one."
-   ],
-   "long": 1,
-   "b": 8,
-   "id": "2026-12-09-02",
-   "d": "2026-12-09"
-  },
-  {
    "t": "philosophy",
    "art": "wave",
    "h": "Bhagiratha's penance: the king who brought a river down from the sky",
@@ -9184,6 +9144,169 @@
    "long": 1,
    "art": "wave",
    "b": 7
+  },
+  {
+   "t": "football",
+   "art": "pitch",
+   "b": 8,
+   "long": 1,
+   "h": "Seven changes, two academy kids on the scoresheet — Liverpool's youngsters put four past Bournemouth to reach the League Cup semi-finals",
+   "by": "Carabao Cup quarter-final · Liverpool 4–2 Bournemouth · 16 Dec 2026",
+   "l": "James McConnell scored his first senior goal and Trey Nyoni his first at Anfield as a young side earned a semi-final.",
+   "u": "https://www.skysports.com/football/news/13624413/liverpool-4-2-bournemouth-victor-munoz-scores-two-to-send-reds-through-in-carabao-cup-quarter-final",
+   "m": [
+    "Liverpool came into Wednesday night's quarter-final under some pressure. They had drawn 0–0 with Leeds at the weekend, and fans had been asking questions about their finishing and the way they faded late in games. In the Champions League, Porto had scored twice late on to beat them.",
+    "So manager Andoni Iraola — in his first season at Anfield, and facing the Bournemouth club he used to coach — made seven changes and handed real responsibility to young players.",
+    "They answered. In the 36th minute, academy graduate James McConnell drove a low shot into the corner for his first senior goal. Four minutes later the Spaniard Victor Muñoz, trusted to lead the line through the middle, ran clear and made it 2–0.",
+    "Muñoz scored again five minutes after half-time. Then, just before the hour, another academy product, Trey Nyoni, danced through the Bournemouth defence to make it 4–0 — his first senior goal at Anfield. Pundit Jamie Redknapp called him \"a special talent.\"",
+    "Bournemouth didn't give up: Bafodé Diakité scored from close range and Amine Adli tapped in a rebound late on to make it 4–2. But the young Liverpool side held on to reach a two-legged semi-final.",
+    "Lesson: when you finally get your chance, you don't need to be perfect — you need to be ready. McConnell and Nyoni had trained for years for one night like this, and when the door opened they walked straight through it."
+   ],
+   "id": "2026-12-17-01",
+   "d": "2026-12-17"
+  },
+  {
+   "t": "philosophy",
+   "art": "pot",
+   "b": 8,
+   "long": 1,
+   "h": "Aesop's thirsty crow dropped stones into a jar until the water rose — 2,000 years later, scientists watched real birds do it",
+   "by": "Ancient Greece · Aesop's fable \"The Crow and the Pitcher\" · and a 2009 Cambridge study",
+   "l": "An old fable about patience and cleverness turned out to describe something real birds can actually work out.",
+   "u": "https://www.nationalgeographic.com/science/article/confirming-aesop-rooks-use-stones-to-raise-the-level-of-water-in-a-pitcher",
+   "m": [
+    "The fable is one of the oldest in Aesop's collection, told for more than two thousand years. A crow, half-dead with thirst, finds a pitcher with a little water at the bottom. Its beak can't reach. It can't tip the pitcher over. Most creatures would give up and fly away.",
+    "Instead the crow looks around, picks up a pebble and drops it in. Then another, and another. Each stone pushes the water a little higher, until at last the crow can drink. The old moral is that a little thinking, and a lot of small steps, can beat a problem that brute force can't.",
+    "For centuries people treated it as just a story. Then, in 2009, two Cambridge researchers, Chris Bird and Nathan Emery, decided to test it. They gave four captive rooks — Cook, Fry, Connelly and Monroe — a tall tube of water with a worm floating out of reach, and a small pile of stones beside it.",
+    "All four birds solved it. Cook and Fry got it right on their very first try. The rooks studied the tube from different angles, then dropped in stones until the worm floated up close enough to grab. Remarkably, the number they dropped before their first grab was close to the number they actually needed.",
+    "They also learned fast. At first they used small stones, but they soon preferred big ones, which raise the water more. And when the researchers swapped the water for sawdust, the birds tried the same trick, saw it didn't work, and quickly stopped.",
+    "The scientists pointed out that rooks rarely use tools in the wild — so this was general problem-solving, not a built-in habit.",
+    "Takeaway: when the answer is out of reach, don't just stare at the gap. Look around for what you can add, one stone at a time — and if it isn't working, notice quickly and change your stones."
+   ],
+   "id": "2026-12-17-02",
+   "d": "2026-12-17"
+  },
+  {
+   "t": "india",
+   "art": "kintsugi",
+   "b": 9,
+   "long": 1,
+   "h": "A roads inspector secretly built a garden from Chandigarh's rubble for years — when officials found it, they wanted to knock it down",
+   "by": "Nek Chand · Rock Garden, Chandigarh",
+   "l": "Broken tiles, bottles and debris from demolished villages became one of India's most-loved sculpture gardens.",
+   "u": "https://www.slate.com/blogs/atlas_obscura/2014/02/03/nek_chand_s_rock_garden_in_chandigarh_was_built_illegally_and_in_secret.html",
+   "m": [
+    "Nek Chand was born in 1924 in Shakargarh, in what is now Pakistan. After Partition in 1947 his family resettled, and he ended up in Chandigarh — a brand-new city being planned from scratch. In 1951 he joined the Public Works Department as a roads inspector.",
+    "Building a new city meant tearing down old villages, and piles of debris were everywhere: broken tiles, crockery, bottles, bits of stone. Where others saw rubbish, Chand saw material. He started collecting it and carrying it by bicycle to a wooded gorge in the north of the city.",
+    "In 1965 he began building there — figures, walls, courtyards and paths made from waste — mostly at night, after his day job. There was one big problem: the land was a protected zone where nothing was supposed to be built. So he kept it secret, and kept going, year after year.",
+    "Officials only discovered it in 1975. By then it had grown to about 12 acres of statues, waterfalls, courtyards and winding pathways. The first reaction was to threaten demolition, because it broke the city's planning rules.",
+    "But once people saw it, they loved it, and public feeling turned the decision around. Instead of tearing it down, the authorities gave Chand a salary and a crew of 50 workers to keep building. The Rock Garden opened to the public in 1976 and has since grown to about 30 acres.",
+    "Chand kept creating there for the rest of his life; he died in 2015. His garden is still one of Chandigarh's most famous sights.",
+    "Lesson: you don't need permission, money or fancy materials to start making something beautiful. Start with what others throw away, work at it quietly every day, and let the work itself make the case."
+   ],
+   "id": "2026-12-17-03",
+   "d": "2026-12-17"
+  },
+  {
+   "t": "ancient",
+   "q": 1,
+   "art": "chat",
+   "b": 8,
+   "h": "Saying how a thing should be done is easy for anyone. Doing it exactly the way you said — that is the hard part.",
+   "orig": "சொல்லுதல் யார்க்கும் எளிய அரியவாம் சொல்லிய வண்ணம் செயல். (solluthal yaarkkum eliya ariyavaam solliya vannam seyal)",
+   "by": "Thirukkural 664 · chapter on Power in Action (Vinaiththitpam) · Thiruvalluvar (own rendering)",
+   "l": "Two lines that cut through every plan and promise: talk is cheap, follow-through is everything.",
+   "u": "https://agaram-thirukkural.blogspot.com/2009/04/0664.html",
+   "m": [],
+   "id": "2026-12-17-04",
+   "d": "2026-12-17"
+  },
+  {
+   "t": "onthisday",
+   "art": "rocket",
+   "b": 10,
+   "long": 1,
+   "h": "17 December 1903: after a crash three days earlier, the Wright brothers fly for 12 seconds — and the age of flight begins",
+   "by": "On this day · Kitty Hawk, North Carolina · 1903",
+   "l": "Two bicycle makers without college degrees did what the experts hadn't: powered, controlled flight.",
+   "u": "https://www.history.com/this-day-in-history/December-17/first-airplane-flies",
+   "m": [
+    "Orville and Wilbur Wright grew up in Dayton, Ohio, and neither went to college. In 1892 they opened a shop selling and repairing bicycles, and they also ran printing presses. The profits paid for their real obsession: flying. They had been inspired by news of the German engineer Otto Lilienthal's glider flights.",
+    "They did their homework. They studied what others had tried, then wrote to the U.S. Weather Bureau asking for a good test site, and picked Kitty Hawk in North Carolina for its steady winds and soft sand dunes.",
+    "Their first glider, in 1900, flew poorly. They redesigned it in 1901 and did better. Then they built their own wind tunnel and tested nearly 200 wing and frame shapes. Their 1902 glider made hundreds of successful flights, and a movable rudder solved the puzzle of controlling the craft in the air.",
+    "Next came power. With machinist Charles Taylor they built a 12-horsepower engine, and in autumn 1903 shipped their aircraft to Kitty Hawk in pieces. On 14 December Orville made the first powered attempt — the engine stalled on take-off and the plane was damaged. Repairs took three days.",
+    "On the morning of 17 December, at 10:35, Orville lay at the controls as the plane ran down its rail and lifted off. It stayed up for 12 seconds and covered 120 feet, watched by five people. The brothers took turns and flew three more times that day; Wilbur's last flight covered 852 feet in 59 seconds.",
+    "They kept improving quietly. By 1905 their aircraft could stay up for as long as 39 minutes, and public flights in France in 1908 caused a sensation. The original 1903 Flyer now hangs in the National Air and Space Museum in Washington.",
+    "Lesson: the famous moment lasted 12 seconds, but it stood on years of patient testing — and on a crash just three days before. Keep repairing, keep trying; the breakthrough often comes right after the setback."
+   ],
+   "id": "2026-12-17-05",
+   "d": "2026-12-17"
+  },
+  {
+   "t": "founders",
+   "art": "cup",
+   "b": 9,
+   "long": 1,
+   "h": "Living on a $105 Social Security cheque at 65, Harland Sanders drove around America selling his chicken recipe",
+   "by": "Founders · Colonel Harland Sanders · Kentucky Fried Chicken",
+   "l": "A man who'd been a farmhand, ferry operator, tyre salesman and failed lawyer built a global brand when most people retire.",
+   "u": "https://www.history.com/articles/8-facts-real-colonel-sanders-kfc",
+   "m": [
+    "Harland Sanders spent decades trying one job after another. He worked as a farmhand and a streetcar conductor, then for railways across the American South. He studied law by correspondence and practised in small courts until a fight with a client ended that career. He ran a ferry on the Ohio River, sold life insurance and car tyres.",
+    "In 1930 he was running a service station in Corbin, Kentucky, and started feeding hungry truck drivers at a table in the front. Fried chicken wasn't even on the menu at first — it took too long to cook. He later opened Sanders' Café across the road and fried chicken in an iron skillet.",
+    "His food got noticed: the food critic Duncan Hines listed the café in his 1935 guide to eating on the road. That same year Kentucky's governor made him an honorary colonel — the title that stuck for life. In 1939 he started using pressure cookers to fry chicken faster, coated in his secret blend of 11 herbs and spices.",
+    "In 1952 a friend, Pete Harman, who ran a busy restaurant in Salt Lake City, became the first to sell Sanders' chicken under licence. Harman's restaurant reportedly came up with the bucket and the name \"Kentucky Fried Chicken\".",
+    "By 65, Sanders was living on a Social Security cheque of $105 a month. Instead of slowing down, he climbed into his 1946 Ford and drove around the country, signing up restaurant owners one by one to use his recipe.",
+    "It worked. He sold the business in 1964, and his white suit and goatee became one of the most recognised faces in the world.",
+    "Lesson: a long list of jobs that didn't work out isn't wasted time — it's training. It's never too late to bet on the one thing you do better than anyone, and to go knock on doors yourself."
+   ],
+   "id": "2026-12-17-06",
+   "d": "2026-12-17"
+  },
+  {
+   "t": "stories",
+   "art": "circle",
+   "b": 9,
+   "long": 1,
+   "h": "Shizo Kanakuri dropped out of the 1912 Olympic marathon and vanished — 54 years later, at 75, he came back and crossed the finish line",
+   "by": "Stories · Shizo Kanakuri · Stockholm 1912 / 1967",
+   "l": "Japan's 'father of the marathon' finished the slowest marathon ever — and laughed about everything that happened along the way.",
+   "u": "https://www.tokyoweekender.com/art_and_culture/history/shizo-kanakuris-54-year-marathon-on-this-day/",
+   "m": [
+    "In 1911 a young Japanese runner, Shizo Kanakuri, qualified for the 1912 Stockholm Olympics by running a 40-kilometre race in 2 hours 32 minutes. Japan had never really sent athletes to the Games before, and he and a sprinter teammate had to pay their own way. Kanakuri ran a nationwide fundraiser to collect the money.",
+    "Getting there took 18 days, by ship and then the Trans-Siberian Railway. In Stockholm he struggled to sleep under the summer's white nights, and his team manager was too ill with tuberculosis to train him. He arrived tired and badly prepared.",
+    "Race day, 14 July 1912, was brutally hot. Only 34 of the 68 runners finished. After a little more than 25 kilometres, fearing for his health in the heat, Kanakuri stopped at a garden party near the course, drank orange juice and chatted with the family for about an hour. Then he went home to Japan without telling the officials. Sweden listed him as a missing person.",
+    "He didn't quit running, though. He qualified for the 1916 Games, which were cancelled by war. At Antwerp in 1920 he finished his first Olympic marathon, in 16th place. He helped found the Hakone Ekiden relay race, still one of Japan's biggest sporting events, and became known as the father of the Japanese marathon.",
+    "Decades later, a Swedish reporter found him working as a geography teacher in Kumamoto Prefecture. A Stockholm television station invited him back to finish what he'd started. On 20 March 1967, aged 75, he crossed the line. His official time — 54 years, 8 months, 6 days, 5 hours, 32 minutes and 20.3 seconds — is recognised by Guinness World Records as the longest ever taken to complete a marathon.",
+    "He joked that along the way he'd got married and had six children and ten grandchildren.",
+    "Lesson: stopping halfway isn't the end of your story unless you let it be. Unfinished things can be finished — even decades later — and a full life lived in between is nothing to be ashamed of."
+   ],
+   "id": "2026-12-17-07",
+   "d": "2026-12-17"
+  },
+  {
+   "t": "quotes",
+   "q": 1,
+   "art": "bulb",
+   "b": 8,
+   "h": "It is possible to fly without motors, but not without knowledge and skill.",
+   "by": "Wilbur Wright · letter to Octave Chanute, 13 May 1900",
+   "l": "Written three years before Kitty Hawk, when the brothers were still learning to glide.",
+   "m": [],
+   "id": "2026-12-17-08",
+   "d": "2026-12-17"
+  },
+  {
+   "t": "proverbs",
+   "q": 1,
+   "art": "book",
+   "b": 7,
+   "h": "He who is afraid of asking is ashamed of learning.",
+   "by": "Danish proverb",
+   "l": "The quickest way to get better is to ask the question everyone else is too proud to ask.",
+   "m": [],
+   "id": "2026-12-17-09",
+   "d": "2026-12-17"
   }
  ]
 }
