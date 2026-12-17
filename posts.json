@@ -9307,6 +9307,224 @@
    "m": [],
    "id": "2026-12-17-09",
    "d": "2026-12-17"
+  },
+  {
+   "id": "fin-229",
+   "d": "2026-12-18",
+   "t": "finance",
+   "h": "Business models: how a company actually makes money",
+   "by": "CFA Level 1 · Corporate issuers",
+   "l": "Before valuing a company, ask a simple question: who pays it, for what, and how often?",
+   "m": [
+    "A business model describes how a company creates value and earns money from it: who its customers are, what it sells, how it prices, how it delivers, and which partners and suppliers it relies on. Analysts study it first because it shapes every number that follows.",
+    "Key pieces: the customer and the problem solved; the channel (own stores, online, distributors); the pricing model (one-time sale, subscription, pay-per-use, freemium, 'razor and blades'); and the value chain, meaning which activities the firm does itself and which it outsources.",
+    "Example: a software firm can sell a licence once for ₹6,000, or charge ₹500 a month. Both bring in ₹6,000 in the first year, but with 10,000 subscribers the subscription brings in ₹50 lakh every month (₹6 crore a year) as long as customers stay, which makes revenue far more predictable.",
+    "Nuance: two firms in the same industry can have very different risk. A platform that only matches buyers and sellers holds little inventory, while a retailer that owns stock carries the risk of unsold goods. Also check how the model makes money at scale, not just how fast it grows.",
+    "Takeaway: understand who pays, for what and how often, before you trust any forecast."
+   ],
+   "long": 1,
+   "art": "web",
+   "b": 7
+  },
+  {
+   "id": "fin-230",
+   "d": "2026-12-18",
+   "t": "finance",
+   "h": "Capital structure through the life cycle: why start-ups avoid debt",
+   "by": "CFA Level 1 · Corporate issuers",
+   "l": "How much a company can borrow depends a lot on how old and stable it is.",
+   "m": [
+    "A company's mix of debt and equity tends to change as it moves from start-up to growth to maturity. The main driver is the stability of its cash flows, because lenders want to be confident they will be paid back on schedule.",
+    "Start-ups usually have losses, uncertain revenue and few assets to pledge, so they rely almost entirely on equity from founders and investors. Growth firms add some debt, often secured on assets. Mature firms with steady cash flows and tangible assets can safely carry much more debt and enjoy its tax shield.",
+    "Example: a mature cement company earns EBITDA of ₹200 crore a year, and banks are comfortable lending up to 3 times EBITDA, so it can borrow about ₹600 crore. A loss-making start-up with the same sales ambitions might raise almost nothing as debt and fund itself through equity rounds instead.",
+    "Nuance: low debt is not automatically 'safe' or high debt automatically 'reckless'. An asset-light services firm may stay low-debt even when mature, because it has little to pledge. Judge leverage against the company's stage and cash flow stability.",
+    "Takeaway: steady cash flows earn the right to borrow; young firms pay with equity."
+   ],
+   "long": 1,
+   "art": "steps",
+   "b": 7
+  },
+  {
+   "id": "fin-231",
+   "d": "2026-12-18",
+   "t": "finance",
+   "h": "Pecking order theory: retained profits first, new shares last",
+   "by": "CFA Level 1 · Corporate issuers",
+   "l": "Why companies prefer to fund growth from their own pocket before asking the market.",
+   "m": [
+    "The pecking order theory says managers choose financing in a fixed order of preference: first internal funds (retained earnings), then debt, and only as a last resort new equity. It is driven by information asymmetry, because managers know more about the firm than outside investors do.",
+    "Internal funds need no outside approval and send no signal. Borrowing signals some confidence that the firm can pay interest. Issuing new shares can signal that managers think the shares are overpriced, so investors often mark the price down when an equity issue is announced.",
+    "Example: a company needs ₹100 crore for a new plant. Under the pecking order it would use its ₹60 crore of retained profits, borrow the remaining ₹40 crore, and issue shares only if lenders refused. If it chose a share issue straight away, the market might read that as 'our shares are expensive' and the price could fall.",
+    "Nuance: this sits alongside the static trade-off theory rather than replacing it. Trade-off theory explains a target debt level; pecking order explains why actual debt drifts with how much cash the firm happens to generate.",
+    "Takeaway: own money first, then borrowed money, then new shareholders."
+   ],
+   "long": 1,
+   "art": "keys",
+   "b": 7
+  },
+  {
+   "id": "fin-232",
+   "d": "2026-12-18",
+   "t": "finance",
+   "h": "Working capital financing: conservative, matching or aggressive",
+   "by": "CFA Level 1 · Corporate issuers",
+   "l": "The same inventory can be funded cheaply and riskily, or safely and expensively.",
+   "m": [
+    "Current assets have two parts: a permanent base the firm always needs (minimum stock and receivables) and a fluctuating part that rises in busy seasons. How much of this is funded with long-term money versus short-term borrowing is the firm's working capital financing approach.",
+    "A conservative approach funds everything, including seasonal peaks, with long-term finance: safe but more costly. A matching approach uses long-term money for permanent needs and short-term loans for seasonal swings. An aggressive approach funds even part of the permanent base with short-term loans: cheapest, but it must keep rolling them over.",
+    "Example: permanent current assets ₹50 crore, seasonal need averaging ₹15 crore and peaking at ₹30 crore. Long-term money costs 10%, short-term 8%. Conservative: ₹80 crore long-term = ₹8.0 crore interest. Matching: ₹50 crore × 10% + ₹15 crore × 8% = ₹6.2 crore. Aggressive (₹40 crore long-term, average ₹25 crore short-term): ₹4.0 + ₹2.0 = ₹6.0 crore.",
+    "Nuance: the aggressive saving is small, but the risk is refinancing. If banks tighten credit or rates jump, short-term loans may not be renewed at a fair price just when the money is needed. In a conservative plan, spare cash in quiet months can be parked in liquid funds to recover some cost.",
+    "Takeaway: cheaper short-term funding buys savings at the cost of rollover risk."
+   ],
+   "long": 1,
+   "art": "bow",
+   "b": 7
+  },
+  {
+   "id": "fin-233",
+   "d": "2026-12-18",
+   "t": "finance",
+   "h": "Marginal cost of capital: why the next rupee costs more",
+   "by": "CFA Level 1 · Corporate issuers",
+   "l": "Raise enough money and, at some point, the price of capital steps up.",
+   "m": [
+    "The marginal cost of capital (MCC) is the cost of raising one more rupee of capital. It tends to rise as a firm raises more, because lenders charge more for extra debt and new equity is costlier than retained profits. Plotting it gives an upward-sloping step chart called the MCC schedule.",
+    "The point where WACC jumps is a break point: break point = amount of capital at which a component's cost changes ÷ that component's weight in the target capital structure. Projects are then accepted, best first, while their returns beat the MCC at that level of funding.",
+    "Example: target mix 40% debt, 60% equity; equity costs 14%; tax 25%. The first ₹200 crore of debt costs 8% before tax, more costs 10%. Break point = 200 ÷ 0.40 = ₹500 crore of total capital. Below it, WACC = 0.4 × 8% × 0.75 + 0.6 × 14% = 10.8%. Above it, WACC = 0.4 × 10% × 0.75 + 8.4% = 11.4%.",
+    "Nuance: a common slip is to divide by the wrong number. The break point is in terms of total capital, so divide the debt limit by the debt weight, not multiply. Also, a project funded beyond the break point should be judged at the higher WACC.",
+    "Takeaway: break point = component limit ÷ its weight; beyond it, the hurdle rate rises."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
+  },
+  {
+   "id": "fin-234",
+   "d": "2026-12-18",
+   "t": "finance",
+   "h": "Country risk premium: adding emerging-market risk to the cost of equity",
+   "by": "CFA Level 1 · Corporate issuers",
+   "l": "Investing in a riskier country? The required return should say so.",
+   "m": [
+    "A country risk premium (CRP) is the extra return investors demand for exposure to a country's political, economic and currency risks, on top of the normal equity risk premium of a developed market. It is used when estimating the cost of equity for projects in emerging markets.",
+    "One common approach: cost of equity = risk-free rate + beta × (mature market equity risk premium + CRP). The CRP is often estimated as the country's sovereign spread (its dollar bond yield minus the US Treasury yield) scaled up by how much more volatile its stock market is than its bond market.",
+    "Example: sovereign spread 1.8%, stock market volatility 24%, bond market volatility 16%. CRP = 1.8% × 24 ÷ 16 = 2.7%. With a 4% risk-free rate, beta of 1.1 and a 5% mature market premium, cost of equity = 4% + 1.1 × (5% + 2.7%) = 12.47%.",
+    "Nuance: do not add country risk twice. If you already used a higher local risk-free rate (say, an Indian government bond yield in rupee terms), part of the country risk is already in it. Be consistent about currency and source.",
+    "Takeaway: riskier country, higher hurdle; count the risk once and keep currencies consistent."
+   ],
+   "long": 1,
+   "art": "well",
+   "b": 7
+  },
+  {
+   "id": "fin-235",
+   "d": "2026-12-18",
+   "t": "finance",
+   "h": "IPO, FPO and rights issue: three ways to sell new shares",
+   "by": "CFA Level 1 · Equity investments",
+   "l": "How companies raise money from investors in the primary market.",
+   "m": [
+    "The primary market is where companies sell new shares and receive the money; the secondary market (NSE, BSE) is where investors then trade those shares among themselves. In India, a first-ever public sale is an IPO, a later public sale by a listed company is an FPO, and an offer only to existing shareholders is a rights issue.",
+    "Public issues are usually priced through book building within a price band, with an investment bank helping to market and sometimes underwrite the issue. A rights issue offers existing holders new shares in proportion to what they own, usually at a discount, so they can keep their percentage stake.",
+    "Example: you own 100 shares at ₹200. The company offers 1 new share for every 4 held at ₹150. The theoretical price after the issue = (4 × 200 + 1 × 150) ÷ 5 = ₹190. If you subscribe, you pay ₹3,750 and hold 125 shares worth ₹23,750, the same as ₹20,000 + ₹3,750. If you ignore it, your 100 shares are worth ₹19,000, a ₹1,000 loss.",
+    "Nuance: the discount in a rights issue is not free money. The share price adjusts down, so you only stay whole by subscribing or selling your rights (worth ₹190 − ₹150 = ₹40 per new share, or ₹1,000 here). Letting rights lapse is the real mistake.",
+    "Takeaway: in a rights issue, act on it; doing nothing quietly costs you."
+   ],
+   "long": 1,
+   "art": "scroll",
+   "b": 7,
+   "u": "https://www.investor.gov/introduction-investing/investing-basics/glossary/rights-offering"
+  },
+  {
+   "id": "fin-236",
+   "d": "2026-12-18",
+   "t": "finance",
+   "h": "Price return vs total return index: don't forget the dividends",
+   "by": "CFA Level 1 · Equity investments",
+   "l": "The Nifty number on TV leaves out part of what investors actually earned.",
+   "m": [
+    "A price return index tracks only changes in the prices of its shares. A total return index (TRI) also assumes every dividend is reinvested back into the index. The Nifty 50 figure quoted on the news is a price index; the Nifty 50 TRI is its dividend-inclusive twin.",
+    "Total return = price return + income return. Over long periods the gap compounds: a 1 to 1.5% dividend yield each year makes the TRI pull steadily ahead of the price index.",
+    "Example: an index rises from 20,000 to 22,000 in a year, a price return of (22,000 − 20,000) ÷ 20,000 = 10%. If its stocks paid dividends equal to 1.3% of the index value, the total return is about 10% + 1.3% = 11.3%.",
+    "Nuance: comparing a fund (which keeps the dividends it receives) against a price index flatters the fund by the dividend yield. That is why SEBI requires Indian mutual funds to benchmark against the total return version of their index.",
+    "Takeaway: judge performance against the total return index, not the headline price index."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
+  },
+  {
+   "id": "fin-237",
+   "d": "2026-12-18",
+   "t": "finance",
+   "h": "Short selling: profiting when a share falls",
+   "by": "CFA Level 1 · Equity investments",
+   "l": "Sell first, buy back later, and hope the price drops in between.",
+   "m": [
+    "Short selling means selling shares you have borrowed, hoping to buy them back later at a lower price and return them to the lender. You profit if the price falls and lose if it rises. Short sellers also help markets by betting against overpriced shares.",
+    "The short seller pays the lender any dividends paid during the loan plus a borrowing fee, and must post margin with the broker. In India, positions in cash-market shares held beyond the day go through the Securities Lending and Borrowing (SLB) system, and selling without arranging to deliver the shares (naked shorting) is not allowed.",
+    "Example: you short 100 shares at ₹500, receiving ₹50,000. If the price falls to ₹420, you buy back for ₹42,000 and make ₹8,000 before fees. If it instead rises to ₹650, buying back costs ₹65,000, a ₹15,000 loss.",
+    "Nuance: a long buyer can lose at most what they paid, because a price cannot go below zero. A short seller's loss has no ceiling, because a price can keep rising. Rising prices also trigger margin calls, which can force you out at the worst time (a 'short squeeze').",
+    "Takeaway: shorting caps your gain and leaves your loss open, so size it with care."
+   ],
+   "long": 1,
+   "art": "wave",
+   "b": 7,
+   "u": "https://www.investor.gov/introduction-investing/investing-basics/glossary/short-selling"
+  },
+  {
+   "id": "fin-238",
+   "d": "2026-12-18",
+   "t": "finance",
+   "h": "Justified P/E: what multiple the fundamentals support",
+   "by": "CFA Level 1 · Equity investments",
+   "l": "Instead of asking what P/E the market pays, ask what P/E the company deserves.",
+   "m": [
+    "A justified P/E is the price-to-earnings ratio implied by a company's fundamentals, worked out from the dividend discount model. Comparing it with the actual P/E tells you whether the market price looks cheap or rich.",
+    "Dividing the Gordon growth formula by next year's earnings gives: leading P/E = payout ratio ÷ (r − g). The trailing version multiplies by (1 + g). Growth itself can be estimated as g = retention ratio × ROE.",
+    "Example: a company pays out 40% of earnings and retains 60%, earns an ROE of 15%, and investors want 12%. g = 0.60 × 15% = 9%. Justified leading P/E = 0.40 ÷ (0.12 − 0.09) = 13.3×. Trailing = 13.3 × 1.09 ≈ 14.5×. If the share trades at 20× earnings, the market expects more than these fundamentals suggest.",
+    "Nuance: the formula shows what drives P/E: a higher payout or faster growth raises it, a higher required return lowers it. But payout and growth are linked: paying out more means retaining less, which lowers g. Change one and the other moves too.",
+    "Takeaway: justified P/E = payout ÷ (r − g); compare it with the market's P/E."
+   ],
+   "long": 1,
+   "art": "bulb",
+   "b": 7
+  },
+  {
+   "id": "fin-239",
+   "d": "2026-12-18",
+   "t": "finance",
+   "h": "Two-stage dividend discount model: fast growth, then normal",
+   "by": "CFA Level 1 · Equity investments",
+   "l": "Valuing a company that grows quickly for a few years before settling down.",
+   "m": [
+    "The Gordon model assumes one growth rate forever, which doesn't suit a company growing fast today. A two-stage model lets dividends grow at a high rate for a set number of years, then switches to a lower, steady rate forever.",
+    "Steps: forecast each dividend during the fast-growth years; at the end of that stage, value all later dividends with the Gordon formula (terminal value = next dividend ÷ (r − g long-term)); then discount every dividend and the terminal value back to today and add them up.",
+    "Example: last dividend ₹10, growth 20% for 3 years, then 5% forever, required return 12%. Dividends: ₹12, ₹14.40, ₹17.28. Year-4 dividend = 17.28 × 1.05 = ₹18.14, so terminal value at year 3 = 18.14 ÷ 0.07 = ₹259.20. Present values: ₹10.71 + ₹11.48 + ₹12.30 + ₹184.49 = about ₹219. A plain 5% Gordon model would give only 10.50 ÷ 0.07 = ₹150.",
+    "Nuance: the terminal value is discounted back only 3 years, not 4, because it already sits at the end of year 3. Note how most of the value (₹184 of ₹219) comes from the terminal stage, so the long-term growth guess matters enormously.",
+    "Takeaway: value the fast years one by one, then cap them with a Gordon terminal value."
+   ],
+   "long": 1,
+   "art": "steps",
+   "b": 7
+  },
+  {
+   "id": "fin-240",
+   "d": "2026-12-18",
+   "t": "finance",
+   "h": "Order-driven vs quote-driven markets: who sets the price?",
+   "by": "CFA Level 1 · Equity investments",
+   "l": "On NSE your order meets another investor; in bond markets you trade with a dealer.",
+   "m": [
+    "Markets are organised in three broad ways. In an order-driven market, buyers' and sellers' orders meet in a central order book and are matched by rules. In a quote-driven (dealer) market, dealers post prices at which they will buy and sell from their own inventory. In a brokered market, a broker searches for a counterparty, common for property or large unusual deals.",
+    "NSE and BSE equities are order-driven: orders are ranked by price first, then by time, and matched electronically. Government bonds, corporate bonds and currencies trade largely through dealers. Dealers earn the bid-ask spread for standing ready to trade, which provides liquidity.",
+    "Example: a dealer quotes a bond at a bid of ₹99.50 and an ask of ₹100.50. If you buy 1,000 bonds and immediately sell them back, you pay ₹1,00,500 and receive ₹99,500, losing the ₹1,000 spread, about 1%.",
+    "Nuance: a narrow spread signals a liquid market. Wide spreads usually mean thin trading or high uncertainty, and that cost is easy to overlook when comparing returns. In an order book, a limit order earns the spread instead of paying it, but may never be filled.",
+    "Takeaway: know who you're trading with; the spread is the hidden price of immediacy."
+   ],
+   "long": 1,
+   "art": "cup",
+   "b": 7
   }
  ]
 }
