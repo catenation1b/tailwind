@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "posts": [
   {
    "t": "founders",
@@ -6434,26 +6434,6 @@
    "b": 7
   },
   {
-   "t": "football",
-   "art": "pitch",
-   "h": "Porto had never beaten Liverpool, or won a Champions League game in England — then they scored twice in the last ten minutes at Anfield",
-   "by": "Champions League · Liverpool 1–2 Porto · 9 Dec 2026",
-   "l": "One down with 80 minutes gone, at a ground where they'd always lost. Porto kept believing and walked out with history.",
-   "u": "https://www.espn.com/soccer/report/_/gameId/401915369",
-   "m": [
-    "History was not on Porto's side on Wednesday night. In ten earlier meetings with Liverpool they had lost seven and drawn three, and they had lost their last six matches in England. A Champions League win on English soil was something the club had simply never managed.",
-    "For an hour the game went the way everyone expected. Liverpool had most of the ball, and on 60 minutes Florian Wirtz finished a counter-attack from a tight angle on the left after Bradley Barcola held off a challenge and fed him.",
-    "Porto didn't panic. They stayed in the game, kept their shape and waited for a chance. It came with ten minutes left, when Pepê's shot took a deflection off a Liverpool defender and flew in for 1–1.",
-    "Then, a minute from time, Borja Sainz had a shot blocked, reacted first to the rebound and turned it in. Anfield fell quiet; the Porto end did not. It was the club's first ever win over Liverpool, and the first time Liverpool had lost a major European game after leading as late as the 80th minute.",
-    "The result lifts Porto to 14th with nine points from six games, back in the race for the knockout playoffs with two matches left. Liverpool, who had rested several senior players, drop to seventh.",
-    "The lesson is an old one, but it still lands: a record is only a description of the past. Porto turned up with a long history of losing in England and refused to let it decide the last ten minutes."
-   ],
-   "long": 1,
-   "b": 8,
-   "id": "2026-12-10-01",
-   "d": "2026-12-10"
-  },
-  {
    "t": "philosophy",
    "art": "steps",
    "h": "Li Bai skipped his lessons — until he met an old woman grinding an iron rod into a needle",
@@ -9525,6 +9505,170 @@
    "long": 1,
    "art": "cup",
    "b": 7
+  },
+  {
+   "t": "football",
+   "art": "pitch",
+   "b": 8,
+   "long": 1,
+   "h": "Ten years without a cup semi-final — then Everton won 4–0 at Fleetwood, the League Two side that had knocked out Arsenal",
+   "by": "Carabao Cup quarter-final · Fleetwood Town 0–4 Everton · 17 Dec 2026",
+   "l": "Thierno Barry scored twice as Everton finally reached a domestic cup semi-final again, ending a brave fourth-tier run.",
+   "u": "https://sports.yahoo.com/soccer/articles/thierno-barry-double-fires-everton-220309985.html",
+   "m": [
+    "This quarter-final had two stories in it. Fleetwood Town, who play in League Two, the fourth tier of English football, had already beaten Sheffield United and then the Premier League champions Arsenal to get this far. Everton, meanwhile, had not reached a domestic cup semi-final for ten years.",
+    "For a small club like Fleetwood, simply being in the last eight was a reward for belief. Nobody expected them to knock out Arsenal, and they did it anyway. Everton knew that a giant-killer playing at home has nothing to lose, which makes it a dangerous night.",
+    "Everton handled it calmly. Defender James Tarkowski gave them the lead, and they kept the ball for around 70% of the game, taking 17 shots to Fleetwood's six.",
+    "The turning point came early in the second half. In the 49th minute Thierno Barry turned in a cross from James Garner, and about six minutes later he scored again after a fast counter-attack set up by Kiernan Dewsbury-Hall. At 3–0 the tie was settled. Substitute Tyrique George added a fourth in the 90th minute from a Jack Grealish pass.",
+    "Fleetwood kept going to the end. Jordan Pickford had to save from Aaron Loupalo-Bi, and Andy Cannon had a late chance. Their run is over, but beating Arsenal is something their players and fans will talk about for years.",
+    "Everton now join Manchester City, Liverpool and Crystal Palace in the semi-final draw. The semi-finals are played over two legs, with the final at Wembley in March.",
+    "Lesson: a long wait doesn't decide what happens next. Everton turned a decade of near-misses into a professional, patient night's work — and Fleetwood showed that a small club with nerve can still beat the very best."
+   ],
+   "id": "2026-12-18-01",
+   "d": "2026-12-18"
+  },
+  {
+   "t": "philosophy",
+   "art": "web",
+   "b": 8,
+   "long": 1,
+   "h": "Young Mencius came home saying school was 'the same as usual' — so his mother took a knife and cut the cloth off her loom",
+   "by": "Ancient China · from the Lienü zhuan of Liu Xiang (1st century BCE) · traditional story",
+   "l": "A 2,000-year-old story about why quitting halfway wastes everything you have already put in.",
+   "u": "https://chnm.gmu.edu/cyh/primary-sources/189",
+   "m": [
+    "Mencius (about 371–289 BCE) became one of the most important thinkers in the Confucian tradition, second only to Confucius himself. But the traditional story of how he got there starts with a lazy afternoon and a very determined mother.",
+    "The tale was written down by the scholar Liu Xiang in his Lienü zhuan, a collection of stories about admirable women, in the first century BCE. In it, Mencius's mother is a weaver who earns the family's living at her loom.",
+    "One day young Mencius comes home from school. His mother, still weaving, asks how far he got with his studies. He shrugs: about the same as usual. She doesn't scold him. Instead she picks up a knife and cuts through the cloth she has been weaving.",
+    "Shocked, the boy asks why she has ruined her work. Her answer is the heart of the story. Giving up on your studies, she says, is exactly like cutting a half-finished cloth off the loom. All the threads already woven become useless. A person studies to grow their knowledge and build a good name; someone who stops halfway ends up stuck, unable to protect themselves or the people who depend on them. And if she gave up weaving halfway, the family would have nothing to wear or eat.",
+    "The story says Mencius was frightened by her words — and changed. He studied morning and night, went on to learn from Zisi, the grandson of Confucius, and became one of the great scholars of his age.",
+    "Whether every detail happened is uncertain; it is a traditional story, told to teach. But the picture stays with you: hours of careful work, gone in a moment, because the job was dropped before it was done.",
+    "Takeaway: effort only pays off when you finish the cloth. On a day when your work feels 'the same as usual', remember that every ordinary row is part of something that will one day be whole."
+   ],
+   "id": "2026-12-18-02",
+   "d": "2026-12-18"
+  },
+  {
+   "t": "india",
+   "art": "bulb",
+   "b": 9,
+   "long": 1,
+   "h": "A journal rejected S. N. Bose's paper — so the young teacher from Dacca mailed it to Einstein, and his name entered physics forever",
+   "by": "India · Satyendra Nath Bose · physicist · 1924",
+   "l": "Every 'boson' in the universe — including the Higgs boson — is named after a physicist from Kolkata who refused to let a rejection be the end.",
+   "u": "https://physicstoday.aip.org/features/the-man-behind-bose-statistics",
+   "m": [
+    "Satyendra Nath Bose was born in Calcutta on 1 January 1894, the eldest of seven children. He was a brilliant student at Presidency College, coming first in both his BSc in 1913 and his MSc in 1915.",
+    "But brilliance did not bring an easy start. After graduating, Bose and his friend Meghnad Saha had no academic jobs. They taught themselves modern physics from German books lent by a professor, and in 1919 they published one of the first English translations of Einstein's papers on relativity. A couple of years later Bose became a reader at the new university in Dacca and set about building its physics department.",
+    "In Dacca he found a new way to derive Planck's law, a famous formula about light and heat, by counting particles of light in a completely fresh way. He sent the paper to the British journal Philosophical Magazine. Months later, it came back with a negative referee's report.",
+    "Many people would have put the paper away. Bose did something bold instead. On 4 June 1924 he wrote to Albert Einstein, the most famous scientist alive, and sent him the rejected paper.",
+    "Einstein saw at once that it mattered. He translated it into German himself, had it published in the journal Zeitschrift für Physik, and wrote that it was an important step forward. He then extended Bose's idea to atoms, which led to the prediction of a new state of matter now called a Bose–Einstein condensate.",
+    "Bose went on to spend two years in Europe, then returned to Dacca as a professor, later moving to the University of Calcutta. Today, the whole family of particles that follow his counting rules is called bosons in his honour, and the S. N. Bose National Centre for Basic Sciences in Kolkata carries his name.",
+    "Lesson: a rejection is one reader's opinion, not the final word. If you believe in your work, find the person who can truly judge it — and send it to them."
+   ],
+   "id": "2026-12-18-03",
+   "d": "2026-12-18"
+  },
+  {
+   "t": "ancient",
+   "q": 1,
+   "art": "steps",
+   "b": 8,
+   "h": "The effort has to be yours. The awakened ones can only point the way — those who walk the path themselves are set free.",
+   "orig": "tumhehi kiccam ātappaṃ, akkhātāro tathāgatā; paṭipannā pamokkhanti, jhāyino mārabandhanā.",
+   "by": "Dhammapada 276 · chapter on the Path (Maggavagga) · Pali (own rendering)",
+   "l": "Teachers, books and mentors can show you the road. Only your own steps move you along it.",
+   "u": "https://dlbs.liberal.ntu.edu.tw/lesson/pali/reading/gatha276.htm",
+   "m": [],
+   "id": "2026-12-18-04",
+   "d": "2026-12-18"
+  },
+  {
+   "t": "onthisday",
+   "art": "rocket",
+   "b": 9,
+   "long": 1,
+   "h": "18 December 1958: a secret satellite reaches orbit — and the next day a human voice is broadcast from space for the first time",
+   "by": "On this day · Project SCORE · 1958",
+   "l": "Fewer than 100 people knew about it. It became the world's first communications satellite — and carried a Christmas message of peace.",
+   "u": "https://prologue.blogs.archives.gov/2012/12/19/merry-christmas-from-space/",
+   "m": [
+    "In 1958 the space race was barely a year old. The Soviet Union had shocked the world with Sputnik 1 in October 1957, and American engineers were under pressure to show what they could do.",
+    "Project SCORE — short for Signal Communications by Orbiting Relay Equipment — was the answer, and it was kept extremely quiet. According to the US National Archives, fewer than 100 people knew about it.",
+    "The idea was new. Sputnik had carried a radio transmitter that beeped. SCORE carried a tape recorder, so it could receive a message from the ground, store it, and send it back down. That made it the first satellite built to relay communications.",
+    "There was a last-minute twist. President Dwight Eisenhower's Christmas message was added after the launcher had already been sealed, so it was sent up by radio — a risk, because it could have been overheard. It stayed secret anyway.",
+    "On 18 December 1958 an Atlas rocket placed SCORE in orbit. On 19 December, Eisenhower's recorded voice was broadcast from the satellite, wishing peace and goodwill to people everywhere. It was the first human voice ever heard from space.",
+    "Today billions of us make calls, watch matches and send messages that bounce off satellites without a second thought. That whole world started with a small, secret machine and a short recorded greeting.",
+    "Lesson: the first version of a big idea is often simple — a tape recorder in orbit. Build the first one; the future will improve it."
+   ],
+   "id": "2026-12-18-05",
+   "d": "2026-12-18"
+  },
+  {
+   "t": "founders",
+   "art": "chat",
+   "b": 8,
+   "long": 1,
+   "h": "He failed his college entrance exam twice and was turned down for job after job — then Jack Ma gathered 17 friends in his apartment and pitched Alibaba",
+   "by": "Founders · Jack Ma · Alibaba · 1999",
+   "l": "An English teacher earning $12 a month who first used the internet at 30 went on to build one of the world's biggest online companies.",
+   "u": "https://www.businessinsider.in/thelife/life/the-unbelievable-and-inspiring-life-story-of-alibaba-founder-jack-ma-the-richest-man-in-china/slidelist/57430193.cms",
+   "m": [
+    "Jack Ma was born in Hangzhou, China, on 15 October 1964, into a family with little money. As a boy he wanted to learn English, so he went to the city's main hotel and offered foreign tourists free tours in exchange for practice. One of them gave him the name Jack.",
+    "School was not easy for him. He failed China's college entrance exam twice and only passed on his third attempt, going on to Hangzhou Teacher's Institute and graduating in 1988.",
+    "Then came the rejections. He applied for more than a dozen jobs, KFC among them, and was turned down again and again. He has also said Harvard rejected him ten times. In the end he became an English teacher, earning about $12 a month.",
+    "The turning point was a trip to the United States in 1995, where he used the internet for the first time. He typed in the word 'beer' and noticed there were no results from China. He realised the internet was a door Chinese businesses hadn't walked through yet.",
+    "About four years later he invited 17 friends to his apartment and pitched them an online marketplace connecting small Chinese businesses with buyers. He called it Alibaba. By October 1999 the young company had raised $5 million from Goldman Sachs and $20 million from SoftBank.",
+    "On 19 September 2014, Alibaba listed on the New York Stock Exchange in what was then the largest public offering in the exchange's history.",
+    "Lesson: rejections tell you where a door is closed, not where your life ends. Keep knocking — and keep an eye open for the door nobody else has noticed yet."
+   ],
+   "id": "2026-12-18-06",
+   "d": "2026-12-18"
+  },
+  {
+   "t": "stories",
+   "art": "rocket",
+   "b": 9,
+   "long": 1,
+   "h": "No American flying school would teach a Black woman — so Bessie Coleman learned French, sailed to France and came back a licensed pilot",
+   "by": "Stories · Bessie Coleman · aviator · 1921",
+   "l": "A manicurist from Chicago became the first African American woman to earn a pilot's licence — by refusing to take 'no' as the final answer.",
+   "u": "https://www.pbs.org/wgbh/americanexperience/features/flygirls-bessie-coleman/",
+   "m": [
+    "Bessie Coleman was born in 1892 in Atlanta, Texas, into a poor family. From the age of six she walked four miles each way to a one-room school, often without paper or pencils.",
+    "At 23 she moved to Chicago to live with her brothers and worked as a manicurist and later managed a chili parlour. Somewhere along the way she fell in love with the idea of flying.",
+    "Every flying school in the United States turned her down, because she was Black and because she was a woman. Robert Abbott, owner of the Chicago Defender newspaper, gave her advice that changed everything: go and learn in France.",
+    "So she prepared. She took French lessons at a Berlitz school in Chicago, saved her earnings, and with help from Abbott and another Black businessman sailed from New York for Paris on 20 November 1920. She was the only student of colour in her class, learned to fly in a 27-foot biplane, and kept going even after watching a fellow student die in a crash.",
+    "In June 1921 the Fédération Aéronautique Internationale awarded her an international pilot's licence. She returned to the US that September to a hero's welcome, and from 1922 thrilled crowds at air shows — refusing to perform anywhere that would not admit Black spectators.",
+    "Her career was cut short when she died in a flying accident in 1926, but her example lived on. Black pilots in Chicago flew over her grave every year from 1931, and a club of aviators was later named after her.",
+    "Lesson: when the door in front of you is locked, look for another country, another language, another road. Bessie Coleman's dream didn't have a route — so she built one."
+   ],
+   "id": "2026-12-18-07",
+   "d": "2026-12-18"
+  },
+  {
+   "t": "quotes",
+   "q": 1,
+   "art": "seed",
+   "b": 8,
+   "h": "Little strokes fell great oaks.",
+   "by": "Benjamin Franklin · Poor Richard's Almanack, 1750",
+   "l": "No single swing of the axe brings the tree down — but enough of them always do.",
+   "m": [],
+   "id": "2026-12-18-08",
+   "d": "2026-12-18"
+  },
+  {
+   "t": "proverbs",
+   "q": 1,
+   "art": "well",
+   "b": 7,
+   "h": "Dig the well before you are thirsty.",
+   "by": "Chinese proverb",
+   "l": "Build the skill, the savings and the friendships now — long before the day you need them.",
+   "m": [],
+   "id": "2026-12-18-09",
+   "d": "2026-12-18"
   }
  ]
 }
