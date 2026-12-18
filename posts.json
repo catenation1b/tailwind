@@ -9669,6 +9669,222 @@
    "m": [],
    "id": "2026-12-18-09",
    "d": "2026-12-18"
+  },
+  {
+   "id": "fin-241",
+   "d": "2026-12-19",
+   "t": "finance",
+   "h": "Sustainable growth: how fast can profits grow without new money?",
+   "by": "CFA Level 1 · Equity investments",
+   "l": "Growth comes from the profits a company keeps and how well it reinvests them.",
+   "m": [
+    "The sustainable growth rate is the pace at which a company can grow its earnings and dividends using only the profits it keeps, without issuing new shares or changing its debt mix. It links two things you already know: how much profit is retained and how well that money earns.",
+    "The formula is g = b × ROE, where b is the retention ratio (1 minus the dividend payout ratio) and ROE is return on equity. Every rupee kept adds to book equity, and if the company earns its usual ROE on that extra equity, profits grow by b × ROE.",
+    "Example: book value per share is ₹100 and ROE is 15%, so EPS is ₹15. The company pays out 40% (₹6) and keeps ₹9. Book value becomes ₹109, and next year's EPS at 15% ROE is ₹16.35, which is 9% higher. Check: 0.6 × 15% = 9%.",
+    "Nuance: the formula assumes ROE stays constant. If a company keeps more money but has no good projects, ROE falls and growth disappoints. A high payout is not bad if the company truly lacks profitable uses for cash.",
+    "Takeaway: growth = what you keep × what you earn on it."
+   ],
+   "long": 1,
+   "art": "steps",
+   "b": 7
+  },
+  {
+   "id": "fin-242",
+   "d": "2026-12-19",
+   "t": "finance",
+   "h": "Valuing preference shares: a fixed dividend, a simple formula",
+   "by": "CFA Level 1 · Equity investments",
+   "l": "A preference share pays a set dividend, so its value is mostly about the discount rate.",
+   "m": [
+    "A preference share pays a fixed dividend, usually stated as a percentage of its face value, and ranks ahead of ordinary shareholders for dividends and in liquidation. Because the payment is fixed, valuing it is closer to valuing a bond than a growing stock.",
+    "If the dividend continues forever, the value is a perpetuity: V = D ÷ r, where D is the annual dividend and r is the return investors require. If the share will be redeemed on a set date, value it like a bond: discount each dividend and the redemption amount.",
+    "Example: a ₹100 face value, 8% preference share pays ₹8 a year. If investors want 10%, it's worth ₹8 ÷ 0.10 = ₹80. If they want only 8%, it's worth exactly ₹100. Higher required returns mean lower prices, just like bonds.",
+    "Nuance: in India, the Companies Act 2013 does not allow irredeemable preference shares; most must be redeemed within 20 years (longer for some infrastructure companies). So the perpetuity formula is a textbook shortcut; for Indian issues, the bond-style method is usually more accurate.",
+    "Takeaway: fixed dividend ÷ required return, or treat it like a bond if it has a maturity."
+   ],
+   "long": 1,
+   "art": "book",
+   "b": 7
+  },
+  {
+   "id": "fin-243",
+   "d": "2026-12-19",
+   "t": "finance",
+   "h": "FCFE valuation: valuing the cash that's left for shareholders",
+   "by": "CFA Level 1 · Equity investments",
+   "l": "When a company pays little or no dividend, value the cash it could pay instead.",
+   "m": [
+    "Free cash flow to equity (FCFE) is the cash left for shareholders after the company pays its operating costs, invests in assets and working capital, and handles its debt payments and new borrowing. It is what the company could pay out as dividends, whether or not it actually does.",
+    "The FCFE model works like the dividend discount model, but uses FCFE in place of dividends. For a company growing steadily: equity value = FCFE next year ÷ (r − g), where r is the cost of equity and g is the long-term growth rate. Divide by the number of shares to get value per share.",
+    "Example: next year's FCFE is ₹50 crore, the cost of equity is 12% and growth is 5%. Equity value = 50 ÷ (0.12 − 0.05) = ₹714.29 crore. With 10 crore shares, that's about ₹71.43 per share.",
+    "Nuance: use FCFE when dividends don't reflect the company's ability to pay, such as fast-growing firms that pay nothing. FCFE can be negative in heavy investment years, which makes the simple model unusable; then forecast year by year instead. Growth must stay below the cost of equity.",
+    "Takeaway: dividends are what a company chooses to pay; FCFE is what it can pay."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
+  },
+  {
+   "id": "fin-244",
+   "d": "2026-12-19",
+   "t": "finance",
+   "h": "Price-to-sales and price-to-cash-flow: when earnings mislead",
+   "by": "CFA Level 1 · Equity investments",
+   "l": "Two more multiples for companies with weak, negative or messy profits.",
+   "m": [
+    "Price-to-sales (P/S) compares the share price with sales per share. Price-to-cash-flow (P/CF) compares it with operating cash flow per share. Both are used alongside P/E when earnings are negative, unusually low, or distorted by accounting choices.",
+    "Sales are hard to manipulate and almost never negative, so P/S works even for loss-making start-ups. Cash flow is less affected by depreciation methods and one-off accounting charges than earnings, so P/CF gives a cleaner view for asset-heavy businesses.",
+    "Example: a share costs ₹300. Sales per share are ₹150, cash flow per share is ₹25 and EPS is ₹10. So P/S = 2, P/CF = 12 and P/E = 30. Now take two companies both at P/S of 2: one has a 20% net margin (P/E 10), the other 5% (P/E 40).",
+    "Nuance: P/S ignores costs completely. A company can grow sales fast while losing money on every sale. Always look at margins next to P/S; a low P/S is only cheap if the business can eventually turn sales into profit.",
+    "Takeaway: P/S for loss-makers, P/CF to cut through accounting noise, but check the margins."
+   ],
+   "long": 1,
+   "art": "keys",
+   "b": 7
+  },
+  {
+   "id": "fin-245",
+   "d": "2026-12-19",
+   "t": "finance",
+   "h": "Asset-based valuation: what's the company worth if you add up its parts?",
+   "by": "CFA Level 1 · Equity investments",
+   "l": "Value the assets, subtract the debts, and see what's left for shareholders.",
+   "m": [
+    "Asset-based valuation estimates a company's equity as the fair value of its assets minus the fair value of its liabilities. Instead of forecasting future profits, it asks what the business owns today.",
+    "Analysts start with the balance sheet and adjust each item to current market value: land at today's price, inventory at what it would sell for, debts at what it would cost to settle them. It suits holding companies, natural resource firms, and businesses that may be wound up.",
+    "Example: a company's assets are worth ₹500 crore at fair value and its liabilities are ₹300 crore. Equity value = ₹200 crore. With 4 crore shares, that's ₹50 per share. If the share trades at ₹35, the market values it below its net assets.",
+    "Nuance: this method badly undervalues businesses whose worth lies in brands, software, customer relationships or skilled people, because these often aren't on the balance sheet. Fair values for unusual assets can also be hard to pin down.",
+    "Takeaway: good for asset-heavy firms and break-up value, poor for idea-heavy ones."
+   ],
+   "long": 1,
+   "art": "scroll",
+   "b": 7
+  },
+  {
+   "id": "fin-246",
+   "d": "2026-12-19",
+   "t": "finance",
+   "h": "The industry life cycle: where is this industry in its story?",
+   "by": "CFA Level 1 · Equity investments",
+   "l": "An industry's stage shapes growth, competition and profits.",
+   "m": [
+    "The industry life cycle describes how industries change over time through five stages: embryonic (new and uncertain), growth (demand rises fast), shakeout (growth slows and weaker players exit), mature (steady demand, a few strong firms) and decline (demand shrinks).",
+    "In the growth stage, prices often fall as volumes rise, but profits can still grow. In shakeout, competition for market share gets fierce. Mature industries reward cost efficiency and often pay big dividends. In decline, overcapacity can trigger price wars.",
+    "Example: a mature company with ₹1,000 crore of sales growing 5% adds ₹50 crore next year. A growth-stage company with ₹100 crore of sales growing 40% adds ₹40 crore. The small firm is growing eight times faster, which is why investors pay higher multiples for it.",
+    "Nuance: not every industry follows the textbook path, and technology can restart a cycle (think of how mobile data revived telecom). Within one industry, individual companies can be at very different points.",
+    "Takeaway: know the stage before you judge growth, margins and valuation."
+   ],
+   "long": 1,
+   "art": "wave",
+   "b": 7
+  },
+  {
+   "id": "fin-247",
+   "d": "2026-12-19",
+   "t": "finance",
+   "h": "Competitive strategy: cost leader or differentiator?",
+   "by": "CFA Level 1 · Equity investments",
+   "l": "Two paths to profit: sell cheaper than everyone, or sell something people will pay more for.",
+   "m": [
+    "Companies typically compete in one of two ways. A cost leader aims to be the lowest-cost producer, so it can charge less and still earn a profit. A differentiator offers something customers see as special, such as quality, brand or service, and charges a premium for it.",
+    "Cost leaders win through scale, efficient operations and tight cost control, earning thin margins on huge volumes. Differentiators spend on design, marketing and research, earning fat margins on smaller volumes. Analysts check whether a company's spending and pricing match its chosen strategy.",
+    "Example: a cost leader sells 10 lakh units at ₹100 each with a cost of ₹90, earning ₹10 per unit, or ₹1 crore. A differentiator sells 2.5 lakh units at ₹150 with a cost of ₹110, earning ₹40 per unit, also ₹1 crore. Same profit, very different businesses.",
+    "Nuance: trying to do both often leaves a company 'stuck in the middle', with neither the lowest costs nor a strong enough brand. Also, a cost advantage can be copied faster than a well-built brand.",
+    "Takeaway: check that a company's numbers match the strategy it claims."
+   ],
+   "long": 1,
+   "art": "bow",
+   "b": 7
+  },
+  {
+   "id": "fin-248",
+   "d": "2026-12-19",
+   "t": "finance",
+   "h": "Depository receipts: buying Indian companies abroad",
+   "by": "CFA Level 1 · Equity investments",
+   "l": "ADRs and GDRs let foreign investors own Indian shares in dollars.",
+   "m": [
+    "A depository receipt (DR) is a certificate traded on a foreign exchange that represents shares of a company listed in another country. ADRs trade in the United States and GDRs usually in Europe or other markets. Some large Indian companies have DRs listed abroad.",
+    "A bank holds the underlying shares in the home country and issues receipts against them. Each receipt represents a fixed number of shares, called the DR ratio. The DR's price should track the home share price converted at the current exchange rate.",
+    "Example: one ADR represents 2 shares. The share trades at ₹1,700 in India and the rupee is ₹85 per dollar. Fair ADR price = 2 × 1,700 ÷ 85 = $40. If the ADR trades at $41, it's at a 2.5% premium to its Indian value.",
+    "Nuance: DR holders face currency risk on top of share price risk; a weaker rupee lowers the dollar value even if the share price doesn't move. Rules on converting between shares and receipts can keep a premium or discount alive for a long time.",
+    "Takeaway: DR price = shares per receipt × local price ÷ exchange rate."
+   ],
+   "long": 1,
+   "art": "web",
+   "b": 7
+  },
+  {
+   "id": "fin-249",
+   "d": "2026-12-19",
+   "t": "finance",
+   "h": "Index rebalancing vs reconstitution",
+   "by": "CFA Level 1 · Equity investments",
+   "l": "Indexes change in two ways: adjusting weights, and swapping members.",
+   "m": [
+    "Rebalancing means adjusting the weights of the stocks already in an index back to their target, which matters most for equal-weighted indexes. Reconstitution means changing which stocks are in the index: adding some, removing others. NSE reviews the Nifty 50's members twice a year.",
+    "In an equal-weighted index, winners grow past their target weight and losers shrink, so the index periodically sells winners and buys losers. In reconstitution, stocks that no longer meet the rules (size, liquidity) are replaced by ones that do.",
+    "Example: an equal-weighted index holds 4 stocks with ₹25 in each (₹100 total). One rises 40% to ₹35, so the total is ₹110 and that stock's weight is 31.8%. To rebalance, the target per stock is ₹27.50, so the index sells ₹7.50 of the winner.",
+    "Nuance: when a stock is added to a major index, index funds must buy it, which can push its price up around the inclusion date, and the removed stock can fall. Frequent changes also raise trading costs for funds that track the index.",
+    "Takeaway: rebalancing fixes weights; reconstitution changes the guest list."
+   ],
+   "long": 1,
+   "art": "steps",
+   "b": 7
+  },
+  {
+   "id": "fin-250",
+   "d": "2026-12-19",
+   "t": "finance",
+   "h": "Call markets vs continuous markets: how NSE opens each day",
+   "by": "CFA Level 1 · Equity investments",
+   "l": "Sometimes orders are pooled and matched at one price; most of the day, trades happen one by one.",
+   "m": [
+    "In a call market, orders are collected over a period and then all matched at a single price at one moment. In a continuous market, trades happen any time a buy and sell order match. NSE uses a call auction in its pre-open session (orders from 9:00 to about 9:08 AM), then continuous trading from 9:15 AM.",
+    "The call auction picks the price at which the largest number of shares can trade. Pooling orders helps find a fair opening price after overnight news, when a single early order could otherwise move the price sharply.",
+    "Example: buyers want 2,000 shares each at ₹102, ₹101, ₹100 and ₹99. Sellers offer 1,000 at ₹99, 2,000 at ₹100, 3,000 at ₹101 and 4,000 at ₹102. At ₹101, 4,000 shares can be bought and 6,000 are offered, so 4,000 trade. No other price matches as many, so ₹101 is the opening price.",
+    "Nuance: call markets concentrate liquidity at one moment but make you wait to trade. Continuous markets let you trade instantly but can be thin and jumpy at the open, which is why exchanges often combine both.",
+    "Takeaway: the call auction finds one fair price; continuous trading offers speed."
+   ],
+   "long": 1,
+   "art": "cup",
+   "b": 7
+  },
+  {
+   "id": "fin-251",
+   "d": "2026-12-19",
+   "t": "finance",
+   "h": "ROE isn't your return: book value vs market value",
+   "by": "CFA Level 1 · Equity investments",
+   "l": "A company earning 15% on its books may give you only 5% at today's price.",
+   "m": [
+    "Book value of equity is what shareholders put in plus profits kept, as shown on the balance sheet. Market value of equity is the share price times the number of shares. ROE measures profit against book value, but an investor buys at market value.",
+    "When the market expects strong future profits, market value rises well above book value. A new investor then pays more for each rupee of book equity, so the earnings they get per rupee invested are lower than the company's ROE.",
+    "Example: a company has book equity of ₹500 crore and earns ₹75 crore, so ROE is 15%. Its market value is ₹1,500 crore (P/B of 3). An investor buying at market value gets ₹75 crore of earnings on ₹1,500 crore, an earnings yield of just 5%.",
+    "Nuance: a high ROE company is a great business, but not automatically a great investment. Whether it pays off depends on the price you pay and how long the high ROE lasts. Book value can also be distorted by buybacks or write-offs.",
+    "Takeaway: judge the business by ROE, but judge the investment by the price."
+   ],
+   "long": 1,
+   "art": "bulb",
+   "b": 7
+  },
+  {
+   "id": "fin-252",
+   "d": "2026-12-19",
+   "t": "finance",
+   "h": "Method of comparables: valuing a stock by its peers",
+   "by": "CFA Level 1 · Equity investments",
+   "l": "If similar companies trade at 20 times earnings, why is this one at 16?",
+   "m": [
+    "The method of comparables values a stock by comparing its multiples, such as P/E, P/B or EV/EBITDA, with those of similar companies. If the stock trades at a lower multiple than its peers without a good reason, it may be relatively undervalued.",
+    "Pick peers with similar business, size, growth and risk. Find their average or median multiple, then apply it to the target company's earnings (or book value, or EBITDA) to get an estimated price. Then ask why any gap exists.",
+    "Example: peers trade at a P/E of 20 and the target's EPS is ₹15, so comparables suggest ₹300. The share trades at ₹240, a P/E of 16. If its expected growth is 12%, its PEG ratio is 16 ÷ 12 = 1.33, which helps compare it with peers growing at different speeds.",
+    "Nuance: comparables only tell you what's cheap relative to peers, not whether anything is cheap in absolute terms. If the whole sector is overpriced, a 'cheap' stock can still fall. A lower multiple may also be deserved because of weaker growth or higher risk.",
+    "Takeaway: relative value is a starting point; always explain the gap."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
   }
  ]
 }
