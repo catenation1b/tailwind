@@ -10058,6 +10058,222 @@
    "l": "It's never too late to change direction. Every step back toward the right road is progress.",
    "id": "2026-12-19-11",
    "d": "2026-12-19"
+  },
+  {
+   "id": "fin-253",
+   "d": "2026-12-20",
+   "t": "finance",
+   "h": "Brokers, dealers and clearing houses: who does what in a trade",
+   "by": "CFA Level 1 · Equity investments",
+   "l": "When you tap 'buy' on your app, at least three different players get to work.",
+   "m": [
+    "Financial intermediaries connect buyers and sellers. A broker finds the other side of your trade and charges a fee. A dealer trades from its own inventory and earns the gap between its buying and selling price. An exchange provides the venue, and a clearing house makes sure both sides actually pay and deliver.",
+    "Brokers act as agents: they don't take the risk of the price moving. Dealers act as principals: they hold the shares themselves, so they quote a bid (the price they buy at) and an ask (the price they sell at). The clearing house steps in between buyer and seller, so neither has to trust the other.",
+    "Example: you buy 100 shares at ₹500, which is ₹50,000, through a broker charging ₹20 per order. If a dealer quotes ₹499 bid and ₹501 ask, buying and immediately selling 100 shares would cost you ₹2 × 100 = ₹200 in spread, plus ₹40 in brokerage. In India, NSE Clearing guarantees the trade and settles it on T+1, the next working day.",
+    "Nuance: 'zero brokerage' doesn't mean a free trade. You still pay the bid-ask spread, plus taxes and exchange charges. In thinly traded shares, the spread can cost far more than any brokerage fee.",
+    "Takeaway: brokers earn fees, dealers earn spreads, and clearing houses remove the risk that the other side won't pay."
+   ],
+   "long": 1,
+   "art": "keys",
+   "b": 7
+  },
+  {
+   "id": "fin-254",
+   "d": "2026-12-20",
+   "t": "finance",
+   "h": "Order validity: day, good-till-cancelled, IOC and fill-or-kill",
+   "by": "CFA Level 1 · Equity investments",
+   "l": "A limit price says what you'll pay; a validity instruction says for how long.",
+   "m": [
+    "Every order has validity instructions that tell the exchange how long it stays alive. A day order expires when the market closes. A good-till-cancelled order stays open until it fills or you cancel it. An immediate-or-cancel (IOC) order fills whatever it can right now and cancels the rest. Fill-or-kill fills the whole order at once or not at all.",
+    "These sit on top of the price instruction (market or limit). Together they decide what happens when there aren't enough shares at your price. In India, brokers offer day orders and IOC on the exchange, and many offer 'good till triggered' features that recreate a longer-lasting order.",
+    "Example: you place a limit buy for 200 shares at ₹1,000. Only 120 shares are offered at ₹1,000 or less. As IOC, you get 120 shares for ₹1,20,000 and the other 80 are cancelled. As fill-or-kill, nothing happens at all. As a day order, the 120 fill and the 80 wait until the close in case more sellers appear.",
+    "Common mistake: leaving a long-lived limit order open and forgetting it. If bad news knocks the price down weeks later, your old order can fill at a price you no longer want.",
+    "Takeaway: always decide both the price and the lifespan of an order."
+   ],
+   "long": 1,
+   "art": "steps",
+   "b": 7
+  },
+  {
+   "id": "fin-255",
+   "d": "2026-12-20",
+   "t": "finance",
+   "h": "Cyclical vs defensive companies: who suffers in a slowdown?",
+   "by": "CFA Level 1 · Equity investments",
+   "l": "Car sales collapse in a recession; toothpaste sales barely notice.",
+   "m": [
+    "Cyclical companies sell things people can postpone, like cars, homes, steel and holidays, so their sales swing with the economy. Defensive companies sell necessities like food, medicines and electricity, so demand stays steady in good times and bad.",
+    "The swing in profits is usually bigger than the swing in sales, because cyclical firms often carry high fixed costs (factories, machinery). When sales fall, those costs don't shrink, so profit falls much faster. Analysts use this split when grouping industries and judging risk.",
+    "Example: an auto maker and an FMCG company each have sales of ₹1,000 crore and profit of ₹200 crore. The auto maker has fixed costs of ₹600 crore and variable costs of 20% of sales; the FMCG firm has ₹300 crore fixed and 50% variable. In a slowdown, auto sales drop 20% to ₹800 crore and profit falls to ₹40 crore, down 80%. FMCG sales dip 2% to ₹980 crore and profit only falls to ₹190 crore, down 5%.",
+    "Nuance: 'defensive' describes steady earnings, not a guaranteed safe share price. If investors pay a very high P/E for that stability, a defensive stock can still fall a lot.",
+    "Takeaway: cyclical earnings ride the economy; defensive earnings mostly ignore it."
+   ],
+   "long": 1,
+   "art": "wave",
+   "b": 7
+  },
+  {
+   "id": "fin-256",
+   "d": "2026-12-20",
+   "t": "finance",
+   "h": "Clean price vs dirty price: paying for accrued interest",
+   "by": "CFA Level 1 · Fixed income",
+   "l": "Buy a bond between coupon dates and you owe the seller a slice of the next coupon.",
+   "m": [
+    "Accrued interest is the part of the next coupon that the seller has earned by holding the bond since the last coupon date. The clean price is the quoted price without it. The dirty (full) price is what you actually pay: clean price plus accrued interest.",
+    "Accrued interest = coupon for the period × (days since last coupon ÷ days in the coupon period). When the next coupon arrives, the buyer receives all of it, so paying the seller their share up front keeps things fair.",
+    "Example: a ₹100 face value government bond pays 8% a year in two halves of ₹4. It's 60 days since the last coupon in a 180-day period (Indian government bonds use a 30/360 day count). Accrued interest = ₹4 × 60 ÷ 180 = ₹1.33. If the quoted clean price is ₹101.50, you pay ₹102.83.",
+    "Nuance: prices are quoted clean so they don't jump up and down around each coupon date. The dirty price climbs steadily between coupons and drops back after each payment, even if nothing changed in the market.",
+    "Takeaway: you see the clean price, but you pay the dirty price."
+   ],
+   "long": 1,
+   "art": "scroll",
+   "b": 7
+  },
+  {
+   "id": "fin-257",
+   "d": "2026-12-20",
+   "t": "finance",
+   "h": "Zero-coupon bonds: no coupons, all the return at the end",
+   "by": "CFA Level 1 · Fixed income",
+   "l": "Pay ₹713 today, get ₹1,000 in five years, and nothing in between.",
+   "m": [
+    "A zero-coupon bond pays no interest along the way. You buy it at a discount to its face value and receive the full face value at maturity. The difference between the two is your entire return.",
+    "Price = face value ÷ (1 + yield)^years. Because there's only one cash flow, its Macaulay duration equals its maturity, which makes it more sensitive to interest rates than a coupon bond of the same maturity. Government securities split into separate coupon and principal pieces (STRIPS, which RBI allows) work this way.",
+    "Example: a ₹1,000 zero-coupon bond maturing in 5 years at a 7% yield costs 1,000 ÷ 1.07⁵ = ₹712.99. If yields rise to 8%, its price falls to 1,000 ÷ 1.08⁵ = ₹680.58, a drop of about 4.5%.",
+    "Nuance: zeros have no reinvestment risk, because there are no coupons to reinvest. If you hold to maturity, you lock in the yield exactly. But if you need to sell early, the price swings can be large.",
+    "Takeaway: zeros remove reinvestment risk but carry the most rate risk for their maturity."
+   ],
+   "long": 1,
+   "art": "bow",
+   "b": 7
+  },
+  {
+   "id": "fin-258",
+   "d": "2026-12-20",
+   "t": "finance",
+   "h": "Bullet, amortising and sinking fund bonds: when is the principal repaid?",
+   "by": "CFA Level 1 · Fixed income",
+   "l": "Some bonds return your money all at once; others hand it back bit by bit.",
+   "m": [
+    "A bullet bond pays only interest until maturity and returns the whole principal on the last day. A fully amortising bond repays principal in every payment, like a home loan EMI. A sinking fund makes the issuer retire part of the bond issue each year, by buying bonds back or calling them.",
+    "Paying principal earlier reduces credit risk, because less money is owed to you as time passes. It also shortens the bond's average life and duration, so its price is less sensitive to interest rates.",
+    "Example: a ₹1,00,000, 3-year bond at 8%. As a bullet, it pays ₹8,000, ₹8,000, then ₹1,08,000. Fully amortising, it pays ₹38,803 each year: in year 1 that's ₹8,000 interest and ₹30,803 principal, leaving ₹69,197 owed.",
+    "Nuance: sinking funds help investors through lower credit risk, but often let the issuer call bonds at par. If interest rates fall and the bond trades above par, your bond may be called away at par just when it's most valuable.",
+    "Takeaway: the timing of principal repayment changes both credit risk and rate risk."
+   ],
+   "long": 1,
+   "art": "steps",
+   "b": 7
+  },
+  {
+   "id": "fin-259",
+   "d": "2026-12-20",
+   "t": "finance",
+   "h": "Seniority ranking: who gets paid when a company fails",
+   "by": "CFA Level 1 · Fixed income",
+   "l": "In a default, where you stand in the queue matters more than the coupon you were promised.",
+   "m": [
+    "Seniority ranking sets the order in which lenders are repaid if a company defaults. Secured debt, backed by specific assets, comes first. Senior unsecured debt is next, then subordinated (junior) debt, and shareholders are last. Bonds in the same class are paid pari passu, meaning equally.",
+    "The recovery rate is the share of what you're owed that you actually get back. Higher seniority means a higher expected recovery, so senior bonds pay lower yields than junior bonds from the same issuer.",
+    "Example: a company fails and its assets fetch ₹60 crore. It owes ₹40 crore of secured debt, ₹30 crore senior unsecured and ₹20 crore subordinated. Secured lenders get all ₹40 crore (100%). Senior unsecured holders share the remaining ₹20 crore, recovering 66.7%. Subordinated holders get nothing.",
+    "Nuance: the strict order isn't always followed in practice. In negotiated resolutions, such as plans under India's Insolvency and Bankruptcy Code, junior creditors or shareholders sometimes get something to speed up a deal.",
+    "Takeaway: seniority decides recovery, and recovery decides how much yield you should demand."
+   ],
+   "long": 1,
+   "art": "book",
+   "b": 7
+  },
+  {
+   "id": "fin-260",
+   "d": "2026-12-20",
+   "t": "finance",
+   "h": "Credit ratings: issuer ratings, issue ratings and notching",
+   "by": "CFA Level 1 · Fixed income",
+   "l": "Two bonds from the same company can carry different ratings.",
+   "m": [
+    "Credit rating agencies grade how likely a borrower is to pay on time. In India, agencies such as CRISIL, ICRA and CARE are regulated by SEBI. BBB- and above is investment grade; anything below is high yield (speculative).",
+    "An issuer rating reflects the company's overall ability to pay its senior unsecured debt. An issue rating is for one specific bond, and agencies 'notch' it up or down from the issuer rating depending on seniority and security. Notching is wider for weaker companies, because recovery matters more when default is more likely.",
+    "Example: you invest ₹10 lakh in an AA bond yielding 8%, earning ₹80,000 a year versus ₹75,000 on a 7.5% AAA bond. If it's downgraded to A and its yield jumps to 8.8%, with a duration of 4 the price falls about 4 × 0.8% = 3.2%, a loss of roughly ₹32,000.",
+    "Common mistake: treating ratings as up-to-the-minute. Ratings often change after the market has already moved, and they focus on default risk, not on price changes or liquidity.",
+    "Takeaway: ratings are a useful starting point, not a substitute for your own credit analysis."
+   ],
+   "long": 1,
+   "art": "cup",
+   "b": 7
+  },
+  {
+   "id": "fin-261",
+   "d": "2026-12-20",
+   "t": "finance",
+   "h": "Convertible bonds: a bond with a share option attached",
+   "by": "CFA Level 1 · Fixed income",
+   "l": "Heads you get your interest; tails you become a shareholder.",
+   "m": [
+    "A convertible bond lets the investor swap the bond for a fixed number of the issuer's shares. It pays a lower coupon than a normal bond because the conversion option has value.",
+    "Conversion ratio = shares received per bond. Conversion price = face value ÷ conversion ratio. Conversion value = share price × conversion ratio. The convertible is worth at least the higher of its straight bond value and its conversion value.",
+    "Example: a ₹1,000 bond converts into 20 shares, so the conversion price is ₹50. With the share at ₹40, conversion value is ₹800, but the bond alone is worth ₹900, so it trades near or above ₹900. If it trades at ₹950, the conversion premium is 950 ÷ 800 − 1 = 18.75%. If the share climbs to ₹60, conversion value becomes ₹1,200.",
+    "Nuance: many convertibles are also callable. When the share price is well above the conversion price, the issuer can call the bond to force investors to convert, capping their upside.",
+    "Takeaway: convertibles give bond-like protection on the downside and share-like gains on the upside, for a lower coupon."
+   ],
+   "long": 1,
+   "art": "bulb",
+   "b": 7
+  },
+  {
+   "id": "fin-262",
+   "d": "2026-12-20",
+   "t": "finance",
+   "h": "Inflation-indexed bonds: protection your FD can't give",
+   "by": "CFA Level 1 · Fixed income",
+   "l": "A bond whose principal grows with prices, so your real return stays fixed.",
+   "m": [
+    "An inflation-indexed bond adjusts its principal in line with an inflation index. The coupon rate is fixed in real terms, but it's paid on the adjusted principal, so both the interest and the final repayment rise with inflation.",
+    "Each period, principal = previous principal × (1 + inflation). Coupon = real coupon rate × adjusted principal. The investor locks in a real return, while a normal bond locks in a nominal return that inflation can eat away.",
+    "Example: ₹1,000 principal with a 2% real coupon. If inflation is 6% in the year, principal becomes ₹1,060 and the coupon is 2% × ₹1,060 = ₹21.20. A normal 8% bond pays ₹80 regardless. The break-even inflation rate is roughly 8% − 2% = 6%: if inflation ends up higher, the indexed bond wins.",
+    "Nuance: RBI issued inflation-indexed bonds in 2013, and the US issues TIPS. They tend to trade thinly in India, and the inflation adjustment may be taxed even though you don't receive it as cash until later.",
+    "Takeaway: indexed bonds lock in a real return; normal bonds lock in a nominal one."
+   ],
+   "long": 1,
+   "art": "chart",
+   "b": 7
+  },
+  {
+   "id": "fin-263",
+   "d": "2026-12-20",
+   "t": "finance",
+   "h": "Horizon yield: when your actual return differs from YTM",
+   "by": "CFA Level 1 · Fixed income",
+   "l": "Yield to maturity assumes every coupon is reinvested at the same rate. Life rarely obliges.",
+   "m": [
+    "Yield to maturity is only your realised return if you hold to maturity and reinvest every coupon at that same yield. Horizon yield is the return you actually earn over your own holding period, based on the coupons, the interest on reinvested coupons, and the price you sell at.",
+    "When rates fall, two forces pull in opposite directions. Reinvestment income drops, but the bond's price rises. When your holding period roughly equals the bond's Macaulay duration, the two effects largely cancel out.",
+    "Example: you buy a 3-year 10% annual-coupon bond at par for ₹1,000. Rates then drop to 8% and stay there. Holding to maturity, coupons reinvested at 8% grow your money to ₹1,324.64, a horizon yield of 9.82%, not 10%. Selling after one year instead, the bond is worth ₹1,035.67 plus the ₹100 coupon. This bond's Macaulay duration is about 2.74 years.",
+    "Nuance: long-horizon investors fear falling rates (reinvestment risk). Short-horizon investors fear rising rates (price risk). The same bond can be risky in opposite ways for different people.",
+    "Takeaway: match your holding period to duration if you want to protect your expected return."
+   ],
+   "long": 1,
+   "art": "well",
+   "b": 7
+  },
+  {
+   "id": "fin-264",
+   "d": "2026-12-20",
+   "t": "finance",
+   "h": "Money duration and PVBP: rate risk in rupees",
+   "by": "CFA Level 1 · Fixed income",
+   "l": "Duration tells you a percentage; PVBP tells you how many rupees each tiny rate move costs.",
+   "m": [
+    "Money duration turns duration into rupees: modified duration × the market value of your holding. The price value of a basis point (PVBP) is the rupee change in value for a 0.01% move in yield.",
+    "PVBP ≈ market value × modified duration × 0.0001. Traders and treasury desks use it to compare and hedge positions of different sizes, because a percentage alone doesn't say how much money is at stake.",
+    "Example: you hold bonds worth ₹50 lakh with a modified duration of 6. Money duration is 6 × ₹50 lakh = ₹3 crore. PVBP ≈ ₹50,00,000 × 6 × 0.0001 = ₹3,000 per basis point. If yields rise 25 basis points after an RBI rate hike, you lose about 25 × ₹3,000 = ₹75,000.",
+    "Nuance: this is a straight-line estimate. For large yield moves it misses convexity, overstating losses when yields rise and understating gains when they fall.",
+    "Takeaway: PVBP puts a rupee price on every basis point of rate risk."
+   ],
+   "long": 1,
+   "art": "web",
+   "b": 7
   }
  ]
 }
